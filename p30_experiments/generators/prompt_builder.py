@@ -6,12 +6,13 @@ import re
 
 from p30_experiments.ports import GenerationMode, RetrievalResult
 
-_CITATION_RE = re.compile(r"\[([A-Za-z0-9_:\-./]+)\]")
+_CITATION_RE = re.compile(r"\[([^\[\]\n]{2,200})\]")
+_INVISIBLE_SPACE_RE = re.compile(r"[\u200b\u200c\u200d\ufeff\u202f\u00a0]")
 
 
 def format_context_block(
     retrieval: RetrievalResult | None,
-    max_chars_per_doc: int = 1600,
+    max_chars_per_doc: int = 4000,
 ) -> str:
     """Định dạng các đường đồ thị (`graph_paths`) và bằng chứng truy xuất thành khối ngữ cảnh có gắn `[evidence_id]`.
 
@@ -103,8 +104,10 @@ def extract_cited_evidence_ids(
     """
     valid_ids = {ev.evidence_id for ev in retrieval.evidences} if retrieval else set()
     found: list[str] = []
-    for m in _CITATION_RE.finditer(answer_text or ""):
-        cid = m.group(1).strip()
-        if cid in valid_ids and cid not in found:
-            found.append(cid)
+    cleaned_text = _INVISIBLE_SPACE_RE.sub("", answer_text or "")
+    for m in _CITATION_RE.finditer(cleaned_text):
+        for part in re.split(r"[,;\s]+", m.group(1)):
+            cid = part.strip("[]().,;:`'\" ")
+            if cid in valid_ids and cid not in found:
+                found.append(cid)
     return found

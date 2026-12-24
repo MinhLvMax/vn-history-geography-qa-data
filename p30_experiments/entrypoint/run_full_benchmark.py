@@ -106,7 +106,7 @@ def _generate_with_retry(
     query: str,
     retrieval: RetrievalResult | None,
     mode: GenerationMode,
-    max_retries: int = 3,
+    max_retries: int = 6,
 ) -> Any:
     """Gọi `generator.generate(...)` có tự động chờ backoff khi gặp HTTP 429 (`GenerationRateLimitError`).
 

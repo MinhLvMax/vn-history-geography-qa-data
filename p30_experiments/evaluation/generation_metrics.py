@@ -169,7 +169,7 @@ class LlmAnswerJudge:
         Nơi dùng: Gọi trong `run_full_benchmark.py` khi bật `--with-judge`.
         """
         ev_parts = [
-            f"- [{ev.evidence_id}] {' '.join(ev.text.split())[:1600]}" for ev in evidences[:5]
+            f"- [{ev.evidence_id}] {' '.join(ev.text.split())[:4000]}" for ev in evidences[:5]
         ]
         if graph_paths:
             ev_parts.append("Đường đi đồ thị ViGeoTimeKG:\n" + "\n".join(f"  * {p}" for p in graph_paths[:10]))
