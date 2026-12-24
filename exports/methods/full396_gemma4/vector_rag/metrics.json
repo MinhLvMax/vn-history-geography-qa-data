@@ -1,0 +1,166 @@
+{
+  "config": {
+    "method_name": "vector_rag",
+    "run_tag": "full396_gemma4",
+    "timestamp": "2026-12-24 16:58:02",
+    "split": "test",
+    "count": 396,
+    "seed": 42,
+    "top_k": 5,
+    "generation_mode": "grounded",
+    "generator": "ollama:gemma4:31b",
+    "judge": "ollama:deepseek-v4.1-flash"
+  },
+  "retrieval": {
+    "retriever_name": "vector_rag",
+    "scope": "test",
+    "count": 396,
+    "recall_at_1": 0.4394,
+    "recall_at_3": 0.601,
+    "recall_at_5": 0.6616,
+    "recall_at_10": 0.7247,
+    "mrr": 0.5315,
+    "ndcg_at_5": 0.5226,
+    "ndcg_at_10": 0.5422,
+    "evidence_recall_at_5": 0.6124,
+    "evidence_recall_at_10": 0.6742,
+    "avg_latency_ms": 122.37,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 60.0,
+        "recall_at_5": 0.75,
+        "recall_at_10": 0.8167,
+        "mrr": 0.5977,
+        "ndcg_at_5": 0.6287,
+        "evidence_recall_at_5": 0.75,
+        "evidence_recall_at_10": 0.8167
+      },
+      "event_place_reasoning": {
+        "count": 56.0,
+        "recall_at_5": 0.6607,
+        "recall_at_10": 0.8214,
+        "mrr": 0.5321,
+        "ndcg_at_5": 0.5484,
+        "evidence_recall_at_5": 0.6607,
+        "evidence_recall_at_10": 0.8214
+      },
+      "historical_place_fact": {
+        "count": 56.0,
+        "recall_at_5": 0.4464,
+        "recall_at_10": 0.5179,
+        "mrr": 0.2906,
+        "ndcg_at_5": 0.3233,
+        "evidence_recall_at_5": 0.4464,
+        "evidence_recall_at_10": 0.5179
+      },
+      "historical_to_current_mapping": {
+        "count": 64.0,
+        "recall_at_5": 0.7344,
+        "recall_at_10": 0.8125,
+        "mrr": 0.5983,
+        "ndcg_at_5": 0.6195,
+        "evidence_recall_at_5": 0.7344,
+        "evidence_recall_at_10": 0.8125
+      },
+      "multi_hop_temporal_qa": {
+        "count": 72.0,
+        "recall_at_5": 0.5972,
+        "recall_at_10": 0.6111,
+        "mrr": 0.4539,
+        "ndcg_at_5": 0.299,
+        "evidence_recall_at_5": 0.3264,
+        "evidence_recall_at_10": 0.3333
+      },
+      "name_evolution": {
+        "count": 56.0,
+        "recall_at_5": 0.7857,
+        "recall_at_10": 0.8214,
+        "mrr": 0.6622,
+        "ndcg_at_5": 0.6894,
+        "evidence_recall_at_5": 0.7857,
+        "evidence_recall_at_10": 0.8214
+      },
+      "reorganization_2025": {
+        "count": 32.0,
+        "recall_at_5": 0.6562,
+        "recall_at_10": 0.6562,
+        "mrr": 0.6406,
+        "ndcg_at_5": 0.6447,
+        "evidence_recall_at_5": 0.6562,
+        "evidence_recall_at_10": 0.6562
+      }
+    }
+  },
+  "generation": {
+    "system_name": "vector_rag",
+    "scope": "test",
+    "count": 396,
+    "exact_match": 0.0202,
+    "token_f1": 0.5703,
+    "temporal_validity": 0.8009,
+    "citation_precision": 0.5973,
+    "citation_recall": 0.5846,
+    "semantic_correctness": 0.6111,
+    "faithfulness": 0.9912,
+    "unsupported_claim_rate": 0.0152,
+    "avg_latency_ms": 1193.77,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 60.0,
+        "token_f1": 0.5937,
+        "temporal_validity": 0.7028,
+        "citation_recall": 0.7167,
+        "semantic_correctness": 0.7,
+        "faithfulness": 0.9833
+      },
+      "event_place_reasoning": {
+        "count": 56.0,
+        "token_f1": 0.6771,
+        "temporal_validity": 0.6027,
+        "citation_recall": 0.625,
+        "semantic_correctness": 0.5714,
+        "faithfulness": 1.0
+      },
+      "historical_place_fact": {
+        "count": 56.0,
+        "token_f1": 0.5163,
+        "temporal_validity": 0.9196,
+        "citation_recall": 0.4107,
+        "semantic_correctness": 0.4554,
+        "faithfulness": 0.9821
+      },
+      "historical_to_current_mapping": {
+        "count": 64.0,
+        "token_f1": 0.594,
+        "temporal_validity": 0.9297,
+        "citation_recall": 0.7031,
+        "semantic_correctness": 0.7188,
+        "faithfulness": 0.9922
+      },
+      "multi_hop_temporal_qa": {
+        "count": 72.0,
+        "token_f1": 0.3657,
+        "temporal_validity": 0.8403,
+        "citation_recall": 0.3125,
+        "semantic_correctness": 0.3056,
+        "faithfulness": 0.9861
+      },
+      "name_evolution": {
+        "count": 56.0,
+        "token_f1": 0.6628,
+        "temporal_validity": 0.7812,
+        "citation_recall": 0.75,
+        "semantic_correctness": 0.7589,
+        "faithfulness": 1.0
+      },
+      "reorganization_2025": {
+        "count": 32.0,
+        "token_f1": 0.6851,
+        "temporal_validity": 0.8125,
+        "citation_recall": 0.6562,
+        "semantic_correctness": 1.0,
+        "faithfulness": 1.0
+      }
+    }
+  }
+}

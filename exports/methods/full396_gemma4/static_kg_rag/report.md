@@ -1,0 +1,369 @@
+# Báo cáo Đánh giá Độc lập: `static_kg_rag`
+
+- **Đợt thực nghiệm (`run_tag`):** `full396_gemma4`
+- **Thời điểm xuất:** `2026-12-24 17:49:59`
+- **Tập dữ liệu:** `test` · `N = 396` (ngẫu nhiên phân tầng `seed=42`)
+- **Generator:** `ollama:gemma4:31b` · **Judge:** `ollama:deepseek-v4.1-flash` · `mode=grounded`
+
+## 1. Chỉ số tầng Truy xuất (Retrieval)
+
+| R@1 | R@3 | R@5 | R@10 | MRR | nDCG@5 | nDCG@10 | Evid.R@5 | Evid.R@10 | Độ trễ TB (ms) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 53.8% | 70.5% | **76.5%** | 83.3% | **63.3%** | 62.4% | 64.5% | **72.1%** | 78.4% | 76.2 |
+
+## 2. Chỉ số tầng Sinh câu trả lời (End-to-End QA)
+
+| Token-F1 | Temp.Val | Cite.P | Cite.R | Correctness | Faithfulness | Unsupp.Rate | Độ trễ TB (ms) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **63.6%** | 78.9% | 70.9% | 71.3% | **77.4%** | **95.8%** | 7.8% | 1335 |
+
+## 3. Phân rã chi tiết theo 7 nhóm `category`
+
+| Nhóm `category` | N | Evid.R@5 | MRR | Token-F1 | Cite.R | Correctness | Faithfulness |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `historical_place_fact` | 56 | 58.9% | 50.0% | 60.9% | 58.9% | **74.1%** | 97.3% |
+| `name_evolution` | 56 | 80.4% | 64.1% | 67.1% | 80.4% | **80.4%** | 100.0% |
+| `administrative_evolution` | 60 | 88.3% | 70.0% | 66.5% | 88.3% | **87.5%** | 98.3% |
+| `historical_to_current_mapping` | 64 | 87.5% | 73.2% | 66.4% | 87.5% | **88.3%** | 96.1% |
+| `event_place_reasoning` | 56 | 83.9% | 66.6% | 75.8% | 82.1% | **83.9%** | 100.0% |
+| `multi_hop_temporal_qa` | 72 | 42.4% | 57.0% | 46.8% | 39.6% | **45.8%** | 84.0% |
+| `reorganization_2025` | 32 | 65.6% | 61.0% | 67.3% | 65.6% | **96.9%** | 100.0% |
+
+## 4. Nhật ký mổ xẻ lỗi (112/396 câu chưa đạt tuyệt đối)
+
+- **`qa_0016`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2716`
+  - *Gold:* `['tap_03_trang_0572']` · *Top-5 Retrieved:* `['tap_03_trang_0299', 'tap_06_trang_0324', 'tap_03_trang_0559', 'tap_02_trang_0368', 'tap_06_trang_0278']` · *Cited:* `['tap_02_trang_0368']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về danh tướng Lê Khôi hay làng Lam Sơn là quê hương của ông. Chỉ có thông tin về hương Lam Sơn là quê hương Mường Việt của Lê Lợi và nhiều công thần khai quốc thờ
+- **`qa_0022`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2`
+  - *Gold:* `['tap_04_trang_0093']` · *Top-5 Retrieved:* `['tap_04_trang_0205', 'tap_04_trang_0201', 'tap_04_trang_0176', 'tap_04_trang_0251', 'tap_04_trang_0119']` · *Cited:* `['tap_04_trang_0205', 'tap_04_trang_0176']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc hai xứ Thái Nguyên và Tuyên Quang thuộc lực lượng quân đội nào trong tổ chức quân sự – hành chính thế kỷ XVII–XVIII ở Đàng Ngoài. Các tài liệu chỉ đề cập 
+- **`qa_0025`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3721`
+  - *Gold:* `['tap_04_trang_0194']` · *Top-5 Retrieved:* `['tap_04_trang_0502', 'tap_04_trang_0618', 'tap_04_trang_0608', 'tap_04_trang_0174', 'tap_04_trang_0572']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về "châu Xuân Đài" hay việc "xã Đông Thẩm" thuộc phủ nào dưới thời chúa Nguyễn (thế kỷ XVII–XVIII).
+- **`qa_0029`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3214`
+  - *Gold:* `['tap_04_trang_0274']` · *Top-5 Retrieved:* `['tap_04_trang_0021', 'tap_05_trang_0613', 'tap_04_trang_0171', 'tap_04_trang_0582', 'tap_04_trang_0258']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên đường suy luận đồ thị, Hiến doanh là một phần của Xã Sơn Nam. Tuy nhiên, trong các bằng chứng văn bản được cung cấp, không có thông tin chi tiết về việc Hiến doanh là lỵ sở của trấn nào dưới thời Lê – Trịnh.
+- **`qa_0030`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1695`
+  - *Gold:* `['tap_04_trang_0303']` · *Top-5 Retrieved:* `['tap_04_trang_0164', 'tap_04_trang_0203', 'tap_04_trang_0636', 'tap_04_trang_0222', 'tap_04_trang_0206']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến "phủ Trường Yên" hay địa phận hiện nay của vùng ven biển thuộc phủ này trong thế kỷ XVII–XVIII. Do đó, không đủ bằng chứng để trả lời câu hỏi.
+- **`qa_0034`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.16`
+  - *Gold:* `['tap_05_trang_0116']` · *Top-5 Retrieved:* `['tap_05_trang_0414', 'tap_05_trang_0132', 'tap_06_trang_0324', 'tap_05_trang_0560', 'tap_05_trang_0526']` · *Cited:* `['tap_05_trang_0132']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin chi tiết về các phủ và huyện trực thuộc tỉnh Phú Yên dưới triều Nguyễn (nửa đầu thế kỷ XIX). Các tài liệu chỉ đề cập đến việc tỉnh Phú Yên có đặt một quan Đốc học
+- **`qa_0047`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3636`
+  - *Gold:* `['tap_07_trang_0375']` · *Top-5 Retrieved:* `['tap_08_trang_0596', 'tap_07_trang_0616', 'tap_07_trang_0084', 'tap_07_trang_0664', 'tap_07_trang_0026']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc làng Đông Các và tổng Kim Liên thuộc huyện nào ở ngoại thành Hà Nội trong giai đoạn 1897–1918.
+- **`qa_0048`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2917`
+  - *Gold:* `['tap_07_trang_0396']` · *Top-5 Retrieved:* `['tap_07_trang_0085', 'tap_07_trang_0026', 'tap_07_trang_0084', 'tap_07_trang_0616', 'tap_08_trang_0297']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc mỏ Hà Tu thuộc quyền quản lý của công ty nào trong thời kỳ khai thác thuộc địa lần thứ nhất (1897–1918).
+- **`qa_0049`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3396`
+  - *Gold:* `['tap_08_trang_0160']` · *Top-5 Retrieved:* `['tap_08_trang_0314', 'tap_08_trang_0149', 'tap_09_trang_0103', 'tap_08_trang_0144', 'tap_08_trang_0119']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng văn bản được cung cấp, không có thông tin nào đề cập đến địa điểm Hiệp Hòa, nhà máy chế biến đường hay tỉnh thành quản lý địa điểm này trong giai đoạn 1919–1930.
+- **`qa_0051`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.5517`
+  - *Gold:* `['tap_08_trang_0541']` · *Top-5 Retrieved:* `['tap_08_trang_0334', 'tap_05_trang_0069', 'tap_08_trang_0063', 'tap_08_trang_0314', 'tap_08_trang_0119']` · *Cited:* `['tap_08_trang_0334']`
+  - *Trả lời:* Trong giai đoạn 1919–1930, Yên Viên (nơi đặt xưởng gạch Hưng Ký) thuộc Hà Nội [tap_08_trang_0334].
+- **`qa_0055`** (`historical_place_fact`) · EvidR@5=`1.0` · Corr=`0.5` · Faith=`0.5` · CiteR=`1.0` · F1=`0.5938`
+  - *Gold:* `['tap_09_trang_0239']` · *Top-5 Retrieved:* `['tap_09_trang_0239', 'tap_09_trang_0188', 'tap_09_trang_0042', 'tap_09_trang_0226', 'tap_09_trang_0195']` · *Cited:* `['tap_09_trang_0239']`
+  - *Trả lời:* Trong cao trào Xô viết Nghệ Tĩnh, bốn huyện tiêu biểu của tỉnh Nghệ An đã thành lập được chính quyền Xô viết bao gồm: Thanh Chương, Nam Đàn, Anh Sơn và Nghi Lộc [tap_09_trang_0239].
+- **`qa_0061`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.0` · F1=`0.5581`
+  - *Gold:* `['tap_10_trang_0136']` · *Top-5 Retrieved:* `['tap_10_trang_0400', 'tap_13_trang_0186', 'tap_11_trang_0137', 'tap_10_trang_0532', 'tap_10_trang_0566']` · *Cited:* `['tap_11_trang_0137']`
+  - *Trả lời:* Trong giai đoạn đầu kháng chiến chống Pháp, Khu IV (Liên khu IV) bao gồm các tỉnh Bình Trị Thiên và Thanh - Nghệ - Tĩnh [tap_11_trang_0137].
+- **`qa_0062`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1449`
+  - *Gold:* `['tap_10_trang_0136']` · *Top-5 Retrieved:* `['tap_10_trang_0617', 'tap_10_trang_0484', 'tap_10_trang_0557', 'tap_10_trang_0439', 'tap_11_trang_0173']` · *Cited:* `['tap_10_trang_0557']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin chi tiết về danh sách các tỉnh thuộc Khu V trong thời kỳ 1945–1950. Các tài liệu chỉ đề cập đến việc Liên khu V kiện toàn Trung đoàn 210 và số lượng bộ đội tính đ
+- **`qa_0064`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`0.5` · CiteR=`0.0` · F1=`0.1765`
+  - *Gold:* `['tap_10_trang_0136']` · *Top-5 Retrieved:* `['tap_11_trang_0473', 'tap_10_trang_0589', 'tap_11_trang_0019', 'tap_10_trang_0528', 'tap_13_trang_0186']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên đường suy luận đồ thị, Khu X là một phần của tỉnh Lào Cai. Tuy nhiên, trong các bằng chứng văn bản được cung cấp, không có thông tin chi tiết về danh sách đầy đủ các tỉnh bao gồm trong Khu X trong giai đoạn 1945
+- **`qa_0068`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2069`
+  - *Gold:* `['tap_11_trang_0271']` · *Top-5 Retrieved:* `['tap_11_trang_0061', 'tap_11_trang_0137', 'tap_11_trang_0426', 'tap_13_trang_0446', 'tap_11_trang_0323']` · *Cited:* `['tap_11_trang_0426']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, văn bản chỉ xác nhận toàn bộ vùng Tây Bắc rộng lớn đã thuộc về ta sau chiến dịch Điện Biên Phủ [tap_11_trang_0426], nhưng không cung cấp thông tin về diện tích cụ thể 28.800 km² hay
+- **`qa_0069`** (`historical_place_fact`) · EvidR@5=`0.0` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.0` · F1=`0.6829`
+  - *Gold:* `['tap_12_trang_0380']` · *Top-5 Retrieved:* `['tap_13_trang_0030', 'tap_13_trang_0186', 'tap_11_trang_0362', 'tap_11_trang_0426', 'tap_13_trang_0139']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên đường suy luận đồ thị, Khu tự trị Tây Bắc bao gồm tỉnh Sơn La, tỉnh Lai Châu và thị xã Nghĩa Lộ.
+- **`qa_0082`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2857`
+  - *Gold:* `['tap_01_trang_0494']` · *Top-5 Retrieved:* `['tap_01_trang_0472', 'tap_01_trang_0485', 'tap_01_trang_0509', 'tap_01_trang_0571', 'tap_01_trang_0461']` · *Cited:* `['tap_01_trang_0472']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào cho biết thành Khu Túc (trung tâm chính trị của vương quốc Lâm Ấp) được đổi tên thành tên gọi khác hay ý nghĩa của tên gọi mới đó [tap_01_trang_0472].
+- **`qa_0084`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.4737`
+  - *Gold:* `['tap_02_trang_0029']` · *Top-5 Retrieved:* `['tap_02_trang_0171', 'tap_02_trang_0117', 'tap_02_trang_0116', 'tap_01_trang_0330', 'tap_01_trang_0282']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến "Hồng Châu" thời Lý hay việc vùng đất này được gọi là hai phủ nào thời Lê và thuộc địa phương nào của tỉnh Hải Dương hiện nay.
+- **`qa_0106`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2439`
+  - *Gold:* `['tap_03_trang_0516']` · *Top-5 Retrieved:* `['tap_01_trang_0277', 'tap_02_trang_0171', 'tap_05_trang_0531', 'tap_06_trang_0253', 'tap_01_trang_0236']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến tên gọi khác của núi Lưỡng Kiên.
+- **`qa_0114`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.396`
+  - *Gold:* `['tap_04_trang_0382']` · *Top-5 Retrieved:* `['tap_06_trang_0205', 'tap_06_trang_0174', 'tap_06_trang_0206', 'tap_03_trang_0386', 'tap_06_trang_0207']` · *Cited:* `['tap_03_trang_0386']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về sự thay đổi tên gọi hay tên tục của làng Thượng Yên Quyết và Hạ Yên Quyết. Tài liệu chỉ ghi nhận việc con cháu thân thuộc của thủ lĩnh Trần Tuân bị bắt đổi họ 
+- **`qa_0117`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2295`
+  - *Gold:* `['tap_04_trang_0457']` · *Top-5 Retrieved:* `['tap_05_trang_0110', 'tap_05_trang_0310', 'tap_13_trang_0465', 'tap_06_trang_0376', 'tap_02_trang_0174']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến "đạo Trường Đồn" hoặc việc đổi tên đơn vị này dưới thời Nguyễn Ánh ở Nam Bộ. Do đó, tôi không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0118`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3721`
+  - *Gold:* `['tap_04_trang_0475']` · *Top-5 Retrieved:* `['tap_04_trang_0336', 'tap_04_trang_0474', 'tap_04_trang_0481', 'tap_04_trang_0480', 'tap_04_trang_0337']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến việc Nguyễn Ánh đổi tên thành Quy Nhơn sau khi chiếm được tòa thành này.
+- **`qa_0120`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.381`
+  - *Gold:* `['tap_05_trang_0097']` · *Top-5 Retrieved:* `['tap_05_trang_0039', 'tap_06_trang_0200', 'tap_02_trang_0174', 'tap_05_trang_0091', 'tap_05_trang_0092']` · *Cited:* `['tap_05_trang_0039', 'tap_05_trang_0092']`
+  - *Trả lời:* Dựa trên các bằng chứng văn bản được cung cấp, không có thông tin về việc phủ Gia Định được đổi tên thành đơn vị hành chính nào vào năm 1802 [tap_05_trang_0039], [tap_05_trang_0092].
+- **`qa_0123`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.274`
+  - *Gold:* `['tap_05_trang_0126']` · *Top-5 Retrieved:* `['tap_05_trang_0547', 'tap_05_trang_0618', 'tap_05_trang_0543', 'tap_05_trang_0544', 'tap_05_trang_0274']` · *Cited:* `['tap_05_trang_0618', 'tap_05_trang_0543']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào cho thấy tỉnh Phiên An được đổi tên thành tỉnh khác vào năm 1833; các tài liệu chỉ đề cập Phiên An là một trong năm trấn của Gia Định [tap_05_trang_0618] và l
+- **`qa_0127`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3902`
+  - *Gold:* `['tap_05_trang_0481']` · *Top-5 Retrieved:* `['tap_01_trang_0179', 'tap_01_trang_0282', 'tap_02_trang_0031', 'tap_01_trang_0490', 'tap_01_trang_0178']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về hai tiểu quốc Hỏa Xá và Thủy Xá hay tên gọi chung của họ.
+- **`qa_0130`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2791`
+  - *Gold:* `['tap_06_trang_0278']` · *Top-5 Retrieved:* `['tap_04_trang_0377', 'tap_02_trang_0146', 'tap_02_trang_0116', 'tap_03_trang_0312', 'tap_06_trang_0323']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc huyện Lang Tài thời nhà Nguyễn hiện nay có tên gọi là huyện gì [không đủ bằng chứng].
+- **`qa_0134`** (`name_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2368`
+  - *Gold:* `['tap_07_trang_0313']` · *Top-5 Retrieved:* `['tap_07_trang_0310', 'tap_07_trang_0314', 'tap_07_trang_0321', 'tap_07_trang_0311', 'tap_07_trang_0383']` · *Cited:* `['tap_07_trang_0314']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, văn bản chỉ nêu phong trào Duy tân ở Phú Lâm do Lê Cơ lãnh đạo thuộc "làng X phủ TB thuộc tỉnh Quảng Nam" [tap_07_trang_0314], không có thông tin về "Huyện Hà Đông" hay việc huyện n
+- **`qa_0143`** (`administrative_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3871`
+  - *Gold:* `['tap_02_trang_0098']` · *Top-5 Retrieved:* `['tap_02_trang_0620', 'tap_02_trang_0174', 'tap_04_trang_0408', 'tap_02_trang_0374', 'tap_02_trang_0171']` · *Cited:* `['tap_02_trang_0374', 'tap_02_trang_0171']`
+  - *Trả lời:* Dựa trên các tài liệu được cung cấp, không có thông tin cụ thể về tên gọi đơn vị hành chính cấp cơ sở ở khu vực miền núi vào thế kỷ X. Tài liệu chỉ đề cập đến các tên gọi dùng cho miền núi như "trại" và "sách" [tap_02_tr
+- **`qa_0165`** (`administrative_evolution`) · EvidR@5=`1.0` · Corr=`0.5` · Faith=`0.5` · CiteR=`1.0` · F1=`0.8913`
+  - *Gold:* `['tap_06_trang_0358']` · *Top-5 Retrieved:* `['tap_06_trang_0355', 'tap_07_trang_0054', 'tap_06_trang_0358', 'tap_06_trang_0354', 'tap_06_trang_0356']` · *Cited:* `['tap_06_trang_0358']`
+  - *Trả lời:* Theo Nghị định ngày 5-1-1876 của Thống đốc Nam Kỳ, địa bàn Nam Kỳ được chia thành 4 khu vực hành chính lớn gồm: - Khu vực Sài Gòn: gồm 5 tiểu khu Tây Ninh, Thù Dầu Một, Biên Hòa, Bà Rịa và Gia Định [tap_06_trang_0358]. -
+- **`qa_0167`** (`administrative_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2857`
+  - *Gold:* `['tap_06_trang_0357']` · *Top-5 Retrieved:* `['tap_06_trang_0356', 'tap_08_trang_0395', 'tap_08_trang_0407', 'tap_08_trang_0403', 'tap_02_trang_0240']` · *Cited:* `['tap_06_trang_0356']`
+  - *Trả lời:* Dựa trên bằng chứng được cung cấp, văn bản chỉ nêu chính quyền thực dân Pháp đã thành lập xong hai thành phố lớn ở Nam Kỳ là Sài Gòn và Chợ Lớn [tap_06_trang_0356], nhưng không cung cấp thông tin chi tiết về ngày tháng n
+- **`qa_0174`** (`administrative_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3778`
+  - *Gold:* `['tap_10_trang_0433']` · *Top-5 Retrieved:* `['tap_10_trang_0434', 'tap_10_trang_0076', 'tap_10_trang_0435', 'tap_10_trang_0495', 'tap_10_trang_0128']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về Sắc lệnh số 120/SL hay ngày tháng năm ban hành và mục đích thành lập các Liên khu của Chính phủ Việt Nam Dân chủ Cộng hòa.
+- **`qa_0184`** (`administrative_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.5397`
+  - *Gold:* `['tap_11_trang_0299']` · *Top-5 Retrieved:* `['tap_11_trang_0248', 'tap_11_trang_0137', 'tap_11_trang_0122', 'tap_11_trang_0121', 'tap_11_trang_0343']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc thành lập hai đơn vị cấp liên khu tại địa bàn Nam Bộ từ năm 1951 để thay thế cho các khu trước đó.
+- **`qa_0185`** (`administrative_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2804`
+  - *Gold:* `['tap_11_trang_0060']` · *Top-5 Retrieved:* `['tap_11_trang_0089', 'tap_11_trang_0130', 'tap_11_trang_0123', 'tap_11_trang_0273', 'tap_11_trang_0250']` · *Cited:* `['tap_11_trang_0089']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc thực dân Pháp thay đổi quy chế hành chính - quân sự của Tây Nguyên đối với Trung Phần từ tháng 2 năm 1952. Các tài liệu chỉ đề cập đến việc Pháp dùng "ba 
+- **`qa_0198`** (`administrative_evolution`) · EvidR@5=`1.0` · Corr=`1.0` · Faith=`0.5` · CiteR=`1.0` · F1=`0.55`
+  - *Gold:* `['tap_15_trang_0383']` · *Top-5 Retrieved:* `['tap_15_trang_0383', 'tap_06_trang_0036', 'tap_05_trang_0141', 'tap_06_trang_0362', 'tap_14_trang_0278']` · *Cited:* `['tap_15_trang_0383']`
+  - *Trả lời:* Tính đến giữa năm 2000, hệ thống đơn vị hành chính của Việt Nam có: - 61 tỉnh, thành phố trực thuộc trung ương [tap_15_trang_0383]. - 614 huyện, quận (trong đó có 596 huyện, quận đã đạt tiêu chí nhất định) [tap_15_trang_
+- **`qa_0199`** (`administrative_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.5789`
+  - *Gold:* `['tap_14_trang_0051']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:01', 'tap_06_trang_0212', 'tap_06_trang_0363', 'tap_12_trang_0380', 'tap_06_trang_0282']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc tỉnh Hà Tây sáp nhập vào thành phố Hà Nội.
+- **`qa_0213`** (`administrative_evolution`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3448`
+  - *Gold:* `['Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:79', 'chg:2025-07-01:p:48', 'chg:2025-07-01:p:31', 'chg:2025-07-01:p:92', 'chg:2025-07-01:p:37']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng văn bản được cung cấp, không có thông tin về việc sắp xếp hoặc sáp nhập tỉnh Bình Định theo Nghị quyết 202/2025/QH15.
+- **`qa_0222`** (`historical_to_current_mapping`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1818`
+  - *Gold:* `['tap_01_trang_0082']` · *Top-5 Retrieved:* `['tap_02_trang_0111', 'tap_01_trang_0138', 'tap_01_trang_0076', 'tap_01_trang_0445', 'tap_02_trang_0101']` · *Cited:* `['tap_02_trang_0111']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào ghi chép về việc Hùng Vương đóng đô tại Phong Châu khi lập nước Văn Lang; chỉ có thông tin Hoàng tử Long Đinh (thời Lê Đại Hành) làm Ngự Man vương ở Phong Châ
+- **`qa_0245`** (`historical_to_current_mapping`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3673`
+  - *Gold:* `['tap_02_trang_0116']` · *Top-5 Retrieved:* `['tap_01_trang_0259', 'tap_09_trang_0665', 'tap_10_trang_0101', 'tap_02_trang_0142', 'tap_10_trang_0051']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến "Đạo Hải Đông" thời Tiền Lê hay sự tương ứng của nó với tỉnh nào của Việt Nam ngày nay.
+- **`qa_0257`** (`historical_to_current_mapping`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.25`
+  - *Gold:* `['tap_02_trang_0568']` · *Top-5 Retrieved:* `['tap_02_trang_0368', 'tap_01_trang_0283', 'tap_01_trang_0313', 'tap_06_trang_0324', 'tap_03_trang_0483']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về làng Nguyễn Xá, huyện Đông Thành hay danh sĩ Bạch Liêu thời Trần. Do đó, tôi không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0272`** (`historical_to_current_mapping`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`0.5` · CiteR=`0.0` · F1=`0.2812`
+  - *Gold:* `['tap_03_trang_0562']` · *Top-5 Retrieved:* `['tap_05_trang_0471', 'tap_05_trang_0113', 'tap_06_trang_0278', 'tap_06_trang_0272', 'tap_02_trang_0447']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến huyện Thiên Lộc thuộc trấn Nghệ An xưa hay quê hương của danh tướng Đặng Dung thời Hậu Trần. Do đó, tôi không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0276`** (`historical_to_current_mapping`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`0.0` · CiteR=`0.0` · F1=`0.3396`
+  - *Gold:* `['tap_03_trang_0605']` · *Top-5 Retrieved:* `['tap_02_trang_0453', 'tap_01_trang_0218', 'tap_01_trang_0227', 'tap_03_trang_0215', 'tap_05_trang_0168']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về làng Nhị Khê, huyện Thượng Phúc hay danh nhân Nguyễn Trãi. Do đó, không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0278`** (`historical_to_current_mapping`) · EvidR@5=`0.0` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2182`
+  - *Gold:* `['tap_04_trang_0055']` · *Top-5 Retrieved:* `['tap_04_trang_0206', 'tap_04_trang_0154', 'tap_06_trang_0139', 'tap_04_trang_0183', 'tap_04_trang_0099']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên đường suy luận đồ thị, Đoàn Thành hiện nay thuộc Tỉnh Lạng Sơn. Tuy nhiên, trong các bằng chứng văn bản được cung cấp không có thông tin về việc thế lực nhà Mạc từ Cao Bằng tiến chiếm Đoàn Thành vào thế kỷ XVII.
+- **`qa_0286`** (`historical_to_current_mapping`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.5128`
+  - *Gold:* `['tap_04_trang_0370']` · *Top-5 Retrieved:* `['tap_05_trang_0284', 'tap_05_trang_0267', 'tap_05_trang_0282', 'tap_02_trang_0244', 'tap_03_trang_0304']` · *Cited:* `['tap_05_trang_0282']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào cho biết huyện Đông An xưa nay là huyện nào của tỉnh Hưng Yên [tap_05_trang_0282].
+- **`qa_0295`** (`historical_to_current_mapping`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`0.5` · CiteR=`0.0` · F1=`0.3404`
+  - *Gold:* `['tap_05_trang_0555']` · *Top-5 Retrieved:* `['tap_04_trang_0377', 'tap_05_trang_0556', 'tap_06_trang_0278', 'tap_06_trang_0272', 'tap_06_trang_0049']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến làng Phú Thị, huyện Gia Lâm hay việc Cao Bá Quát quê ở đây và hiện nay thuộc thành phố nào.
+- **`qa_0300`** (`historical_to_current_mapping`) · EvidR@5=`1.0` · Corr=`1.0` · Faith=`0.5` · CiteR=`1.0` · F1=`0.4681`
+  - *Gold:* `['tap_06_trang_0278']` · *Top-5 Retrieved:* `['tap_01_trang_0433', 'tap_05_trang_0363', 'tap_02_trang_0095', 'tap_03_trang_0194', 'tap_06_trang_0278']` · *Cited:* `['tap_06_trang_0278']`
+  - *Trả lời:* Thông tin trong bằng chứng cho biết Hoàng Bật Đạt (không phải Phạm Bành) từng được cử làm Tri huyện huyện Lang Tài, và huyện Lang Tài này nay là huyện Lương Tài, tỉnh Bắc Ninh [tap_06_trang_0278].
+- **`qa_0302`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.4211`
+  - *Gold:* `['tap_02_trang_0245']` · *Top-5 Retrieved:* `['tap_05_trang_0275', 'tap_05_trang_0268', 'tap_03_trang_0209', 'tap_03_trang_0449', 'tap_02_trang_0630']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc tổ chức khơi đào dòng sông nào vào năm 1089 dưới triều Lý.
+- **`qa_0305`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2535`
+  - *Gold:* `['tap_02_trang_0529']` · *Top-5 Retrieved:* `['tap_10_trang_0243', 'tap_02_trang_0421', 'tap_02_trang_0538', 'tap_02_trang_0536', 'tap_02_trang_0527']` · *Cited:* `['tap_02_trang_0536']`
+  - *Trả lời:* Thông tin trong các bằng chứng cung cấp không nêu rõ ngày cụ thể tướng Ô Mã Nhi tấn công vào địa điểm nào, chỉ ghi nhận rằng sau khi đạo quân của Toa Đô bị chặn đánh ở Tây Kết, Ô Mã Nhi và Lưu Khuê đã lấy thuyền nhẹ chạy
+- **`qa_0309`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2778`
+  - *Gold:* `['tap_03_trang_0496']` · *Top-5 Retrieved:* `['tap_05_trang_0522', 'tap_09_trang_0730', 'tap_10_trang_0216', 'tap_04_trang_0296', 'tap_06_trang_0181']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về cuộc nổi dậy do "Lê Ý" lãnh đạo.
+- **`qa_0312`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.0` · F1=`0.4364`
+  - *Gold:* `['tap_04_trang_0272']` · *Top-5 Retrieved:* `['tap_04_trang_0296', 'tap_06_trang_0181', 'tap_09_trang_0633', 'tap_05_trang_0542', 'tap_04_trang_0275']` · *Cited:* `['tap_04_trang_0275']`
+  - *Trả lời:* Cuộc khởi nghĩa do Thoan và Thiều lãnh đạo diễn ra vào khoảng những năm 40 của thế kỷ XVIII [tap_04_trang_0275], tại sách Đông Quang, huyện Trấn An (nay thuộc tỉnh Yên Bái) thuộc trấn Hưng Hóa, Đàng Ngoài [tap_04_trang_0
+- **`qa_0316`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.381`
+  - *Gold:* `['tap_04_trang_0377']` · *Top-5 Retrieved:* `['tap_03_trang_0485', 'tap_04_trang_0402', 'tap_04_trang_0400', 'tap_04_trang_0454', 'tap_04_trang_0645']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về sự kiện quân sự nào xảy ra tại kinh thành Thăng Long vào tháng 12 năm 1787.
+- **`qa_0323`** (`event_place_reasoning`) · EvidR@5=`1.0` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.0` · F1=`0.4058`
+  - *Gold:* `['tap_05_trang_0553']` · *Top-5 Retrieved:* `['tap_05_trang_0553', 'tap_05_trang_0555', 'tap_05_trang_0554', 'tap_05_trang_0550', 'tap_06_trang_0050']` · *Cited:* `['tap_05_trang_0554', 'tap_05_trang_0555']`
+  - *Trả lời:* Cuộc nổi dậy tại hai huyện Hà Âm và Hà Dương diễn ra từ những năm cuối triều Minh Mệnh với các cuộc nổi dậy nhỏ lẻ [tap_05_trang_0554], phát triển mạnh vào năm 1841 - 1842 [tap_05_trang_0554] và kéo dài cho đến năm 1846 
+- **`qa_0332`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2564`
+  - *Gold:* `['tap_07_trang_0144']` · *Top-5 Retrieved:* `['tap_14_trang_0410', 'tap_10_trang_0071', 'tap_14_trang_0411', 'tap_10_trang_0481', 'tap_15_trang_0173']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng văn bản được cung cấp, không có thông tin về hạ tầng thông tin liên lạc tại Hà Nội vào năm 1903.
+- **`qa_0360`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2667`
+  - *Gold:* `['tap_11_trang_0418']` · *Top-5 Retrieved:* `['tap_12_trang_0219', 'tap_12_trang_0031', 'tap_11_trang_0430', 'tap_11_trang_0497', 'tap_11_trang_0442']` · *Cited:* `['tap_11_trang_0442']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, văn bản không nêu rõ ngày chính thức khai mạc của Hội nghị quốc tế Giơnevơ năm 1954, chỉ cung cấp thông tin về ngày ký hiệp định đình chỉ chiến sự là ngày 20 tháng 7 năm 1954 và côn
+- **`qa_0361`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2368`
+  - *Gold:* `['tap_12_trang_0265']` · *Top-5 Retrieved:* `['tap_06_trang_0341', 'tap_04_trang_0271', 'tap_06_trang_0048', 'tap_07_trang_0465', 'tap_06_trang_0297']` · *Cited:* `['tap_07_trang_0465']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về ngày tháng năm bùng nổ của phong trào "đồng khởi" tại Thủ Dầu Một. Các tài liệu chỉ đề cập đến một cánh quân của Buluk Amprah thuộc lưu vực sông Dak Hôch (Thủ 
+- **`qa_0368`** (`event_place_reasoning`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.5753`
+  - *Gold:* `['tap_13_trang_0359']` · *Top-5 Retrieved:* `['tap_13_trang_0465', 'tap_13_trang_0476', 'tap_13_trang_0347', 'tap_10_trang_0215', 'tap_10_trang_0400']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về trận đánh cụ thể của lực lượng vũ trang Quân khu IX diễn ra vào đêm 6 rạng ngày 7 tháng 4 năm 1972 tại Đồng bằng sông Cửu Long.
+- **`qa_0371`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1351`
+  - *Gold:* `['tap_01_trang_0222', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:79', 'chg:2025-07-01:p:31', 'chg:2025-07-01:p:68', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:75']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về địa danh Ngọc Lâm hay bà Thánh Thiên, do đó không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0373`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.5047`
+  - *Gold:* `['tap_01_trang_0384', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_01_trang_0384', 'tap_01_trang_0426', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96', 'chg:2025-07-01:p:80']` · *Cited:* `['tap_01_trang_0384', 'chg:2025-07-01:p:80', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96']`
+  - *Trả lời:* Quê hương của hào trưởng Khúc Thừa Dụ tại làng Cúc Bồ (tên cổ là Gọc) thuộc tỉnh Hải Dương [tap_01_trang_0384]. Sau Nghị quyết 202/2025/QH15, địa danh này vẫn trực thuộc tỉnh Hải Dương vì nghị quyết trên không thực hiện 
+- **`qa_0374`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.3137`
+  - *Gold:* `['tap_01_trang_0414', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_01_trang_0414', 'tap_05_trang_0521', 'tap_10_trang_0348', 'tap_05_trang_0535', 'tap_06_trang_0049']` · *Cited:* `['tap_01_trang_0414']`
+  - *Trả lời:* Xã Hạ Bì (nơi tìm thấy bản luật lệ Mường trong gia phả họ Quách) trước năm 2025 thuộc tỉnh Hòa Bình [tap_01_trang_0414]. Do ngữ cảnh không cung cấp thông tin về đợt sắp xếp cấp tỉnh năm 2025, nên không đủ bằng chứng để x
+- **`qa_0375`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.6`
+  - *Gold:* `['tap_02_trang_0029', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:01', 'chg:2025-07-01:p:79', 'chg:2025-07-01:p:31', 'chg:2025-07-01:p:46', 'chg:2025-07-01:p:12']` · *Cited:* `['chg:2025-07-01:p:31']`
+  - *Trả lời:* Trước năm 2025, vùng Hạ Hồng (một phần của Hồng Châu) thuộc tỉnh Hải Dương [Hạ Hồng -> partOf -> Tỉnh Hải Dương]. Sau Nghị quyết 202/2025/QH15 (hiệu lực từ 01/07/2025), tỉnh Hải Dương được sáp nhập cùng Thành phố Hải Phò
+- **`qa_0377`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1818`
+  - *Gold:* `['tap_02_trang_0106', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:92', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:75', 'chg:2025-07-01:p:68', 'chg:2025-07-01:p:96']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về vị trí hành chính của Trang Xạ Sơn trước và sau năm 2025. Do đó, tôi không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0378`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.433`
+  - *Gold:* `['tap_02_trang_0125', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_02_trang_0620', 'tap_02_trang_0125', 'chg:2025-07-01:p:46', 'chg:2025-07-01:p:01', 'chg:2025-07-01:p:20']` · *Cited:* `['tap_02_trang_0620', 'tap_02_trang_0125', 'chg:2025-07-01:p:46', 'chg:2025-07-01:p:01', 'chg:2025-07-01:p:20']`
+  - *Trả lời:* Kinh đô Indrapura (làng Đồng Dương) của vương quốc Champa cuối thế kỷ IX nằm trên địa bàn tỉnh Quảng Nam [tap_02_trang_0620], [tap_02_trang_0125]. Sau Nghị quyết 202/2025/QH15, địa danh này vẫn trực thuộc tỉnh Quảng Nam 
+- **`qa_0379`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.4198`
+  - *Gold:* `['tap_02_trang_0126', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:82', 'chg:2025-07-01:p:80', 'chg:2025-07-01:p:24', 'chg:2025-07-01:p:75', 'chg:2025-07-01:p:15']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về việc thành Đồ Bàn (Kinh đô Vijaya) thuộc tỉnh nào trước năm 2025 cũng như sau Nghị quyết 202/2025/QH15.
+- **`qa_0381`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`0.0` · CiteR=`0.0` · F1=`0.4118`
+  - *Gold:* `['tap_02_trang_0218', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_02_trang_0279', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:79', 'chg:2025-07-01:p:42', 'chg:2025-07-01:p:40']` · *Cited:* `['chg:2025-07-01:p:40']`
+  - *Trả lời:* Trước năm 2025, châu Bố Chính thuộc xã Diễn Phúc [đường suy luận đồ thị]. Sau Nghị quyết 202/2025/QH15, vùng đất này thuộc tỉnh Nghệ An (do tỉnh Nghệ An giữ nguyên địa giới, không thực hiện sáp nhập đơn vị hành chính cấp
+- **`qa_0382`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.0` · F1=`0.4494`
+  - *Gold:* `['tap_02_trang_0227', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:31', 'tap_02_trang_0226', 'tap_02_trang_0227', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96']` · *Cited:* `['tap_02_trang_0226', 'chg:2025-07-01:p:31', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96']`
+  - *Trả lời:* Địa điểm Bố Hải Khẩu trước sắp xếp hành chính năm 2025 thuộc tỉnh Thái Bình [tap_02_trang_0226]. Sau Nghị quyết 202/2025/QH15, địa điểm này vẫn thuộc tỉnh Thái Bình do không nằm trong danh sách các đơn vị hành chính bị s
+- **`qa_0383`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.4835`
+  - *Gold:* `['tap_02_trang_0349', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_02_trang_0347', 'tap_02_trang_0349', 'tap_02_trang_0350', 'tap_02_trang_0448', 'tap_03_trang_0300']` · *Cited:* `['tap_02_trang_0349']`
+  - *Trả lời:* Hai ấp Thần Khê và Cả Lũ (miền Tiên Hưng) trước năm 2025 thuộc huyện Hưng Hà, tỉnh Thái Bình [tap_02_trang_0349]. Tuy nhiên, ngữ cảnh cung cấp không có thông tin về đợt sáp nhập cấp tỉnh năm 2025 nên không đủ bằng chứng 
+- **`qa_0384`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3363`
+  - *Gold:* `['tap_02_trang_0434', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:46', 'chg:2025-07-01:p:01', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:31', 'chg:2025-07-01:p:56']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên dữ liệu cung cấp, không có thông tin về việc nhà Trần đổi hai châu Ô, Lý thành châu Thuận và châu Hóa năm 1307 hay địa bàn đó kéo dài tới tỉnh cũ nào của miền Trung. Do đó, không đủ bằng chứng để xác định phần đ
+- **`qa_0386`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1412`
+  - *Gold:* `['tap_02_trang_0447', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:96', 'chg:2025-07-01:p:86', 'chg:2025-07-01:p:92', 'chg:2025-07-01:p:56', 'chg:2025-07-01:p:25']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về "Điền trang A Sào", "Trần Liễu" hay "sông Hóa" trong đường suy luận đồ thị và văn bản truy xuất. Do đó, không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0392`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3621`
+  - *Gold:* `['tap_02_trang_0512', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:12', 'chg:2025-07-01:p:38', 'chg:2025-07-01:p:46', 'chg:2025-07-01:p:01', 'chg:2025-07-01:p:42']` · *Cited:* `['chg:2025-07-01:p:12', 'chg:2025-07-01:p:38', 'chg:2025-07-01:p:46', 'chg:2025-07-01:p:01', 'chg:2025-07-01:p:42']`
+  - *Trả lời:* Dựa trên dữ liệu được cung cấp, không có thông tin về việc châu Thủy Vĩ tương ứng với hai tỉnh miền núi nào, cũng như không có bằng chứng về việc sáp nhập hai tỉnh nào thành tỉnh mới sau Nghị quyết 202/2025/QH15. Các bằn
+- **`qa_0393`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.3918`
+  - *Gold:* `['tap_02_trang_0550', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_02_trang_0550', 'chg:2025-07-01:p:25', 'chg:2025-07-01:p:79', 'tap_02_trang_0373', 'chg:2025-07-01:p:82']` · *Cited:* `['tap_02_trang_0550']`
+  - *Trả lời:* Hương Mạn Đe thuộc châu Hoàng (nơi có bia chùa Phúc Minh - Ông Lâu) trước năm 2025 thuộc tỉnh Thái Bình [tap_02_trang_0550]. Dựa trên các bằng chứng được cung cấp, không có thông tin về việc sắp xếp đơn vị hành chính năm
+- **`qa_0395`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2766`
+  - *Gold:* `['tap_02_trang_0567', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:20', 'chg:2025-07-01:p:14', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:38', 'chg:2025-07-01:p:48']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về tỉnh quản lý châu Bố Chính trước năm 2025 cũng như thông tin về việc thay đổi địa giới hành chính của khu vực này sau Nghị quyết 202/2025/QH15. Do đó, không đủ
+- **`qa_0396`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.25`
+  - *Gold:* `['tap_02_trang_0568', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:01', 'chg:2025-07-01:p:46', 'chg:2025-07-01:p:48', 'chg:2025-07-01:p:31', 'chg:2025-07-01:p:92']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về xã Hạ Lạc, huyện Thanh Lâm hay nhân vật Hạ Nghi, cũng như không có dữ liệu về việc sắp xếp các đơn vị hành chính này trong Nghị quyết 202/2025/QH15. Do đó, khô
+- **`qa_0397`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2892`
+  - *Gold:* `['tap_02_trang_0568', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:33', 'chg:2025-07-01:p:15', 'chg:2025-07-01:p:66', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về xã Song Khê, huyện Yên Dũng hay việc sắp xếp đơn vị hành chính liên quan đến địa danh này trong Nghị quyết 202/2025/QH15. Do đó, không đủ bằng chứng để trả lời
+- **`qa_0398`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2619`
+  - *Gold:* `['tap_02_trang_0569', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:42', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:40', 'chg:2025-07-01:p:04', 'chg:2025-07-01:p:20']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về xã Lũng Động, huyện Chí Linh hay Trạng nguyên Mạc Đĩnh Chi để xác định đơn vị hành chính cấp tỉnh trước và sau năm 2025.
+- **`qa_0399`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.15`
+  - *Gold:* `['tap_02_trang_0571', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:25', 'chg:2025-07-01:p:79', 'chg:2025-07-01:p:37', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về xã Ba Lỗ, huyện Tân Phúc hay quê hương Đoàn Xuân Lôi. Do đó, không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0400`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2025`
+  - *Gold:* `['tap_02_trang_0571', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:42', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:40', 'chg:2025-07-01:p:04', 'chg:2025-07-01:p:20']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về huyện Nha Nghi thời Trần hoặc sự tương ứng của địa danh này với các huyện, tỉnh hiện nay. Do đó, không đủ bằng chứng để trả lời câu hỏi.
+- **`qa_0403`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.4773`
+  - *Gold:* `['tap_02_trang_0618', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_02_trang_0618', 'chg:2025-07-01:p:92', 'chg:2025-07-01:p:66', 'chg:2025-07-01:p:33', 'chg:2025-07-01:p:01']` · *Cited:* `['tap_02_trang_0618']`
+  - *Trả lời:* Núi Yên Phụ là nơi diễn ra cuộc nổi dậy của Ngô Bệ (1344–1360) và trước năm 2025 thuộc tỉnh Hải Dương [tap_02_trang_0618]. Sau Nghị quyết 202/2025/QH15, không có thông tin về việc thay đổi địa giới hành chính đối với tỉn
+- **`qa_0405`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.4719`
+  - *Gold:* `['tap_03_trang_0081', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_03_trang_0081', 'chg:2025-07-01:p:96', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:80', 'chg:2025-07-01:p:91']` · *Cited:* `['tap_03_trang_0081', 'chg:2025-07-01:p:80', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:91', 'chg:2025-07-01:p:96']`
+  - *Trả lời:* Cửa biển Nhật Lệ nơi Đặng Tất đánh tan quân Phạm Thế Căng năm Mậu Tý thuộc thị xã Đồng Hới, tỉnh Quảng Bình [tap_03_trang_0081]. Sau Nghị quyết 202/2025/QH15, địa danh này vẫn trực thuộc tỉnh Quảng Bình vì không nằm tron
+- **`qa_0406`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`1.0` · Faith=`0.5` · CiteR=`0.5` · F1=`0.6364`
+  - *Gold:* `['tap_03_trang_0130', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_03_trang_0578', 'chg:2025-07-01:p:91', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:24', 'chg:2025-07-01:p:08']` · *Cited:* `['chg:2025-07-01:p:24']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp: - Trước năm 2025, thành Xương Giang thuộc tỉnh Bắc Giang [chg:2025-07-01:p:24]. - Sau Nghị quyết 202/2025/QH15 (có hiệu lực từ 01/07/2025), toàn bộ diện tích của tỉnh Bắc Giang và t
+- **`qa_0408`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3101`
+  - *Gold:* `['tap_03_trang_0286', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:51', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:22', 'chg:2025-07-01:p:25', 'chg:2025-07-01:p:38']` · *Cited:* `['chg:2025-07-01:p:51', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:22', 'chg:2025-07-01:p:25', 'chg:2025-07-01:p:38']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào về việc sắp xếp hay sáp nhập Tỉnh Quảng Nam theo Nghị quyết 202/2025/QH15 [chg:2025-07-01:p:51, chg:2025-07-01:p:12, chg:2025-07-01:p:22, chg:2025-07-01:p:25,
+- **`qa_0411`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.6216`
+  - *Gold:* `['tap_03_trang_0313', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_03_trang_0313', 'chg:2025-07-01:p:20', 'chg:2025-07-01:p:14', 'chg:2025-07-01:p:42', 'chg:2025-07-01:p:12']` · *Cited:* `['tap_03_trang_0313']`
+  - *Trả lời:* Làng Kính Chủ thời Lê – Nguyễn thuộc tỉnh Hải Dương [tap_03_trang_0313]. Sau Nghị quyết 202/2025/QH15, địa danh này hiện nay là thôn Dương Nham, xã Phạm Mệnh, huyện Kinh Môn, tỉnh Hải Dương [tap_03_trang_0313].
+- **`qa_0414`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.5636`
+  - *Gold:* `['tap_03_trang_0460', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:33', 'chg:2025-07-01:p:48', 'chg:2025-07-01:p:31', 'chg:2025-07-01:p:92', 'chg:2025-07-01:p:79']` · *Cited:* `['chg:2025-07-01:p:31']`
+  - *Trả lời:* Dựa trên bằng chứng được cung cấp, không có thông tin về xã Hùng Thắng thuộc huyện Thanh Lâm, phủ Nam Sách hay nghệ nhân Đặng Huyền Thông. Tuy nhiên, theo Nghị quyết 202/2025/QH15, từ ngày 01/07/2025, Tỉnh Hải Dương được
+- **`qa_0415`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.56`
+  - *Gold:* `['tap_03_trang_0502', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_03_trang_0502', 'tap_03_trang_0431', 'chg:2025-07-01:p:38', 'chg:2025-07-01:p:01', 'chg:2025-07-01:p:42']` · *Cited:* `['tap_03_trang_0502']`
+  - *Trả lời:* Địa danh Hoa Dương trước năm 2025 thuộc tỉnh Thái Bình [tap_03_trang_0502]. Sau Nghị quyết 202/2025/QH15, địa danh này vẫn trực thuộc tỉnh Thái Bình do không có thông tin thay đổi địa giới đối với tỉnh này trong văn bản 
+- **`qa_0416`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1972`
+  - *Gold:* `['tap_03_trang_0518', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:82', 'chg:2025-07-01:p:96', 'chg:2025-07-01:p:80', 'chg:2025-07-01:p:91', 'chg:2025-07-01:p:24']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về vị trí hành chính của Châu Thu Vật trước và sau năm 2025. Do đó, không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0417`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.4198`
+  - *Gold:* `['tap_03_trang_0520', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_03_trang_0520', 'tap_05_trang_0468', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96', 'chg:2025-07-01:p:37']` · *Cited:* `['tap_03_trang_0520']`
+  - *Trả lời:* Trước năm 2025, huyện Mỹ Lương thuộc tỉnh Hòa Bình [tap_03_trang_0520]. Sau đợt sắp xếp năm 2025, không có thông tin trong bằng chứng cho thấy tỉnh Hòa Bình bị sáp nhập hay thay đổi, nên huyện Mỹ Lương vẫn trực thuộc tỉn
+- **`qa_0418`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.5714`
+  - *Gold:* `['tap_03_trang_0567', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_03_trang_0567', 'chg:2025-07-01:p:20', 'chg:2025-07-01:p:31', 'chg:2025-07-01:p:42', 'chg:2025-07-01:p:12']` · *Cited:* `['tap_03_trang_0567']`
+  - *Trả lời:* Làng Dĩnh Kê, huyện Phượng Nhỡn (quê hương Giáp Hải) trước năm 2025 thuộc tỉnh Bắc Giang [tap_03_trang_0567]. Sau Nghị quyết 202/2025/QH15, địa danh này vẫn trực thuộc tỉnh Bắc Giang do không có thông tin thay đổi đối vớ
+- **`qa_0421`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.5319`
+  - *Gold:* `['tap_03_trang_0596', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_03_trang_0596', 'chg:2025-07-01:p:20', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:42', 'chg:2025-07-01:p:40']` · *Cited:* `['tap_03_trang_0596']`
+  - *Trả lời:* Làng Phương Lai, huyện Vũ Tiên xưa (quê hương Nguyễn Bảo) trước năm 2025 thuộc tỉnh Thái Bình [tap_03_trang_0596]. Sau Nghị quyết 202/2025/QH15, địa danh này vẫn trực thuộc tỉnh Thái Bình do không có thông tin thay đổi đ
+- **`qa_0422`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1519`
+  - *Gold:* `['tap_03_trang_0600', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_15_trang_0212', 'tap_01_trang_0282', 'tap_01_trang_0313', 'tap_05_trang_0578', 'chg:2025-07-01:p:48']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào đề cập đến danh sĩ Nguyễn Dữ, làng Đỗ Tùng hay huyện Trường Tân. Do đó, tôi không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0423`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.561`
+  - *Gold:* `['tap_03_trang_0615', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_03_trang_0615', 'tap_03_trang_0616', 'chg:2025-07-01:p:25', 'chg:2025-07-01:p:38', 'chg:2025-07-01:p:56']` · *Cited:* `['tap_03_trang_0615']`
+  - *Trả lời:* Xã Phúc Khê, huyện Thanh Quan (quê hương Quách Đình Bảo) trước năm 2025 thuộc tỉnh Thái Bình [tap_03_trang_0615]. Sau Nghị quyết 202/2025/QH15, không có thông tin về việc thay đổi đơn vị hành chính đối với tỉnh Thái Bình
+- **`qa_0424`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1856`
+  - *Gold:* `['tap_03_trang_0620', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:80', 'chg:2025-07-01:p:19', 'chg:2025-07-01:p:79', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về vùng Lập Thạch, Sơn Tây hay Trần Nguyên Hãn, cũng như không có dữ liệu về việc sắp xếp đơn vị hành chính liên quan đến khu vực này trong Nghị quyết 202/2025/QH
+- **`qa_0426`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.6341`
+  - *Gold:* `['tap_04_trang_0048', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_04_trang_0048', 'chg:2025-07-01:p:79', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96']` · *Cited:* `['tap_04_trang_0048']`
+  - *Trả lời:* Châu Nam Bố Chính tương ứng với huyện Bố Trạch, tỉnh Quảng Bình [tap_04_trang_0048]. Sau Nghị quyết 202/2025/QH15, không có thông tin về việc sắp xếp lại đơn vị hành chính đối với tỉnh Quảng Bình, nên vùng đất này vẫn th
+- **`qa_0428`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.5679`
+  - *Gold:* `['tap_04_trang_0275', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_04_trang_0275', 'chg:2025-07-01:p:33', 'chg:2025-07-01:p:22', 'chg:2025-07-01:p:44', 'chg:2025-07-01:p:08']` · *Cited:* `['tap_04_trang_0275']`
+  - *Trả lời:* Huyện Trấn An (nơi có sách Đông Quang) trước năm 2025 thuộc tỉnh Yên Bái [tap_04_trang_0275]. Sau Nghị quyết 202/2025/QH15, không có thông tin về việc thay đổi đơn vị hành chính đối với tỉnh Yên Bái trong các bằng chứng 
+- **`qa_0429`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3455`
+  - *Gold:* `['tap_04_trang_0276', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:24', 'chg:2025-07-01:p:92', 'chg:2025-07-01:p:01', 'chg:2025-07-01:p:79', 'chg:2025-07-01:p:96']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên dữ liệu cung cấp, Cần Dinh thuộc Thành phố Bảo Lộc và là nơi xảy ra một số cuộc nổi dậy nhỏ ở trấn Kinh Bắc. Tuy nhiên, các bằng chứng văn bản không cung cấp thông tin về tỉnh quản lý Cần Dinh trước năm 2025 cũn
+- **`qa_0430`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2619`
+  - *Gold:* `['tap_04_trang_0279', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_04_trang_0296', 'tap_04_trang_0295', 'tap_07_trang_0465', 'tap_04_trang_0271', 'tap_04_trang_0643']` · *Cited:* `['tap_04_trang_0295', 'tap_04_trang_0296']`
+  - *Trả lời:* Cuộc khởi nghĩa của Nguyễn Hữu Cầu bùng nổ ở vùng Sơn Nam [tap_04_trang_0295], [tap_04_trang_0296]. Tuy nhiên, các bằng chứng được cung cấp không có thông tin về việc tỉnh này sáp nhập vào đơn vị hành chính cấp tỉnh nào 
+- **`qa_0431`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`0.5` · CiteR=`0.0` · F1=`0.254`
+  - *Gold:* `['tap_04_trang_0286', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_05_trang_0527', 'chg:2025-07-01:p:33', 'chg:2025-07-01:p:15', 'chg:2025-07-01:p:66', 'chg:2025-07-01:p:80']` · *Cited:* `['chg:2025-07-01:p:33', 'chg:2025-07-01:p:15', 'chg:2025-07-01:p:66', 'chg:2025-07-01:p:80']`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp: - Trước sắp xếp năm 2025, xã Tiên Sơn thuộc tỉnh Bắc Ninh [đường suy luận đồ thị]. - Sau Nghị quyết 202/2025/QH15, không có thông tin về việc sắp xếp đơn vị hành chính đối với tỉnh 
+- **`qa_0432`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.1143`
+  - *Gold:* `['tap_04_trang_0315', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:20', 'chg:2025-07-01:p:14', 'chg:2025-07-01:p:68', 'chg:2025-07-01:p:52', 'chg:2025-07-01:p:42']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về huyện Thần Khê, trấn Sơn Nam hay thủ lĩnh tên Sơn, do đó không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0433`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.0` · F1=`0.4681`
+  - *Gold:* `['tap_04_trang_0328', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:68', 'chg:2025-07-01:p:42', 'chg:2025-07-01:p:12', 'chg:2025-07-01:p:40', 'chg:2025-07-01:p:04']` · *Cited:* `[]`
+  - *Trả lời:* Truông Mây (nơi diễn ra Nổi dậy của Lía) thuộc xã An Đức, huyện Hoài Ân, tỉnh Bình Định. Dựa trên các bằng chứng được cung cấp, không có thông tin về việc thay đổi địa giới hành chính của tỉnh Bình Định sau Nghị quyết 20
+- **`qa_0436`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.0833`
+  - *Gold:* `['tap_04_trang_0559', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:24', 'chg:2025-07-01:p:08', 'chg:2025-07-01:p:96', 'chg:2025-07-01:p:37', 'chg:2025-07-01:p:19']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về vị trí hành chính của Làng Diên Hà hay Bảng nhãn Lê Quý Đôn, do đó không đủ bằng chứng để trả lời câu hỏi này.
+- **`qa_0437`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.3368`
+  - *Gold:* `['tap_05_trang_0522', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_05_trang_0523', 'tap_05_trang_0522', 'tap_05_trang_0526', 'tap_05_trang_0524', 'tap_05_trang_0525']` · *Cited:* `['tap_05_trang_0522']`
+  - *Trả lời:* Làng Minh Giám, tổng Lịch Bài, huyện Vũ Tiên, phủ Kiến Xương (quê hương Phan Bá Vành) trước năm 2025 thuộc tỉnh Thái Bình [tap_05_trang_0522]. Tuy nhiên, các bằng chứng được cung cấp không có thông tin về Nghị quyết 202/
+- **`qa_0438`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.5294`
+  - *Gold:* `['tap_06_trang_0245', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:08', 'tap_06_trang_0245', 'chg:2025-07-01:p:56', 'chg:2025-07-01:p:25', 'chg:2025-07-01:p:82']` · *Cited:* `['tap_06_trang_0245']`
+  - *Trả lời:* Khe Tả Bảo thuộc huyện Tuyên Hóa xưa (nơi vua Hàm Nghi bị bắt) hiện nay thuộc huyện Minh Hóa, tỉnh Quảng Bình [tap_06_trang_0245]. Dựa trên các bằng chứng được cung cấp, không có thông tin về việc tỉnh Quảng Bình nằm tro
+- **`qa_0439`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.6604`
+  - *Gold:* `['tap_06_trang_0301', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_06_trang_0301', 'tap_04_trang_0330', 'tap_06_trang_0304', 'chg:2025-07-01:p:20', 'chg:2025-07-01:p:14']` · *Cited:* `['tap_06_trang_0301', 'chg:2025-07-01:p:20', 'chg:2025-07-01:p:14']`
+  - *Trả lời:* Quê hương của Mai Xuân Thưởng ở thôn Phú Lạc, xã Bình Thành, huyện Tuy Viễn (nay là huyện Tây Sơn) trước năm 2025 thuộc tỉnh Bình Định [tap_06_trang_0301]. Sau Nghị quyết 202/2025/QH15, địa danh này vẫn nằm trong tỉnh Bì
+- **`qa_0441`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.2529`
+  - *Gold:* `['tap_06_trang_0314', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:42', 'chg:2025-07-01:p:38', 'chg:2025-07-01:p:14', 'chg:2025-07-01:p:22', 'chg:2025-07-01:p:12']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về địa danh "Suối Mây" hay "đèo Phú Cốc" thuộc tỉnh nào trong phong trào Cần Vương Nam Trung Bộ cũng như sau Nghị quyết 202/2025/QH15. Do đó, không đủ bằng chứng 
+- **`qa_0442`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.5047`
+  - *Gold:* `['tap_06_trang_0321', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_06_trang_0321', 'chg:2025-07-01:p:92', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96', 'chg:2025-07-01:p:80']` · *Cited:* `['tap_06_trang_0321']`
+  - *Trả lời:* Làng Kim Ngọc (nơi nghĩa quân Ung Chiếm luyện tập quân sĩ) thuộc địa phận xã Hàm Thắng, huyện Hàm Thuận Bắc, tỉnh Bình Thuận [tap_06_trang_0321]. Dựa trên các bằng chứng về Nghị quyết 202/2025/QH15, không có thông tin về
+- **`qa_0443`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.6579`
+  - *Gold:* `['tap_06_trang_0323', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:20', 'chg:2025-07-01:p:22', 'tap_06_trang_0323', 'chg:2025-07-01:p:44', 'chg:2025-07-01:p:08']` · *Cited:* `['tap_06_trang_0323']`
+  - *Trả lời:* Thôn Quang Lang, xã Thụy Hải, huyện Thụy Anh xưa (quê hương Tạ Hiện) thuộc tỉnh Thái Bình [tap_06_trang_0323]. Sau Nghị quyết 202/2025/QH15, địa danh này hiện nay thuộc huyện Thái Thụy, tỉnh Thái Bình [tap_06_trang_0323]
+- **`qa_0445`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`0.5` · CiteR=`0.5` · F1=`0.5957`
+  - *Gold:* `['tap_07_trang_0572', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:25', 'chg:2025-07-01:p:86', 'chg:2025-07-01:p:66', 'chg:2025-07-01:p:33', 'chg:2025-07-01:p:15']` · *Cited:* `['chg:2025-07-01:p:25']`
+  - *Trả lời:* Trước sắp xếp năm 2025, làng Yên Nhiên thuộc tỉnh Vĩnh Yên. Sau Nghị quyết 202/2025/QH15 (hiệu lực 01/07/2025), toàn bộ diện tích và dân số của tỉnh Vĩnh Phúc (bao gồm Vĩnh Yên) được sắp xếp thành đơn vị hành chính cấp t
+- **`qa_0446`** (`multi_hop_temporal_qa`) · EvidR@5=`1.0` · Corr=`0.5` · Faith=`0.5` · CiteR=`1.0` · F1=`0.6337`
+  - *Gold:* `['tap_13_trang_0264', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_13_trang_0264', 'tap_13_trang_0267', 'tap_13_trang_0266', 'chg:2025-07-01:p:25', 'chg:2025-07-01:p:86']` · *Cited:* `['tap_13_trang_0264', 'chg:2025-07-01:p:25']`
+  - *Trả lời:* Trước năm 2025, xã Tiền Châu (huyện Yên Lãng) thuộc tỉnh Vĩnh Phú [tap_13_trang_0264]. Sau Nghị quyết 202/2025/QH15 (có hiệu lực từ 01/07/2025), do tỉnh Vĩnh Phúc được sắp xếp cùng tỉnh Hòa Bình và tỉnh Phú Thọ thành đơn
+- **`qa_0450`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.3614`
+  - *Gold:* `['tap_03_trang_0078', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:12', 'chg:2025-07-01:p:42', 'chg:2025-07-01:p:40', 'chg:2025-07-01:p:04', 'chg:2025-07-01:p:20']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về Châu Thái Nguyên, các cuộc khởi nghĩa của Chu Sư Nhan, Trần Nguyên Khoáng, Nguyễn Đa Bí hay việc sáp nhập tỉnh liên quan đến địa danh này theo Nghị quyết 202/2
+- **`qa_0451`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.506`
+  - *Gold:* `['tap_04_trang_0350', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_04_trang_0350', 'tap_04_trang_0349', 'tap_04_trang_0351', 'chg:2025-07-01:p:20', 'chg:2025-07-01:p:14']` · *Cited:* `['tap_04_trang_0350']`
+  - *Trả lời:* Dinh Long Hồ thế kỷ XVIII tương ứng với tỉnh Vĩnh Long ngày nay [tap_04_trang_0350]. Dựa trên các bằng chứng được cung cấp, không có thông tin về việc tỉnh Vĩnh Long sáp nhập với tỉnh nào theo Nghị quyết 202/2025/QH15.
+- **`qa_0452`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.5205`
+  - *Gold:* `['tap_04_trang_0359', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_04_trang_0359', 'chg:2025-07-01:p:01', 'tap_04_trang_0360', 'chg:2025-07-01:p:38', 'chg:2025-07-01:p:46']` · *Cited:* `['tap_04_trang_0359']`
+  - *Trả lời:* Địa danh Mân Thít trước năm 2025 thuộc tỉnh Vĩnh Long [tap_04_trang_0359]. Dựa trên các bằng chứng được cung cấp, không có thông tin về việc tỉnh Vĩnh Long hợp nhất với tỉnh nào khác sau Nghị quyết 202/2025/QH15.
+- **`qa_0453`** (`multi_hop_temporal_qa`) · EvidR@5=`0.5` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.5` · F1=`0.551`
+  - *Gold:* `['tap_04_trang_0606', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['tap_04_trang_0162', 'tap_04_trang_0606', 'tap_05_trang_0616', 'chg:2025-07-01:p:20', 'chg:2025-07-01:p:14']` · *Cited:* `['tap_04_trang_0606', 'chg:2025-07-01:p:14', 'chg:2025-07-01:p:20']`
+  - *Trả lời:* Phường An Vĩnh ở Cù Lao Ré (nơi lưu giữ tài liệu năm 1776) trước năm 2025 thuộc tỉnh Quảng Ngãi [tap_04_trang_0606]. Dựa trên các bằng chứng được cung cấp, không có thông tin về việc tỉnh Quảng Ngãi hợp nhất với tỉnh nào
+- **`qa_0455`** (`multi_hop_temporal_qa`) · EvidR@5=`0.0` · Corr=`0.0` · Faith=`1.0` · CiteR=`0.0` · F1=`0.325`
+  - *Gold:* `['tap_04_trang_0070', 'Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhp']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:20', 'chg:2025-07-01:p:14', 'chg:2025-07-01:p:01', 'chg:2025-07-01:p:38', 'chg:2025-07-01:p:46']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin về vùng Sơn Dương thời Lê – Trịnh thuộc tỉnh nào, cũng như không có thông tin về việc sáp nhập tỉnh liên quan đến địa danh này theo Nghị quyết 202/2025/QH15.
+- **`qa_0486`** (`reorganization_2025`) · EvidR@5=`0.0` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.0` · F1=`0.5397`
+  - *Gold:* `['Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội về việc sắp xếp đơn vị h']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:08', 'chg:2025-07-01:p:37', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96', 'chg:2025-07-01:p:80']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào cho thấy tỉnh Hà Tĩnh thuộc diện sắp xếp, sáp nhập đơn vị hành chính cấp tỉnh theo Nghị quyết 202/2025/QH15.
+- **`qa_0491`** (`reorganization_2025`) · EvidR@5=`0.0` · Corr=`0.5` · Faith=`1.0` · CiteR=`0.0` · F1=`0.5397`
+  - *Gold:* `['Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội về việc sắp xếp đơn vị h']` · *Top-5 Retrieved:* `['chg:2025-07-01:p:56', 'chg:2025-07-01:p:25', 'chg:2025-07-01:p:82', 'chg:2025-07-01:p:96', 'chg:2025-07-01:p:80']` · *Cited:* `[]`
+  - *Trả lời:* Dựa trên các bằng chứng được cung cấp, không có thông tin nào cho thấy tỉnh Thanh Hóa thuộc diện sắp xếp, sáp nhập đơn vị hành chính cấp tỉnh theo Nghị quyết 202/2025/QH15.

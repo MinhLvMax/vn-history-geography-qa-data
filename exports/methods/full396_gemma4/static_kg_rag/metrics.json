@@ -1,0 +1,166 @@
+{
+  "config": {
+    "method_name": "static_kg_rag",
+    "run_tag": "full396_gemma4",
+    "timestamp": "2026-12-24 17:49:59",
+    "split": "test",
+    "count": 396,
+    "seed": 42,
+    "top_k": 5,
+    "generation_mode": "grounded",
+    "generator": "ollama:gemma4:31b",
+    "judge": "ollama:deepseek-v4.1-flash"
+  },
+  "retrieval": {
+    "retriever_name": "static_kg_rag",
+    "scope": "test",
+    "count": 396,
+    "recall_at_1": 0.5379,
+    "recall_at_3": 0.7045,
+    "recall_at_5": 0.7652,
+    "recall_at_10": 0.8333,
+    "mrr": 0.6328,
+    "ndcg_at_5": 0.6235,
+    "ndcg_at_10": 0.6445,
+    "evidence_recall_at_5": 0.721,
+    "evidence_recall_at_10": 0.7841,
+    "avg_latency_ms": 76.19,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 60.0,
+        "recall_at_5": 0.8833,
+        "recall_at_10": 0.9333,
+        "mrr": 0.7002,
+        "ndcg_at_5": 0.7357,
+        "evidence_recall_at_5": 0.8833,
+        "evidence_recall_at_10": 0.9333
+      },
+      "event_place_reasoning": {
+        "count": 56.0,
+        "recall_at_5": 0.8393,
+        "recall_at_10": 0.9107,
+        "mrr": 0.6658,
+        "ndcg_at_5": 0.7027,
+        "evidence_recall_at_5": 0.8393,
+        "evidence_recall_at_10": 0.9107
+      },
+      "historical_place_fact": {
+        "count": 56.0,
+        "recall_at_5": 0.5893,
+        "recall_at_10": 0.6607,
+        "mrr": 0.5002,
+        "ndcg_at_5": 0.5142,
+        "evidence_recall_at_5": 0.5893,
+        "evidence_recall_at_10": 0.6607
+      },
+      "historical_to_current_mapping": {
+        "count": 64.0,
+        "recall_at_5": 0.875,
+        "recall_at_10": 0.9219,
+        "mrr": 0.7319,
+        "ndcg_at_5": 0.7611,
+        "evidence_recall_at_5": 0.875,
+        "evidence_recall_at_10": 0.9219
+      },
+      "multi_hop_temporal_qa": {
+        "count": 72.0,
+        "recall_at_5": 0.6667,
+        "recall_at_10": 0.7639,
+        "mrr": 0.5695,
+        "ndcg_at_5": 0.3965,
+        "evidence_recall_at_5": 0.4236,
+        "evidence_recall_at_10": 0.4931
+      },
+      "name_evolution": {
+        "count": 56.0,
+        "recall_at_5": 0.8036,
+        "recall_at_10": 0.9107,
+        "mrr": 0.6414,
+        "ndcg_at_5": 0.6688,
+        "evidence_recall_at_5": 0.8036,
+        "evidence_recall_at_10": 0.9107
+      },
+      "reorganization_2025": {
+        "count": 32.0,
+        "recall_at_5": 0.6562,
+        "recall_at_10": 0.6562,
+        "mrr": 0.6104,
+        "ndcg_at_5": 0.6215,
+        "evidence_recall_at_5": 0.6562,
+        "evidence_recall_at_10": 0.6562
+      }
+    }
+  },
+  "generation": {
+    "system_name": "static_kg_rag",
+    "scope": "test",
+    "count": 396,
+    "exact_match": 0.0253,
+    "token_f1": 0.6358,
+    "temporal_validity": 0.7891,
+    "citation_precision": 0.7092,
+    "citation_recall": 0.7134,
+    "semantic_correctness": 0.774,
+    "faithfulness": 0.9583,
+    "unsupported_claim_rate": 0.0783,
+    "avg_latency_ms": 1335.13,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 60.0,
+        "token_f1": 0.6654,
+        "temporal_validity": 0.6861,
+        "citation_recall": 0.8833,
+        "semantic_correctness": 0.875,
+        "faithfulness": 0.9833
+      },
+      "event_place_reasoning": {
+        "count": 56.0,
+        "token_f1": 0.7576,
+        "temporal_validity": 0.628,
+        "citation_recall": 0.8214,
+        "semantic_correctness": 0.8393,
+        "faithfulness": 1.0
+      },
+      "historical_place_fact": {
+        "count": 56.0,
+        "token_f1": 0.6091,
+        "temporal_validity": 0.9226,
+        "citation_recall": 0.5893,
+        "semantic_correctness": 0.7411,
+        "faithfulness": 0.9732
+      },
+      "historical_to_current_mapping": {
+        "count": 64.0,
+        "token_f1": 0.6644,
+        "temporal_validity": 0.9375,
+        "citation_recall": 0.875,
+        "semantic_correctness": 0.8828,
+        "faithfulness": 0.9609
+      },
+      "multi_hop_temporal_qa": {
+        "count": 72.0,
+        "token_f1": 0.4675,
+        "temporal_validity": 0.7708,
+        "citation_recall": 0.3958,
+        "semantic_correctness": 0.4583,
+        "faithfulness": 0.8403
+      },
+      "name_evolution": {
+        "count": 56.0,
+        "token_f1": 0.6711,
+        "temporal_validity": 0.8036,
+        "citation_recall": 0.8036,
+        "semantic_correctness": 0.8036,
+        "faithfulness": 1.0
+      },
+      "reorganization_2025": {
+        "count": 32.0,
+        "token_f1": 0.6732,
+        "temporal_validity": 0.75,
+        "citation_recall": 0.6562,
+        "semantic_correctness": 0.9688,
+        "faithfulness": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "config": {
+    "method_name": "llm_only",
+    "run_tag": "strat35_seed42_gemma4",
+    "timestamp": "2026-12-24 14:06:53",
+    "split": "test",
+    "count": 35,
+    "seed": 42,
+    "top_k": 5,
+    "generation_mode": "llm_only",
+    "generator": "ollama:gemma4:31b",
+    "judge": "ollama:deepseek-v4.1-flash"
+  },
+  "retrieval": null,
+  "generation": {
+    "system_name": "llm_only",
+    "scope": "test",
+    "count": 35,
+    "exact_match": 0.0,
+    "token_f1": 0.5046,
+    "temporal_validity": 0.8012,
+    "citation_precision": 0.0,
+    "citation_recall": 0.0,
+    "semantic_correctness": 0.1857,
+    "faithfulness": 0.0,
+    "unsupported_claim_rate": 1.0,
+    "avg_latency_ms": 1202.87,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 5.0,
+        "token_f1": 0.5655,
+        "temporal_validity": 0.5667,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.2,
+        "faithfulness": 0.0
+      },
+      "event_place_reasoning": {
+        "count": 5.0,
+        "token_f1": 0.571,
+        "temporal_validity": 0.7,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.2,
+        "faithfulness": 0.0
+      },
+      "historical_place_fact": {
+        "count": 5.0,
+        "token_f1": 0.5537,
+        "temporal_validity": 1.0,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.4,
+        "faithfulness": 0.0
+      },
+      "historical_to_current_mapping": {
+        "count": 5.0,
+        "token_f1": 0.4283,
+        "temporal_validity": 0.9,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.2,
+        "faithfulness": 0.0
+      },
+      "multi_hop_temporal_qa": {
+        "count": 5.0,
+        "token_f1": 0.4455,
+        "temporal_validity": 0.925,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.2,
+        "faithfulness": 0.0
+      },
+      "name_evolution": {
+        "count": 5.0,
+        "token_f1": 0.6404,
+        "temporal_validity": 0.8,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.0,
+        "faithfulness": 0.0
+      },
+      "reorganization_2025": {
+        "count": 5.0,
+        "token_f1": 0.3279,
+        "temporal_validity": 0.7167,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.1,
+        "faithfulness": 0.0
+      }
+    }
+  }
+}
