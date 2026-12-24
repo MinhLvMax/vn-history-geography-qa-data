@@ -1,0 +1,14 @@
+{
+  "total_places": 525,
+  "high_confidence_count": 525,
+  "resolution_classes": {
+    "resolved": 525
+  },
+  "static_name_lookup_acc": 0.2095,
+  "successor_chain_only_acc": 0.9924,
+  "vigeotimekg_mapping_acc": 1.0,
+  "static_name_hits": 110,
+  "successor_chain_hits": 521,
+  "vigeotimekg_hits": 525,
+  "elapsed_s": 2.307
+}

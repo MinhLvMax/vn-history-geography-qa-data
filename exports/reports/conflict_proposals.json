@@ -1,0 +1,1945 @@
+{
+  "generated_at": "2026-12-22 22:38:07",
+  "total": 101,
+  "edit_count": 65,
+  "keep_count": 36,
+  "proposals": [
+    {
+      "question_id": "qa_0051",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1919 và to_year=1930 khớp với mốc giai đoạn 1919–1930 nêu trong câu hỏi.",
+      "question": "Trong giai đoạn 1919–1930, địa bàn Yên Viên — nơi đặt Nhà máy gạch Hưng Ký — thuộc tỉnh nào?",
+      "reference_answer": "Yên Viên (nơi đặt Nhà máy gạch Hưng Ký) thuộc tỉnh Bắc Ninh.",
+      "from_year": 1919,
+      "to_year": 1930,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_08_trang_0541",
+          "external_source": null,
+          "quote": "- Ngày 29-9: bãi công của công nhân Nhà máy gạch Hưng Ký ở \nYên Viên (Bắc Ninh)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0053",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1930 và to_year=1945 khớp với mốc giai đoạn 1930–1945 nêu trong câu hỏi.",
+      "question": "Trong giai đoạn 1930–1945, ba làng La Mạc, Hạnh Lâm và Đức Nhuận thuộc huyện nào?",
+      "reference_answer": "Các làng La Mạc, Hạnh Lâm và Đức Nhuận thuộc huyện Thanh Chương.",
+      "from_year": 1930,
+      "to_year": 1945,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_09_trang_0227",
+          "external_source": null,
+          "quote": "các làng La Mạc, Hạnh Lâm, Đức Nhuận (Thanh Chương)"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0055",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1930 và to_year=1931 khớp với mốc cao trào Xô viết Nghệ Tĩnh (1930–1931) trong câu hỏi.",
+      "question": "Trong cao trào Xô viết Nghệ Tĩnh (1930–1931), bốn huyện tiêu biểu nào của tỉnh Nghệ An đã thành lập được chính quyền Xô viết?",
+      "reference_answer": "Bốn huyện tiêu biểu của Nghệ An đã lập ra Xô viết là Nam Đàn, Anh Sơn, Nghi Lộc và Hưng Nguyên (cùng một số huyện khác của Nghệ An).",
+      "from_year": 1930,
+      "to_year": 1931,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_09_trang_0239",
+          "external_source": null,
+          "quote": "Sau đó, ở các huyện Nam Đàn, Anh \nSơn, Nghi Lộc, Hưng Nguyên và một số huyện khác của Nghệ An \nđều đã lập ra Xô viết."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0056",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1930 và to_year=1945 khớp với thời kỳ nêu trong câu hỏi và mở rộng trích dẫn thêm mốc 1936-1938.",
+      "question": "Địa danh cồn Ba Thoi (với diện tích 4.347,67 ha vào thời kỳ 1930–1945) thuộc huyện và tỉnh nào?",
+      "reference_answer": "Cồn Ba Thoi thuộc huyện Kim Sơn, tỉnh Ninh Bình.",
+      "from_year": 1930,
+      "to_year": 1945,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_09_trang_0377",
+          "external_source": null,
+          "quote": "tổng cộng 4.347,67ha thuộc cồn Ba Thoi, Kim Sơn, Ninh Bình \ntrong các năm 1936-1938"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0057",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1930 và to_year=1945 khớp với thời kỳ trong câu hỏi và mở rộng trích dẫn thêm ngữ cảnh năm 1941.",
+      "question": "Trong thời kỳ vận động Cách mạng tháng Tám (1930–1945), địa bàn Đình Cả và Tràng Xá thuộc tỉnh nào?",
+      "reference_answer": "Đình Cả và Tràng Xá thuộc tỉnh Thái Nguyên.",
+      "from_year": 1930,
+      "to_year": 1945,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_09_trang_0610",
+          "external_source": null,
+          "quote": "sang năm 1941, hợp với \nnhững đạo quân Đình Cả, Tràng Xá (Thái Nguyên)"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0058",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1945 và to_year=1945 khớp với mốc năm 1945 nêu trong câu hỏi.",
+      "question": "Trong cao trào kháng Nhật cứu nước năm 1945, ba địa bàn Tràng Định, Điềm He và Thoát Lãng được quân từ Cao Bằng tiến xuống giải phóng thuộc tỉnh nào?",
+      "reference_answer": "Tràng Định, Điềm He và Thoát Lãng thuộc tỉnh Lạng Sơn.",
+      "from_year": 1945,
+      "to_year": 1945,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_09_trang_0673",
+          "external_source": null,
+          "quote": "quân từ Cao Bằng tiến xuống giải phóng Tràng Định, Điềm He, \nThoát Lãng (Lạng Sơn)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0060",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1945 và to_year=1945 khớp với mốc năm 1945 nêu trong câu hỏi.",
+      "question": "Trong giai đoạn chuẩn bị Cách mạng tháng Tám năm 1945, hai chiến khu Trưng Trắc và Phan Đình Phùng thuộc kỳ nào của Việt Nam?",
+      "reference_answer": "Chiến khu Trưng Trắc và chiến khu Phan Đình Phùng thuộc Trung Kỳ.",
+      "from_year": 1945,
+      "to_year": 1945,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_09_trang_0675",
+          "external_source": null,
+          "quote": "Trung Kỳ là các chiến khu Trưng Trắc và Phan Đình Phùng"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0067",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1951 và to_year=1954 khớp với giai đoạn 1951–1954 nêu trong câu hỏi.",
+      "question": "Trong kháng chiến chống Pháp giai đoạn 1951–1954, địa bàn căn cứ Hà Nam gồm những huyện nào?",
+      "reference_answer": "Căn cứ Hà Nam bao gồm ba huyện là Lý Nhân, Bình Lục và Thanh Liêm.",
+      "from_year": 1951,
+      "to_year": 1954,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_11_trang_0253",
+          "external_source": null,
+          "quote": "căn cứ Hà Nam (huyện Lý Nhân, Bình Lục, Thanh Liêm)"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0070",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1954 và to_year=1965 khớp với giai đoạn 1954–1965 nêu trong câu hỏi.",
+      "question": "Trường phổ thông cấp II Bắc Lý (lá cờ đầu của ngành giáo dục miền Bắc giai đoạn 1954–1965) nằm ở huyện và tỉnh nào?",
+      "reference_answer": "Trường phổ thông cấp II Bắc Lý nằm ở huyện Lý Nhân, tỉnh Hà Nam.",
+      "from_year": 1954,
+      "to_year": 1965,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_12_trang_0383",
+          "external_source": null,
+          "quote": "trường phổ thông cấp II Bắc Lý (Lý Nhân, Hà Nam)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0072",
+      "action": "edit",
+      "rationale": "Đặt to_year=null vì bằng chứng chỉ ghi mơ hồ \"mấy thế kỷ sau\", không nêu năm kết thúc cụ thể 900.",
+      "question": "Theo thư tịch Trung Quốc, tên nước Lâm Ấp đã lần lượt trải qua những lần đổi tên nào từ khoảng thế kỷ VII đến mấy thế kỷ sau?",
+      "reference_answer": "Khoảng thế kỷ VII, tên nước Lâm Ấp được đổi thành Hoàn Vương, và mấy thế kỷ sau mới đổi thành Chiêm Thành (Champa).",
+      "from_year": 601,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0274",
+          "external_source": null,
+          "quote": "Theo thư tịch Trung Quốc, khoảng \nthế kỷ VII, tên nước Lâm Ấp đổi thành Hoàn Vương và mấy thế kỳ \nsau mới đổi là \"Chiêm Thành\" (Champa)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0108",
+      "action": "edit",
+      "rationale": "Sửa cụm \"tên Nôm xưa\" thành \"tên gọi xưa\" trong câu hỏi và đáp án vì bằng chứng chỉ ghi \"Kẻ Cham, tức Lam Sơn\" chứ không chú thích là tên Nôm.",
+      "question": "Quê hương Lam Sơn của Lê Lợi (nay là xã Xuân Lam, huyện Thọ Xuân, tỉnh Thanh Hóa) còn có tên gọi xưa là gì?",
+      "reference_answer": "Lam Sơn còn có tên gọi xưa là Kẻ Cham (nay là xã Xuân Lam, huyện Thọ Xuân, tỉnh Thanh Hóa).",
+      "from_year": null,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0551",
+          "external_source": null,
+          "quote": "Lê Lợi sinh ngày 10-9-1385 trong một gia đình hào trưởng quê\nởKẻCham, tức Lam Sơn, nay là xã Xuân Lam, huyện ThọXuân,\ntỉnh Thanh Hóa."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0154",
+      "action": "edit",
+      "rationale": "Đặt to_year=null vì mốc năm 1490 không xuất hiện trong câu hỏi và bằng chứng (chỉ nêu năm thành lập 1471).",
+      "question": "Thừa tuyên Quảng Nam sau khi mới thành lập từ năm 1471 có quy mô gồm bao nhiêu phủ, huyện, tổng và xã?",
+      "reference_answer": "Thừa tuyên Quảng Nam mới thành lập từ năm 1471 đã có quy mô gồm 3 phủ, 9 huyện, 68 tổng và 485 xã.",
+      "from_year": 1471,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0033",
+          "external_source": null,
+          "quote": "Riêng thừa tuyên Quảng Nam mới thành lập từ năm 1471 cũng đã \ncó tới 3 phủ, 9 huyện, 68 tổng, 485 xã*."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0168",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn lên câu liền trước về Hiệp ước Patenôtre ngày 6-6-1884 để chứng minh đầy đủ mốc to_year=1884.",
+      "question": "Theo Hiệp ước Harmand ngày 25/8/1883, những tỉnh nào của Trung Kỳ đã bị thực dân Pháp sáp nhập vào lãnh thổ Bắc Kỳ và Nam Kỳ (trước khi giao trả lại về hình thức cho triều đình Huế)?",
+      "reference_answer": "Theo Hiệp ước Harmand (25/8/1883), thực dân Pháp sáp nhập ba tỉnh Thanh Hóa, Nghệ An, Hà Tĩnh ở phía Bắc vào Bắc Kỳ và tỉnh Bình Thuận ở phía Nam vào Nam Kỳ (sau đó mới giao trả lại về hình thức cho triều đình Huế).",
+      "from_year": 1883,
+      "to_year": 1884,
+      "exact_date": "1883-08-25",
+      "evidences": [
+        {
+          "page_id": "tap_06_trang_0219",
+          "external_source": null,
+          "quote": "Hiệp ước Patenôtre ngày 6-6-1884 đặt cơ sở lâu dài và chủ yếu \ncho quyền đô hộ của Pháp ở Việt Nam. về hình thức thì thực dân \nPháp giao trả lại cho triều đình Huế ba tỉnh Thanh Hoá, Nghệ An, \nHà Tĩnh ờ phía Bắc và tỉnh Bình Thuận ở phía Nam - những phần \nđất mà Hiệp ước Harmand (25-8-1883) đã sáp nhập vào phần lãnh \nthổ Nam Kỳ và Bắc Kỳ."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0231",
+      "action": "edit",
+      "rationale": "Nêu rõ tên thiền sư Tì Ni Đa Lưu Chi và sửa \"trụ trì\" thành \"ngụ\" theo đúng văn bản, bổ sung from_year=580, to_year=580 và mở rộng trích dẫn bao gồm tên thiền sư.",
+      "question": "Chùa Pháp Vân ở Giao Châu — nơi thiền sư Tì Ni Đa Lưu Chi đến ngụ vào năm Kiến Sơ thứ hai (580) — nay thuộc địa phương nào?",
+      "reference_answer": "Chùa Pháp Vân nay thuộc Thuận Thành, tỉnh Bắc Ninh.",
+      "from_year": 580,
+      "to_year": 580,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0335",
+          "external_source": null,
+          "quote": "Sau khi đắc pháp với Tam tổ, Tổ \nkhuyên Tì Ni Đa Lưu Chi mau đi về phương Nam để hóa độ \nchúng sinh, không nên ở lại đây lâu. Trước tiên sư đến Quảng \nChâu, bắt đầu dịch kinh Tượng Đau tinh xá và Nghiệp báo sai \nbiệt. Sáu năm sau, vào niên hiệu Kiến Sơ thứ hai (580), sư đến \nGiao Châu, ngụ tại chùa Pháp Vân (nay là Thuận Thành, Bắc \nNinh)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0237",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=866, to_year=866 và thêm trích dẫn chú thích 2 cùng trang chứng minh năm Hàm Thông thứ 7 (866) Cao Biền đắp La Thành.",
+      "question": "Phủ thành Tống Bình (tức thành Đại La) do Cao Biền xây đắp lại làm trị sở vào cuối thế kỷ IX nay là thành phố nào?",
+      "reference_answer": "Phủ thành Tống Bình (thành Đại La) nay là Hà Nội.",
+      "from_year": 866,
+      "to_year": 866,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0022",
+          "external_source": null,
+          "quote": "Công việc trước tiên là Cao Biền lo xây đắp lại2 phủ thành Tổng \nBình (tức thành Đại La - nay là Hà Nội) để làm trị sở vững chác \ncho chính quyền đô hộ mới, sau một thời gian bị quân Nam Chiếu \nchiếm đóng."
+        },
+        {
+          "page_id": "tap_02_trang_0022",
+          "external_source": null,
+          "quote": "năm Hàm Thông thứ 7 (866)\nCao Biền đẩp ngoại thành bao quanh \"kim thành”, cũng gọi tên \nlà La\nThành"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0242",
+      "action": "edit",
+      "rationale": "Bổ sung trích dẫn đoạn chính văn cùng trang nêu ngữ cảnh kinh đô Hoa Lư thời Đinh Bộ Lĩnh gắn với cửa Thần Đầu.",
+      "question": "Địa danh Thần Đầu (sau có tên là Thần Phù) thời Đinh - Tiền Lê nay thuộc địa phận những địa phương nào?",
+      "reference_answer": "Thần Đầu (Thần Phù) nay thuộc địa phận huyện Nga Sơn, tỉnh Thanh Hóa và huyện Yên Mô, tỉnh Ninh Bình.",
+      "from_year": null,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0077",
+          "external_source": null,
+          "quote": "Sông Đáy như là một “con hào\" tự \nnhiên che chở phía Bắc cho kinh đô đồng thời lại là con đường \nthuận tiện để thông với sông Vân Sàng đi vào “cứa Thần Đầu\"2 \nđến vùng châu Ái. Hoa Lư có địa thế ba mặt Đông, Tây, Nam có \nnúi bao bọc, phía Đông Bắc và phía Bắc có sông Hoàng Long tạo \nnên bức trường thành núi sông che chở. Vào thời điểm đó, Hoa Lư \nđược Đinh Bộ Lĩnh chọn làm nơi định đô"
+        },
+        {
+          "page_id": "tap_02_trang_0077",
+          "external_source": null,
+          "quote": "Thần Đầu sau có tên là Thần Phù, nay thuộc địa phận huyện Nga Sơn, tinh \nThanh Hoá và Yên Mô, tinh Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0261",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1426, to_year=1426, mở rộng trích dẫn lên câu liền trước có mốc Ngày 5-11-1426 và loại bỏ ký tự chú thích thừa \"1.\" ở cuối.",
+      "question": "Trong cuộc tiến công của quân Minh năm 1426 từ thành Đông Quan, bến Cổ Sở (nơi Vương Thông đóng quân) và cầu Yên Quyết (nơi cánh quân Phương Chính, Lý An tiến ra) nay thuộc những khu vực nào của Hà Nội?",
+      "reference_answer": "Bến Cổ Sở (bến Giá) nay thuộc huyện Hoài Đức, Hà Nội; còn cầu Yên Quyết nay thuộc phường Trung Hòa, quận Cầu Giấy, Hà Nội.",
+      "from_year": 1426,
+      "to_year": 1426,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0124",
+          "external_source": null,
+          "quote": "Ngày 5-1 1-1426, 10 vạn quân Minh chia làm 3 đường cùng tiến.\n- Cánh quân thứnhât do Vương Thông chỉhuy từthành Đông\nQuan tiến qua cầu Tây Dương (Câu Giấy), đến đóng quân ởbến Cô\nSở(bến Giá, nay thuộc huyện Hoài Đức, Hà Nội), nhăm án ngữ\ncon đường bộtừphía tây vê Đông Quan;\n- Cánh quân thứhai do Phương Chính, Lý An chỉhuy tiến\ntừcầu Yên Quyết (nay thuộc phường Trung Hòa, quận Câu Giấy,"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0262",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1426, to_year=1426, exact_date=\"1426-11-06\" và mở rộng trích dẫn từ đầu đoạn có mốc ngày 6-11-1426.",
+      "question": "Địa danh Thanh Đàm, nơi các tướng Đinh Lễ, Trương Chiến và Nguyễn Xí bí mật mai phục trong khởi nghĩa Lam Sơn năm 1426, nay là địa phương nào?",
+      "reference_answer": "Thanh Đàm nay là Thanh Trì, Hà Nội.",
+      "from_year": 1426,
+      "to_year": 1426,
+      "exact_date": "1426-11-06",
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0126",
+          "external_source": null,
+          "quote": "Ngày hôm sau, mông 7 tháng Mười năm Bính Ngọ(6-11-1426),\ncác tướng Lý Triện, ĐỗBí thừa thăng dẫn quân đến tập kích quân\nMinh ởCô Sở. Từtôi hôm trước, Vương Thông đã lệnh cho Sơn\nThọ, Mã Kỳvà Lý An Phương Chính đem quân đến CổSở. Tông\nsốquân Minh huy động trong trận này lên đến gân 10 vạn lính. Ở\ntrại ngoài của Vương Thông, quân Minh bô trí phục binh, đan tre\nlàm lá chăn, bên trong căm chông sắt. Gặp nghĩa quân, quân Minh\nvứt lá chăn, giảvờthua chạy. Quân ta thúc voi đuôi theo giẫm\nvào chông sắt phải lùi lại. Thấy khó đương nỗi với đại quân của\nquân Minh, các tướng Lý Triện, ĐỗBí cho phá huỷdoanh trại cũ,\nlui quân vềgiữnơi hiểm yếu rôi sai người cấp báo với Đinh Lễ,\nTrương Chiến và Nguyễn Xí đang chỉhuy đạo tinh binh thứ3 bí\nmật mai phục ởThanh Đàm (nay là Thanh Trì, Hà Nội)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0268",
+      "action": "edit",
+      "rationale": "Bỏ chi tiết \"(tỉnh Phú Thọ)\" không có trong trích dẫn khỏi đáp án và bổ sung from_year=1587, to_year=1587 khớp năm khắc bia.",
+      "question": "Xã Kiên Cương, huyện Bạch Hạc — nơi có bia chùa Phượng Tường khắc năm 1587 thời Mạc — nay thuộc đô thị nào?",
+      "reference_answer": "Xã Kiên Cương, huyện Bạch Hạc nay thuộc thành phố Việt Trì.",
+      "from_year": 1587,
+      "to_year": 1587,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0455",
+          "external_source": null,
+          "quote": "- Phượng Tưởng tựbi (Bia chùa Phượng Tường, xã Kiên Cương huyện Bạch\nHạc, nay thuộc thành phốViệt Trì, dựng khắc năm Đoan Thái thứ2 - 1587)\ndo Lực sĩ Nguyễn Ích Diệu ởty Hà Thanh, vệChiêu Vũ khăc bia.."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0289",
+      "action": "edit",
+      "rationale": "Bỏ chi tiết \"ở xứ Kinh Bắc\" không có trong trích dẫn khỏi đáp án và bổ sung from_year=1648, to_year=1648 khớp năm xây chùa.",
+      "question": "Huyện Gia Định ở Đàng Ngoài thời Lê - Trịnh (nơi có chùa Phúc Long ở xã Lãng Ngâm được xây năm 1648) nay là huyện nào?",
+      "reference_answer": "Huyện Gia Định xưa nay là huyện Gia Bình, tỉnh Bắc Ninh.",
+      "from_year": 1648,
+      "to_year": 1648,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0494",
+          "external_source": null,
+          "quote": "Ngôi chùa Phúc Long \nở xã Lãng Ngâm, huyện Gia Định (nay Gia Bình tình Bắc Ninh) \nđược xây dựng dưới thời Trịnh Tráng (1648), lâu ngày bị hỏng, đến \nnăm 1719, Trịnh Cương đã bắt dân ba huyện Gia Định (nay là huyện \nGia Bình), Lang Tài và Quế Dương sửa chữa lại, công việc kéo dài \nưong 6 năm’, làm nhọc sức dân đành bò dở."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0401",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn sách để bao gồm câu nêu Đào Sư Tích đỗ Trạng nguyên khoa thi năm 1374, chứng minh mốc from_year=1374.",
+      "question": "Quê hương của Đào Sư Tích ở xã Cổ Lễ, huyện Tây Chân xưa trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 nay nằm trong tỉnh nào?",
+      "reference_answer": "Xã Cổ Lễ, huyện Tây Chân xưa trước năm 2025 thuộc tỉnh Nam Định. Theo Nghị quyết 202/2025/QH15, tỉnh Nam Định sáp nhập với tỉnh Hà Nam và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": 1374,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0573",
+          "external_source": null,
+          "quote": "Đào Sư Tích, con ông Tri thẩm \nhình viện sự Đào Toàn Mân, người xã cổ Lễ, huyện Tây Chân (nay là Thị \ntrấn Cổ Lễ, huyện Nam Ninh, tinh Nam Định). Có sách chép ông người \nlàng Song Khê, huyện Yên Dũng, tinh Bắc Giang. Trú quán thôn Lý Hải, \nxã Phú Xuân, huyện Tam Đảo, tỉnh Vĩnh Phúc. Đỗ Trạng nguyên khoa thi \nnăm 1374, dưới triều vua Trần Duệ Tông."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0402",
+      "action": "edit",
+      "rationale": "Đặt from_year=null vì mốc năm 1255 không xuất hiện trong câu hỏi và trang sách trích dẫn.",
+      "question": "Điền trang của Trần Nhật Duật (nơi còn lưu truyền điệu hát bài bông do ông sáng tác) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Điền trang của Trần Nhật Duật trước năm 2025 thuộc xã Phúc Chỉ, huyện Ý Yên, tỉnh Nam Định. Sau Nghị quyết 202/2025/QH15, tỉnh Nam Định sáp nhập với tỉnh Hà Nam và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": null,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0583",
+          "external_source": null,
+          "quote": "Trần Nhật Duật có \nmột điền trang (nay là xã Phúc Chi, huyện Ý Yên, tinh Nam Định), \ntư liệu khảo sát thực tế cho biết, nơi đây còn có điệu hát bài bông \ndo ông sáng tác."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0407",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn sách lên câu liền trước có mốc Tháng 2-1427 để chứng minh trực tiếp from_year=1427.",
+      "question": "Thành Cổ Lộng (một trong những thành trì quân Minh cố thủ trong khởi nghĩa Lam Sơn) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 nằm trên địa bàn tỉnh nào?",
+      "reference_answer": "Thành Cổ Lộng trước năm 2025 thuộc tỉnh Nam Định. Theo Nghị quyết 202/2025/QH15, tỉnh Nam Định hợp nhất với tỉnh Hà Nam và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": 1427,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0131",
+          "external_source": null,
+          "quote": "Tháng 2-1427, Đô đốc\nThái Phúc chỉhuy trấn giữthành NghệAn; Tiết Tụchỉhuy trấn giữ\nthành Diễn Châu ra hàng. Tuy nhiên, các tướng chỉhuy các thành Tây\nĐô, Cô Lộng (nay thuộc Nam Định), Chí Linh (nay thuộc Hải Dương)\nvẫn không chịu đâu hàng, nhưng luônởtrong tình trạng bịcô lập sớm\nmuộn sẽbịnghĩa quân tiêu diệt."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0431",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn sách thêm câu liền sau có mốc năm 1740 để chứng minh trực tiếp from_year=1740.",
+      "question": "Xã Tiên Sơn, huyện Yên Lạc thuộc trấn Sơn Tây (quê hương thủ lĩnh khởi nghĩa Nguyễn Danh Phương) trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 trực thuộc tỉnh nào?",
+      "reference_answer": "Xã Tiên Sơn, huyện Yên Lạc (trấn Sơn Tây) trước năm 2025 thuộc huyện Yên Lạc, tỉnh Vĩnh Phúc. Theo Nghị quyết 202/2025/QH15, tỉnh Vĩnh Phúc hợp nhất với tỉnh Hòa Bình và tỉnh Phú Thọ thành tỉnh Phú Thọ mới.",
+      "from_year": 1740,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0286",
+          "external_source": null,
+          "quote": "Cuộc nỗi dậy của Nguyễn Danh Phương\nNguyễn Danh Phương còn có tên là Danh Ngũ, quê ở xã Tiên \nSơn, huyện Yên Lạc, trấn Sơn Tây (nay thuộc huyện Yên Lạc, \ntinh Vĩnh Phúc), ông vốn là một trí thức theo nho học, đã từng \ntham gia cuộc nổi dậy của Đỗ Te ờ vùng Sơn Tây. Sau khi cuộc \nnổi dậy của Đỗ Tế bị dập tắt, năm 1740, ông tập hợp một số nghĩa \nquân chiếm cứ vùng Tam Đảo để tích trữ lương thảo, xây dựng \nlực lượng chống lại chính quyền họ Trịnh."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Phú Thọ",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Vĩnh Phúc, tỉnh Hòa Bình và tỉnh Phú Thọ thành tỉnh mới có tên gọi là Phú Thọ."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0434",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn sách thêm câu liền sau có mốc Tháng 12-1787 để chứng minh trực tiếp from_year=1787.",
+      "question": "Huyện Chân Định (địa bàn dừng chân trên đường vượt biển từ Thủy Đường về Vị Hoàng cuối thế kỷ XVIII) trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 trực thuộc tỉnh nào?",
+      "reference_answer": "Huyện Chân Định trước năm 2025 thuộc tỉnh Nam Định. Theo Nghị quyết 202/2025/QH15, tỉnh Nam Định hợp nhất với tỉnh Hà Nam và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": 1787,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0377",
+          "external_source": null,
+          "quote": "Nhà vua từ Thủy Đưòmg (trước thuộc tỉnh Hải Dương, nay là huyện \nThủy Nguyên, thành phố Hải Phòng) vượt biển đi Chân Định (tên \nhuyện, nay thuộc tỉnh Nam Định) rồi đóng ở Vị Hoàng.\nTháng 12-1787, quân Tây Sơn chiếm được Thăng Long."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0435",
+      "action": "edit",
+      "rationale": "Sửa from_year từ 1789 thành 1788 và mở rộng trích dẫn lên câu nêu mốc Ngày 17-12-1788 quân Thanh vào Thăng Long lập đồn lũy.",
+      "question": "Hệ thống đồn lũy của quân Thanh lập ở phía Nam Thăng Long tại huyện Thanh Liêm (bờ Bắc sông Nguyệt Quyết) và làng Nhật Tảo (làng Nhật Tựu, Kim Bảng) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Các đồn lũy quân Thanh ở Thanh Liêm và làng Nhật Tảo (Nhật Tựu, Kim Bảng) trước năm 2025 đều thuộc tỉnh Hà Nam. Theo Nghị quyết 202/2025/QH15, tỉnh Hà Nam sáp nhập với tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": 1788,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0382",
+          "external_source": null,
+          "quote": "Ngày 17-12-1788, quân chủ lực của Tôn Sĩ Nghị, được sự nội \nứng của tàn quân Lê Chiêu Thống đã vào đến Thăng Long. Quân \nThanh chia quân đóng giữ như sau:\n- Tôn Sĩ Nghị đặt màn trướng’ ở cung Tây Long (Tây Luông);\n- Đạo quân của sầm Nghi Đống đóng ờ Khương Thượng \n(Đống Đa, Hà Nội);\n- Đạo quân cùa Ô Đại Kinh đóng ở Tây Sơn.\nQuân Thanh lập nhiều đồn lũy liên tiếp ờ phía Nam Thăng \nLong: một đôn à bên hò Băc sông Nguyệt Qiiyêt (Thanh Oiiyêt) \nthuộc huyện Thanh Liêm (nay thuộc tỉnh Hà Nam); một đồn ở làng \nNhật Tảo, thuộc huyện Duy Tiên (nay là làng Nhật Tựu, huyện \nKim Bảng, tỉnh Hà Nam); một đồn ở Ngọc Hồi (thuộc huyện \nThanh Trì, Hà Nội) và các đồn Văn Điển, Yên Quyết*."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0448",
+      "action": "edit",
+      "rationale": "Đặt from_year về null vì bằng chứng chỉ nêu 'đời Lý' (không nêu mốc 1009) và địa danh Đại Nha/Đại Ác đã có trước đời Lý, trọng tâm câu hỏi là mốc trước và sau năm 2025.",
+      "question": "Cửa biển Đại Nha (sau gọi là cửa Đại Ác, đời Lý đổi thành Đại An rồi cửa Liêu ở xã Quân Liêu) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 trực thuộc tỉnh nào?",
+      "reference_answer": "Cửa biển Đại Nha (Đại An / cửa Liêu) trước năm 2025 thuộc huyện Nghĩa Hưng, tỉnh Nam Định. Theo Nghị quyết 202/2025/QH15, tỉnh Nam Định hợp nhất với tỉnh Hà Nam và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": null,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0059",
+          "external_source": null,
+          "quote": "Cửa Đại An: Tức cửa biến Đại Nha, rôi cửa Đại Ác, đời Lý đôi làm Đại\nAn, sau là cửa Liêu ởkhoảng xã Quân Liêu, huyện Đại An, nay là huyện\nNghĩa Hưng, Nam Định."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0015",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án khớp trực tiếp với bằng chứng và khung thời gian thời Lê (1428–1789) là mốc lịch sử chuẩn xác.",
+      "question": "Dưới thời Lê, vùng đất Yên Bang tương ứng với tỉnh nào của Việt Nam ngày nay?",
+      "reference_answer": "Thời Lê, vùng Yên Bang bao gồm vùng tỉnh Quảng Ninh ngày nay.",
+      "from_year": 1428,
+      "to_year": 1789,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0433",
+          "external_source": null,
+          "quote": "Thời Lê, Yên Bang bao gôm vùng tỉnh Quảng Ninh ngày nay."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0048",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1897, to_year=1918 theo giai đoạn nêu trong câu hỏi và mở rộng trích dẫn để bao gồm mốc 'Năm 1906' ngay đầu câu trên trang sách.",
+      "question": "Trong thời kỳ khai thác thuộc địa lần thứ nhất (1897–1918), mỏ Hà Tu thuộc quyền quản lý của công ty nào?",
+      "reference_answer": "Mỏ Hà Tu thuộc Công ty Pháp mỏ than Bắc Kỳ.",
+      "from_year": 1897,
+      "to_year": 1918,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_07_trang_0396",
+          "external_source": null,
+          "quote": "Năm 1906, tại mỏHà Tu thuộc Công ty Pháp mỏthan Bắc Kỳ,"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0062",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1945, to_year=1950 khớp với mốc thời kỳ 1945–1950 được nêu rõ trong câu hỏi.",
+      "question": "Trong hệ thống phân khu hành chính – quân sự thời kỳ 1945–1950, Khu V gồm những tỉnh nào?",
+      "reference_answer": "Khu V gồm 5 tỉnh: Quảng Nam, Quảng Ngãi, Bình Định, Kon Tum và Gia Lai.",
+      "from_year": 1945,
+      "to_year": 1950,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_10_trang_0136",
+          "external_source": null,
+          "quote": "- Khu V: Quảng Nam, Quảng Ngãi, Bình Định, Kon Tum, Gia Lai;"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0063",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1945, to_year=1950 khớp với giai đoạn 1945–1950 được nêu rõ trong câu hỏi.",
+      "question": "Vào giai đoạn 1945–1950, Khu VII ở Nam Bộ bao gồm những tỉnh và thành phố nào?",
+      "reference_answer": "Khu VII bao gồm Bà Rịa, Biên Hòa, Thủ Dầu Một, Tây Ninh, Gia Định, Chợ Lớn và Sài Gòn.",
+      "from_year": 1945,
+      "to_year": 1950,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_10_trang_0136",
+          "external_source": null,
+          "quote": "- Khu VII: Bà Rịa, Biên Hòa, Thủ Dầu Một, Tây Ninh, Gia \nĐịnh, Chợ Lớn, Sài Gòn;"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0064",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1945, to_year=1950 khớp với giai đoạn 1945–1950 được nêu rõ trong câu hỏi.",
+      "question": "Trong giai đoạn đầu kháng chiến chống Pháp (1945–1950), Khu X ở miền Bắc bao gồm những tỉnh nào?",
+      "reference_answer": "Khu X gồm 6 tỉnh: Lào Cai, Hà Giang, Yên Bái, Phú Thọ, Tuyên Quang và Vĩnh Yên.",
+      "from_year": 1945,
+      "to_year": 1950,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_10_trang_0136",
+          "external_source": null,
+          "quote": "- Khu X: Lào Cai, Hà Giang, Yên Bái, Phú Thọ, Tuyên Quang, \nVĩnh Yên;"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0078",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì trích dẫn đã nêu rõ chủ thể 'chế độ An Nam Đô hộ phủ' ngay đầu câu và 'khôi phục lại An Nam Đô hộ phủ' năm 768, đủ căn cứ cho cả ba mốc 679, 757 và 768.",
+      "question": "Dưới thời nhà Đường, đơn vị hành chính cai trị nước ta đã thay đổi tên gọi qua những mốc thời gian nào trong các năm 679, 757 và 768?",
+      "reference_answer": "Năm Điều Lộ thứ nhất (679), nhà Đường đổi Giao Châu Tổng quản phủ thành An Nam Đô hộ phủ; năm Chí Đức thứ hai (757), đổi làm Trấn Nam Đô hộ phủ; đến năm Đại Lịch thứ 3 (768), khôi phục lại tên An Nam Đô hộ phủ cho đến cuối đời Đường.",
+      "from_year": 679,
+      "to_year": 768,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0354",
+          "external_source": null,
+          "quote": "Từ những ghi chép trên, có thể nhận thấy: quá trình thiết lập \nchế độ An Nam Đô hộ phủ rất rõ ràng: năm Điều Lộ thứ nhất (679), \nđổi từ Giao Châu Tổng quản phủ thành Đô hộ phủ; năm Chí Đức \nthứ hai (757), đổi làm Trấn Nam Đô hộ phủ, năm Đại Lịch thứ 3 \n(768), khôi phục lại An Nam Đô hộ phủ, cho đến tận cuối đời \nĐường."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0080",
+      "action": "edit",
+      "rationale": "Sửa from_year=758 và to_year=null vì bằng chứng nêu việc đổi tên thành Hoàn Vương diễn ra 'sau niên hiệu Chí Đức (756 - 758)' chứ không kết thúc năm 758.",
+      "question": "Theo sách Tân Đường thư, sau niên hiệu Chí Đức (756–758) Lâm Ấp đổi tên là Hoàn Vương và còn được gọi bằng những tên nào khác?",
+      "reference_answer": "Theo Tân Đường thư, sau niên hiệu Chí Đức (756–758), Lâm Ấp đổi tên là Hoàn Vương, còn gọi là Chiêm Bất Lao và cũng gọi là Chiêm Bà.",
+      "from_year": 758,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0457",
+          "external_source": null,
+          "quote": "Còn Tân Đường thư thì cho biết: sau niên hiệu Chí \nĐức (756 - 758) Lâm Ấp đổi tên là Hoàn Vương và cho biết: \"Hoàn \nVương vốn là Lâm Ấp, còn gọi là Chiêm Bất Lao, cũng gọi là \nChiêm Bà, từ Giao Châu đi biến về phía Nam 3.000 dặm."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0102",
+      "action": "edit",
+      "rationale": "Bổ sung trích dẫn chính văn trên cùng trang tap_03_trang_0047 xác nhận sự kiện sáp nhập Chiêm Động dưới triều Hồ vào năm 1402 và cập nhật from_year=1402, to_year=1402.",
+      "question": "Vùng đất Chiêm Động (phần Nam Quảng Nam) sau khi sáp nhập dưới triều Hồ đã được đổi làm hai châu nào?",
+      "reference_answer": "Vùng đất Chiêm Động (phần Nam Quảng Nam) được đổi làm hai châu Thăng và Hoa (Thăng - Hoa).",
+      "from_year": 1402,
+      "to_year": 1402,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0047",
+          "external_source": null,
+          "quote": "Tháng 7 năm 1402, HỗHán Thương đem đại quân đi đánh\nChiêm Thành. ĐỗMãn (Cương mục chép là ĐỗMẫn) làm Đô\ntướng, Điện nội phán thủNguyễn Vịlàm Chiêu dụsứlộĐông Đô,\nNguyễn Băng Cửlàm đông Chiêu dụsứ. Đinh Đại Trung đi trước,\ngặp quân Chiêm do tướng Chê Cha Nan câm đâu. Hai bên đánh nhau,\nquân Chiêm Thành bịthua. Vua Chiêm là Ba Đích Lại rất hoảng\nsợ, sai cậu là BồĐiện dâng voi trắng, voi đen mỗi thứmột con và\ncác sản vật địa phương đông thời lại dâng đất Chiêm Động' đểxin\nrút quân. Khi BồĐiền đến, HồQuý Ly yêu câu nộp cảđộng Cô\nLũy”. Quân Chiêm châp thuận rôi chuyên dân vềnước, sốngười ở\nlại thì bô làm quân. Đểôn định vùng biên giới phía Nam này, triêu\nHô chia đât ây ra làm 4 châu Thăng, Hoa, Tư, Nghĩa, bô trí quan lại\ncai quản, đặt An phủsứvà Phó sứlộThăng Hoa đểcai trị."
+        },
+        {
+          "page_id": "tap_03_trang_0047",
+          "external_source": null,
+          "quote": "Chiêm Động là đất phần Nam Quảng Nam, đổi làm hai châu Thăng - Hoa\n(theo Chú giải và khảo chưng của Đại Việt sửký toàn thư, Bản kỷ, quyên\nVII, Kỷnhà Trân, tập II."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0106",
+      "action": "edit",
+      "rationale": "Sửa cụm 'tên gọi Nôm' thành 'tên gọi khác' trong câu hỏi để bám sát trích dẫn ('tức Lèn Hai Vai') vốn không ghi nhãn 'tên Nôm'.",
+      "question": "Núi Lưỡng Kiên (nay thuộc huyện Yên Thành, tỉnh Nghệ An) – nơi diễn ra sự kiện Phan Công Tích bị Nguyễn Quyện bắt – còn có tên gọi khác là gì?",
+      "reference_answer": "Núi Lưỡng Kiên còn được gọi là Lèn Hai Vai (nay thuộc huyện Yên Thành, tỉnh Nghệ An).",
+      "from_year": null,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0516",
+          "external_source": null,
+          "quote": "Theo\nHoan Châu Nguyên Cảnh thịthì Phan Công Tích bịNguyễn Quyện bắt và\ngiết chết tại núi Lưỡng Kiên (tức Lèn Hai Vai), nay thuộc huyện Yên\nThành, tỉnh NghệAn."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0117",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn trên trang tap_04_trang_0457 để bao gồm bối cảnh 'cuối năm 1779... Nguyễn Ánh... đất Gia Định', bỏ ký tự chú thích thừa '1, 2.' và bổ sung from_year=1779, to_year=1779.",
+      "question": "Dưới thời Nguyễn Ánh ở Nam Bộ, đạo Trường Đồn đã được đổi thành đơn vị hành chính nào và tương ứng với tỉnh nào sau này?",
+      "reference_answer": "Đạo Trường Đồn được đổi làm dinh Trường Đồn, tức tỉnh Định Tường sau này.",
+      "from_year": 1779,
+      "to_year": 1779,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0457",
+          "external_source": null,
+          "quote": "Ngay từ cuối năm 1779 khi chưa lên ngôi vương, Nguyễn Ánh \nđã cho xem lại bản đồ các dinh trên đất Gia Định. Chia đặt địa giới \ncủa ba dinh Trấn Biên, Phiên Trấn và Long Hồ để dễ liên lạc với \nnhau. Dinh Trấn Biên có một huyện là Phúc Long, gồm 4 tổng (Tân \nChính, Bình An, Long Thành và Phúc An): dinh Phiên Tran có một \nhuyện là Tân Bình, gồm 4 tổng (Bình Dương, Tân Long, Phúc Lộc \nvà Bình Thuận): dinh Long Hồ đổi làm dinh Hoàng Trấn, có một \nchâu là Định Viễn, gồm 3 tong (Bình An, Bình Dương và Tân An). \nĐạo Trường Đồn là nơi yếu địa của ba dinh được đổi làm dinh \nTrường Đồn (tức tinh Định Tường sau này), gồm 1 huyện (Kiến"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0126",
+      "action": "edit",
+      "rationale": "Bổ sung trích dẫn chính văn trên cùng trang tap_05_trang_0359 xác nhận Phước Tích là làng gốm ở Thừa Thiên Huế (khu vực miền Trung) để khớp hoàn toàn với dữ kiện câu hỏi.",
+      "question": "Ngôi làng gốm ở miền Trung từng có tên là Hoàng Giang vào thời Tây Sơn đã được đặt tên mới là gì dưới thời vua Gia Long?",
+      "reference_answer": "Đến thời vua Gia Long, ngôi làng vốn có tên Hoàng Giang thời Tây Sơn được đặt tên là làng Phước Tích.",
+      "from_year": null,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_05_trang_0359",
+          "external_source": null,
+          "quote": "Làng gốm Phước Tích ở vùng Thừa Thiên Huế có lịch sử phát \ntriển từ nhiều thế kỷ trước nhung khá phát triển ở thế kỷ XIX và \ntồn tại đến mãi sau này1. Gốm Phước Tích là loại gốm không tráng \nmen, chủ yếu là các loại đồ đựng vừa và nhỏ phục vụ cho cuộc \nsống hàng ngày của tầng lớp bình dân ờ khu vực miền Trung."
+        },
+        {
+          "page_id": "tap_05_trang_0359",
+          "external_source": null,
+          "quote": "Đến thời Tây Sơn làng có tên gọi \nHoàng Giang, đến thời vua Gia Long làng được đặt tên là Phước Tích."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0133",
+      "action": "edit",
+      "rationale": "Đặt to_year về null (giữ from_year=1890) vì năm 1890 là mốc lập tỉnh Thái Bình, còn việc phủ Thái Bình đổi thành Thái Ninh diễn ra về sau.",
+      "question": "Khi thành lập tỉnh Thái Bình vào năm 1890, phủ Thái Bình (tách từ tỉnh Nam Định cùng với phủ Kiến Xương) về sau được đổi tên thành gì?",
+      "reference_answer": "Phủ Thái Bình (vốn thuộc tỉnh Nam Định, cắt sang lập tỉnh Thái Bình năm 1890) về sau được đổi thành Thái Ninh.",
+      "from_year": 1890,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_06_trang_0363",
+          "external_source": null,
+          "quote": "+ Tỉnh Thái Binh, năm 1890, từ hai phủ Kiến Xương và Thái \nBình (sau đổi thành Thái Ninh) của tinh Nam Định, kết hợp với \nphủ Tiên Hưng từ tinh Hưng Yên cắt sang."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0136",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn trên trang tap_08_trang_0463 để bao gồm mốc 'ngày 4-4-1926' và địa danh 'Sài Gòn' nhằm chứng minh đầy đủ bối cảnh câu hỏi.",
+      "question": "Phố Pellerin ở Sài Gòn – nơi đặt nhà số 54 từng quàn thi hài cụ Phan Châu Trinh năm 1926 – ngày nay có tên là gì?",
+      "reference_answer": "Phố Pellerin nay là đường/phố Pasteur.",
+      "from_year": 1926,
+      "to_year": 1926,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_08_trang_0463",
+          "external_source": null,
+          "quote": "Thi hài của \nPhan Châu Trinh được quàn tại 54 phố Pellerin (nay là Pasteur). \nTrong vòng 8 ngày liền, hàng chục nghìn người thuộc đủ mọi \nthành phần xã hội, già trẻ, gái trai đã đến nghiêng mình trước linh \ncữu ông. Một cuộc lạc quyên diễn ra trong vài ngày đã thu được\n100.000 đồng Đông Dương'. Ngày chủ nhật, ngày 4-4-1926, từ \nlúc 6 giờ sáng, tại Sài Gòn đám tang được tổ chức với khoảng \n14 vạn người tham dự,"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0142",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án và trích dẫn hoàn toàn khớp nhau, đồng thời khoảng thời gian 907–1225 phản ánh chính xác giai đoạn từ cải cách Khúc Hạo đến hết triều Lý.",
+      "question": "Đầu thế kỷ X, Khúc Hạo đã cải tổ đơn vị hành chính cấp cơ sở bằng cách đổi hương thành đơn vị nào, và tình trạng tồn tại của hai đơn vị này dưới thời Lý ra sao?",
+      "reference_answer": "Đầu thế kỷ X, Khúc Hạo cho đổi hương thành giáp; tuy nhiên đến thời Lý, cả hai đơn vị hành chính này vẫn cùng tồn tại song song, vừa có hương vừa có giáp.",
+      "from_year": 907,
+      "to_year": 1225,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0174",
+          "external_source": null,
+          "quote": "Mặc dù từ đầu thế kỷ\nX, Khúc Hạo đã cho đổi hương thành giáp, nhưng đến thời Lý hai \nđơn vị hành chính này vẫn hiện tồn, vừa có hương lại vừa cổ giáp."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0160",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì trích dẫn đã nêu trực tiếp bối cảnh triều đình Phú Xuân của Nguyễn Quang Toản cùng việc sáp nhập đất Nam Quảng Ngãi và cắt huyện Phù Ly tháng 8/1793.",
+      "question": "Tháng 8 năm 1793, sau khi Nguyễn Nhạc qua đời, Nguyễn Quang Toản đã thay đổi quyền quản lý đất Nam Quảng Ngãi và huyện Phù Ly như thế nào?",
+      "reference_answer": "Tháng 8 năm 1793, sau khi Nguyễn Nhạc chết, Nguyễn Quang Toản sáp nhập cả vùng đất Nam Quảng Ngãi vào triều đình Phú Xuân, đồng thời phong con Nguyễn Nhạc là Nguyễn Văn Bảo làm Hiếu công và cắt huyện Phù Ly cho làm thực ấp.",
+      "from_year": 1793,
+      "to_year": 1793,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0476",
+          "external_source": null,
+          "quote": "Tháng 8 năm 1793, \nkhi quân Nguyễn vây thành Quy Nhơn đã lâu, Nguyễn Nhạc thế \ncùng phái báo ra Phú Xuân, Nguyễn Quang Toàn đã cho Nguyễn \nVăn Hưng, Nguyễn Văn Huấn vào cứu viện, giải vây Quy Nhơn, \nnhân lúc quân Nguyễn đã lui, Hưng bức Nhạc chiếm giữ lấy \nthành, thu của cải, khiến Nhạc tức giận phát bệnh chết, Quang \nToàn sáp nhập cả đất Nam Quảng Ngãi, phong cho con Nhạc là \nNguyễn Văn Bảo làm Hiếu công, cắt huyện Phù Ly cho làm thực \nấp."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0169",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án khớp trực tiếp bằng chứng và khoảng 1885–1900 phản ánh đúng giai đoạn từ Hiệp ước Thiên Tân (1885) đến cuối thế kỷ XIX.",
+      "question": "Vào cuối thế kỷ XIX, khi thực dân Pháp hoạch định biên giới theo tinh thần Hiệp ước Thiên Tân, vùng Tụ Long đã bị sáp nhập vào đơn vị hành chính nào?",
+      "reference_answer": "Cuối thế kỷ XIX, sau khi thực dân Pháp hoạch định biên giới theo tinh thần Hiệp ước Thiên Tân, vùng Tụ Long bị sáp nhập vào phủ Khai Hóa, tỉnh Vân Nam, Trung Quốc.",
+      "from_year": 1885,
+      "to_year": 1900,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_05_trang_0345",
+          "external_source": null,
+          "quote": "Vào cuối thế \nký XIX, sau khi xâm lược nước ta, thực dân Pháp đã hoạch định biên giới \ntheo tinh thần Hiệp ước Thiên Tân nên vùng Tụ Long bị sáp nhập vào phủ \nKhai Hoá tinh Vân Nam Trung Quốc (Theo TL cùa R.Deloustal: Les mines \nde Tulong, Hà Nội, 1924)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0170",
+      "action": "edit",
+      "rationale": "Bổ sung trích dẫn chính văn và mở rộng chú thích trên trang tap_06_trang_0366 để chứng minh Đạo Quan binh là đơn vị quân sự ở Bắc Kỳ thời Pháp thuộc, đặt to_year=null theo mốc 'Từ năm 1908', và bỏ cụm 'miền núi' không có trong trang nguồn.",
+      "question": "Từ năm 1908, loại đơn vị quản lý quân sự nào ở Bắc Kỳ thời Pháp thuộc được xác định là một đơn vị hành chính cấp tỉnh?",
+      "reference_answer": "Từ năm 1908, Đạo Quan binh là một đơn vị hành chính cấp tỉnh.",
+      "from_year": 1908,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_06_trang_0366",
+          "external_source": null,
+          "quote": "Riêng ở Bắc Kỳ, bên cạnh bộ máy chính \nquyền cấp tình, thực dân Pháp còn tổ chức các Đạo Quan binh'. \nChúng kỳ vọng nhiều vào tác dụng của các đạo này. Năm 1888, \nthực dân Pháp lập ra 14 quân khu từ Thanh Hoá trở ra. Đen ngày \n6-8-1891, Toàn quyền De Lanessan ra Nghị định bãi bỏ các quân \nkhu vì tổ chức này trên thực tế không có hiệu lực và thay bằng các \nĐạo Quan binh do một sĩ quan cao cấp người Pháp đứng đầu với \nđầy đủ quyền lực quân sự và dân sự."
+        },
+        {
+          "page_id": "tap_06_trang_0366",
+          "external_source": null,
+          "quote": "Từ năm 1908, Đạc Quan binh là đơn vị hành chính cấp tỉnh. Tư lệnh Đạo \nQuan binh có quyền hành chính và tư pháp ngang với Công sứ các tinh \ndân sụ và đặt dưới sự chi đạo tối cao của Thống sứ Bắc Kỳ."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0180",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, mốc ngày 4/11/1949 và trích dẫn đều chính xác; ký tự '/' trong 'Liên khu /' chỉ là lỗi OCR của chữ 'I' trong văn bản gốc.",
+      "question": "Theo Sắc lệnh số 127/SL ngày 4/11/1949, Liên khu Việt Bắc được thành lập trên cơ sở hợp nhất hai Liên khu nào?",
+      "reference_answer": "Ngày 4/11/1949, theo Sắc lệnh số 127/SL của Chính phủ, Liên khu I và Liên khu X được hợp nhất thành Liên khu Việt Bắc, đồng thời thành lập Ủy ban kháng chiến hành chính khu Việt Bắc.",
+      "from_year": 1949,
+      "to_year": 1949,
+      "exact_date": "1949-11-04",
+      "evidences": [
+        {
+          "page_id": "tap_10_trang_0435",
+          "external_source": null,
+          "quote": "Ngày 4-11-1949, Chính phủ ra \nSắc lệnh số 127/SL hợp nhất Liên khu / và Liên khu X thành Liên \nkhu Việt Bắc, lập ủy ban kháng chiến hành chính khu Việt Bắc."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0230",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn trên trang tap_01_trang_0293 để bao gồm thông tin 'Năm 557, Lý Phật Tử' nhằm chứng minh đầy đủ nhân vật và mốc thế kỷ VI trong câu hỏi.",
+      "question": "Thành Ô Diên, nơi họ Lý (Lý Phật Tử) từng đóng đô vào thế kỷ VI trước khi chuyển về Phong Châu, nay thuộc địa phương nào?",
+      "reference_answer": "Ô Diên nay thuộc Hạ Mỗ, huyện Đan Phượng, Hà Nội.",
+      "from_year": null,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0293",
+          "external_source": null,
+          "quote": "Năm 557, Lý Phật Tử tìm về vùng Thái Bình, gây chiến với Triệu \nViệt vương. Nhiều lần giao chiến không phân thắng bại. Các sách \nsử chép rằng khi Lý Phật Tử xin giảng hòa, Triệu Việt vương không \nnỡ tranh giành với người họ Lý nên đồng ý. Hai bên tính chuyện \ngiảng hòa, chia đôi địa giới, lấy bãi Quần Thần ở vùng Thượng Cát \n(Từ Liêm, Hà Nội) ngày nay làm ranh giới. Theo đó từ bãi Quần Thần \ntrở về phía đông thuộc quyền kiểm soát cùa Triệu Việt vương. Từ \nbãi Quần Thần trớ về phía l ây là cùa Lý Phật Tứ. Họ Triệu đóng \nđô ở Long Biên, họ Lý đóng đô ở Ô Diên, nay thuộc Hạ Mỗ, huyện \nĐan Phượng, Hà Nội1, sau lại chuyển về Phong Châu..."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0234",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=820, to_year=820 khớp với mốc năm 820 được nêu rõ trong cả câu hỏi và bằng chứng.",
+      "question": "Chùa Kiến Sơ ở Giao Châu, nơi Đại thiền sư Vô Ngôn Thông đến ở và truyền tâm ấn năm 820, nay thuộc địa phương nào?",
+      "reference_answer": "Chùa Kiến Sơ nay thuộc Phù Đổng, Gia Lâm, Hà Nội.",
+      "from_year": 820,
+      "to_year": 820,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0382",
+          "external_source": null,
+          "quote": "Đáng chú ý là vào năm 820, Đại \nthiền sư Vô Ngôn Thông từ Trung Quốc sang Giao Châu ở chùa \nKiến Sơ (nay thuộc Phù Đổng, Gia Lâm, Hà Nội) và truyền tâm ấn \ncho sư Cảm Thành đang trụ trì ở đó."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0236",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì hai nhận định trong trích dẫn về Thủy Chân Lạp tương đồng về mặt địa lý, đáp án tổng hợp trung thực và đầy đủ.",
+      "question": "Địa bàn lịch sử Thủy Chân Lạp tương ứng với vùng đất nào của Việt Nam và khu vực ngày nay?",
+      "reference_answer": "Lãnh thổ Thủy Chân Lạp tương ứng với phần đất thấp của Phù Nam, gồm vùng lưu vực sông Mê Kông và miền Nam Việt Nam ngày nay.",
+      "from_year": null,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0553",
+          "external_source": null,
+          "quote": "Cũng trên cơ sở ghi chép của thư tịch cổ, các nhà nghiên cứu \ncho rằng: Thủy Chân Lạp đại thể tương ứng với phần đất thấp của \nPhù Nam2, hoặc có ý kiến nhận định: \"Lãnh thổ Thủy Chân Lạp \ngồm có vùng lưu vực sông Mê Kông và miền Nam Việt Nam ngày \nnay."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0240",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=938, to_year=938 khớp với mốc năm 938 được nêu rõ trong cả câu hỏi và bằng chứng.",
+      "question": "Cổ Loa, nơi Ngô Quyền chọn làm kinh đô đất nước sau chiến thắng Bạch Đằng năm 938, nay là địa phương nào?",
+      "reference_answer": "Cổ Loa nay là xã Cổ Loa thuộc huyện Đông Anh, thành phố Hà Nội.",
+      "from_year": 938,
+      "to_year": 938,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0059",
+          "external_source": null,
+          "quote": "Khác với họ Khúc và Dương Đình Nghệ, Ngô Quyền chọn cồ \nLoa (Nay là xã cổ Loa thuộc huyện Đông Anh, thành phố Hà Nội)1 \nlàm kinh đô của đất nước, c ổ Loa là kinh đô của nước Âu Lạc thời \nvua Thục từ năm 257 đến năm 208 Tr.CN, nhưng trong thời kỳ đô \nhộ đến trước năm 938, cổ Loa chỉ là lỵ sở huyện Phong Khê."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0246",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1003, to_year=1003 khớp với mốc năm Quý Mão (1003) được nêu rõ trong cả câu hỏi và bằng chứng.",
+      "question": "Kênh Đa Cái ở Hoan Châu do vua Lê Đại Hành sai đào vào năm Quý Mão (1003) nay thuộc địa phương nào?",
+      "reference_answer": "Kênh Đa Cái nay thuộc huyện Hưng Nguyên, tỉnh Nghệ An.",
+      "from_year": 1003,
+      "to_year": 1003,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0135",
+          "external_source": null,
+          "quote": "Mười năm sau khi đào sông từ Đồng cổ đến Bà Hoà, năm “Quý \nMão (1003), Lê Đại Hành đi Hoan Châu (Nghệ An) sai đào kênh \nĐa Cái\"' (nay thuộc huyện Hung Nguyên, tinh Nghệ An)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0249",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=950, to_year=950 khớp với mốc năm 950 được nêu rõ trong cả câu hỏi và bằng chứng.",
+      "question": "Đất Trương Dương, thực ấp mà Ngô Xương Văn ban cho Dương Tam Kha khi giáng làm Trương Dương công năm 950, nay là địa phương nào?",
+      "reference_answer": "Đất Trương Dương nay là xã Chương Dương, huyện Thường Tín, Hà Nội (trước thuộc tỉnh Hà Tây cũ).",
+      "from_year": 950,
+      "to_year": 950,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0233",
+          "external_source": null,
+          "quote": "không phải đến thời Lý mới có mà ngay từ thời Ngô, khi Dương \nTam Kha bị Ngô Xương Văn giáng xuống làm Trương Dương công \n(năm 950) đã được ban thực ấp tại đất Trương Dương' (nay là \nChương Dương, tên xã thuộc huyện Thường Tín, tinh Hà Tây cũ, \nnay thuộc Hà Nội)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0250",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1108 và to_year=1108 vì câu hỏi và bằng chứng đều nêu rõ mốc năm 1108.",
+      "question": "Đoạn đê Cơ Xá được vua Lý cho đắp năm 1108 tại phường Cơ Xá nay nằm ở khu vực nào của Hà Nội?",
+      "reference_answer": "Đê Cơ Xá nay ở khoảng gần cầu Long Biên cũ, chạy dọc theo ven sông Hồng từ Yên Phụ đến Lương Yên, Hà Nội.",
+      "from_year": 1108,
+      "to_year": 1108,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0244",
+          "external_source": null,
+          "quote": "Đến năm \n1108, vua Lý lại cho đắp đê Cơ Xá2 (đoạn đê sông Hồng ở phường \nCơ Xá, nay ở khoảng gần cầu Long Biên cũ, chạy dọc theo ven \nsông Hồng từ Yên Phụ đến Lương Yên, Hà Nội - nay vẫn còn tên \nbãi Cơ Xá)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0251",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1160 và to_year=1160 khớp mốc tháng Giêng năm 1160 trong câu hỏi và bằng chứng (giữ exact_date=null vì là ngày âm lịch).",
+      "question": "Phường Bố Cái, nơi vua Lý cho xây dựng đền Hai Bà Trưng vào tháng Giêng năm 1160, nay thuộc khu vực nào?",
+      "reference_answer": "Phường Bố Cái nay thuộc quận Hai Bà Trưng, thành phố Hà Nội.",
+      "from_year": 1160,
+      "to_year": 1160,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0300",
+          "external_source": null,
+          "quote": "Suy tôn các anh \nhùng dân tộc cũng là việc được nhà Lý rất coi trọng, như vào năm \n1160, mùa xuân, tháng giêng, vua Lý đã cho làm đền Hai Bà \nTrưng, tại phường Bố Cái2 (nay thuộc quận Hai Bà Tnmg, thành \nphố Hà Nội)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0260",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1425 và to_year=1425 khớp mốc tháng Giêng năm 1425 trong câu hỏi và bằng chứng (giữ exact_date=null vì là tháng âm lịch).",
+      "question": "Hương Đa Lôi, huyện Thổ Du — nơi Lê Lợi đưa nghĩa quân Lam Sơn tiến đến vào tháng Giêng năm 1425 — nay thuộc địa phương nào?",
+      "reference_answer": "Hương Đa Lôi, huyện Thổ Du nay thuộc huyện Nam Đàn, Nghệ An.",
+      "from_year": 1425,
+      "to_year": 1425,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0116",
+          "external_source": null,
+          "quote": "Tháng Giêng năm Ất Ty (1425), Lê Lợi đưa quân đến hương\nĐa Lôi, huyện Thô Du (nay thuộc huyện Nam Đàn, NghệAn)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0264",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1427 và to_year=1427 khớp mốc tháng 2-1427 trong câu hỏi và bằng chứng.",
+      "question": "Bến Bồ Đề bên bờ bắc sông Hồng, nơi Lê Lợi đóng bản doanh vào tháng 2-1427 đối diện thành Đông Quan, nay thuộc khu vực nào của Hà Nội?",
+      "reference_answer": "Bến Bồ Đề nay thuộc quận Long Biên, Hà Nội.",
+      "from_year": 1427,
+      "to_year": 1427,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0132",
+          "external_source": null,
+          "quote": "Tháng 2-1427, Lê Lợi đem quân từĐông Phù Liệt đến đóng\nbản doanh tại bến BồĐề, bên bờbắc sông Hồng (nay thuộc quận\nLong Biên, Hà Nội) đôi diện với thành Đông Quan."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0266",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1517 và to_year=1517 khớp mốc năm 1517 trong câu hỏi và bằng chứng (giữ exact_date=null vì ngày 1 tháng Bảy năm Đinh Sửu là âm lịch).",
+      "question": "Phường Đông Hà ở kinh thành Thăng Long, nơi Nguyễn Hoằng Dụ đóng quân giao chiến với Trịnh Tuy vào năm 1517, nay thuộc con phố nào ở Hà Nội?",
+      "reference_answer": "Phường Đông Hà nay thuộc phố Hàng Chiếu, Hà Nội.",
+      "from_year": 1517,
+      "to_year": 1517,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0380",
+          "external_source": null,
+          "quote": "Ngày I tháng Bảy năm Đình Sửu (1517), Trịnh Tuy đem quân\nđóng phía ngoài La Thành; Nguyễn Hoăng Dụđóng quân ởphường\nĐông Hà (nay thuộc phốHàng Chiếu, Hà Nội), hai bên đánh giết\nlẫn nhau."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0273",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1442 và to_year=1442 khớp mốc năm 1442 trong câu hỏi và bằng chứng (giữ exact_date=null vì ngày 27 tháng Bảy năm Nhâm Tuất là âm lịch).",
+      "question": "Địa điểm nhà ông ngoại vua Lê Thánh Tông ở mạn tây nam Quốc Tử Giám — nơi ông chào đời năm 1442 — nay là khu đất nào ở Hà Nội?",
+      "reference_answer": "Nơi sinh vua Lê Thánh Tông ở mạn tây nam Quốc Tử Giám nay là khu đất chùa Huy Văn, Hà Nội.",
+      "from_year": 1442,
+      "to_year": 1442,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0580",
+          "external_source": null,
+          "quote": "Lê\nThánh Tông sinh ngày 27 tháng Bảy năm Nhâm Tuất (1442) tại\nnhà ông ngoại ởmạn tây nam Quốc tửgiám, nay là khu đất chùa\nHuy Văn (Hà Nội)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0279",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1558 và to_year=1558 vì câu hỏi và bằng chứng đều nêu rõ năm 1558.",
+      "question": "Xã Ái Tử thuộc huyện Vũ Xương (sau gọi là Đăng Xương), nơi Nguyễn Hoàng cho đóng dinh khi mới vào trấn trị năm 1558, nay thuộc địa phương nào?",
+      "reference_answer": "Huyện Vũ Xương (sau gọi là Đăng Xương, nơi có xã Ái Tử) nay là huyện Triệu Phong, tỉnh Quảng Trị.",
+      "from_year": 1558,
+      "to_year": 1558,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0112",
+          "external_source": null,
+          "quote": "Lúc đầu, năm 1558 khi mới vào ưấn trị, Nguyễn Hoàng cho \nđóng dinh ờ xã Ái Tử' thuộc huyện Vũ Xương, sau gọi là Đăng \nXương (nay là huyện Triệu Phong, tỉnh Quảng Trị)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0282",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1730 và to_year=1730 vì câu hỏi và bằng chứng đều nêu rõ năm 1730.",
+      "question": "Chùa Quỳnh Lâm ở Đông Triều, vốn thuộc trấn Hải Dương và được chúa Trịnh Giang cho tu sửa mở rộng năm 1730, nay thuộc tỉnh nào?",
+      "reference_answer": "Chùa Quỳnh Lâm ở Đông Triều nay thuộc tỉnh Quảng Ninh.",
+      "from_year": 1730,
+      "to_year": 1730,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0268",
+          "external_source": null,
+          "quote": "Năm Canh \nTuất (1730), Trịnh Giang cho tu sừa, mở rộng 2 ngôi chùa đều thuộc \ntrấn Hải Dương là Quỳnh Lâm ở Đông Triều (nay thuộc Quáng \nNinh) và chùa Sùng Nghiêm ở Chí Linh."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0283",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1721 và to_year=1721 vì câu hỏi và bằng chứng đều nêu rõ năm 1721.",
+      "question": "Châu Chiêu Tấn, nơi thổ tù người Thái là Đèo Mỹ Lâm nổi dậy chống triều đình Lê - Trịnh năm 1721, nay thuộc địa phương nào?",
+      "reference_answer": "Châu Chiêu Tấn nay thuộc Sìn Hồ, tỉnh Lai Châu.",
+      "from_year": 1721,
+      "to_year": 1721,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0270",
+          "external_source": null,
+          "quote": "Năm Tân Sửu (1721), thổ tù ngưỏri Thái là Đèo \nMỹ Lâm ở châu Chiêu Tấn (nay thuộc Sìn Hồ, tinh Lai Châu) nổi \nlên chống lại triều đình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0292",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1776 và to_year=1776 vì câu hỏi và bằng chứng đều nêu rõ năm 1776.",
+      "question": "Phường An Vĩnh ở Cù Lao Ré — nơi lưu giữ tờ đơn năm 1776 xin chính quyền Tây Sơn cho đội Hoàng Sa tiếp tục hoạt động — nay là địa phương nào?",
+      "reference_answer": "Phường An Vĩnh, Cù Lao Ré nay là thôn Tây, xã An Vĩnh, huyện Lý Sơn, tỉnh Quảng Ngãi.",
+      "from_year": 1776,
+      "to_year": 1776,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0606",
+          "external_source": null,
+          "quote": "Hà Liễu (Cai hợp phường Cù Lao Ré, xã An Vĩnh, 1776), \n\"Đơn xin chính quyển Tầy Sơn cho phép đội Hoàng Sa ớ \nQuảng Ngãi tiếp tục hoạt động\", tài liệu lưu giữ tại nhà thờ \nhọ Võ, phường An Vĩnh, Cù lao Ré (nay là thôn Tây, xã An \nVĩnh, huyện Lý Scm, tỉnh Quảng Ngãi), nguyên văn chừ Hán \nvà bản dịch (tài liệu cùa Nguyễn Quang Ngọc và Vũ Văn \nQuân sưu tầm)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0294",
+      "action": "edit",
+      "rationale": "Bổ sung from_year=1810 và to_year=1810 vì câu hỏi và bằng chứng đều nêu rõ năm 1810.",
+      "question": "Hai địa bàn Mỹ Lương (thuộc phủ Quốc Oai) và Thiên Quan trong cuộc nổi dậy năm 1810 của Quách Tất Thúc nay thuộc những tỉnh, thành phố nào?",
+      "reference_answer": "Mỹ Lương (phủ Quốc Oai) nay thuộc Hà Nội, còn Thiên Quan nay thuộc tỉnh Ninh Bình.",
+      "from_year": 1810,
+      "to_year": 1810,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_05_trang_0521",
+          "external_source": null,
+          "quote": "Sau hơn 1 năm ẩn nấp, khôi phục lực lượng, vào năm 1810, \nQuách Tất Thúc lại từ căn cứ Sơn Âm cùng Đặng Trần Siêu họp \nquân ở Mỹ Lưưng (tổng Mỹ Lương, huyện Mỹ Lương, phú Quốc \nOai, nay thuộc Hà Nội), tập hợp được hơn 1.000 người chuẩn bị \nđánh úp Thiên Quan (nay thuộc tinh Ninh Bình)."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0302",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn trên tap_02_trang_0245 để bao gồm câu kế tiếp nêu rõ 'của nhà Lý', đảm bảo bằng chứng tự đủ cho chi tiết triều đại.",
+      "question": "Năm 1089, dưới triều Lý, dòng sông nào đã được tổ chức khơi đào?",
+      "reference_answer": "Năm 1089, dưới thời Lý, sông Lãnh Kinh được khơi đào.",
+      "from_year": 1089,
+      "to_year": 1089,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0245",
+          "external_source": null,
+          "quote": "khơi đào những con sông như sông Lãnh Kinh1 vào năm 10892 và \nsông Tô Lịch vào năm 11923.\nVới những việc làm trên của nhà Lý, nền sản xuất nông nghiệp \nthời kỳ này đã có thêm nhiều điều kiện để phát triển và đời sống \ncủa người dân nhờ đó cũng được bảo đảm."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0323",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn trên tap_05_trang_0553 để bao gồm câu giải thích ngay dưới tiêu đề, bổ sung đầy đủ tên đúng 'Hà Âm', 'hai huyện' và 'triều Nguyễn'.",
+      "question": "Cuộc nổi dậy tại hai huyện Hà Âm và Hà Dương dưới triều Nguyễn diễn ra trong khoảng thời gian nào?",
+      "reference_answer": "Cuộc nổi dậy tại Hà Âm - Hà Dương diễn ra trong hai năm 1841-1842.",
+      "from_year": 1841,
+      "to_year": 1842,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_05_trang_0553",
+          "external_source": null,
+          "quote": "Cuộc nổi dậy tại Hà Ảm - Hà Dương (1841 -1842)\nHà Âm và Hà Dương là tên hai huyện thuộc tình An Giang và một \nphần tinh Hà Tiên triều Nguyễn."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0330",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, mốc năm 1895 và trích dẫn đều chính xác; bối cảnh trang sách thuộc bộ máy cai trị của thực dân Pháp ở Nam Kỳ nên cụm 'chính quyền thuộc địa' hoàn toàn phù hợp.",
+      "question": "Năm 1895, thay đổi hành chính nào đã diễn ra tại khu vực Vũng Tàu (Cap Saint Jacques) và hạt Bà Rịa?",
+      "reference_answer": "Năm 1895, chính quyền thuộc địa lập thêm thành phố tự trị Vũng Tàu (Cap Saint Jacques), tách ra từ hạt Bà Rịa.",
+      "from_year": 1895,
+      "to_year": 1895,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_06_trang_0360",
+          "external_source": null,
+          "quote": "Năm 1895, lập thêm thành phố tự trị Vũng Tàu (Cap Saint \nJacques), tách từ hạt Bà Rịa1."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0340",
+      "action": "edit",
+      "rationale": "Thay bằng chứng từ trang mục lục tap_08_trang_0609 sang trang nội dung chính tap_08_trang_0433 với trích dẫn đầy đủ về vụ chế tạo bom ở Vĩnh Yên năm 1920.",
+      "question": "Năm 1920, hoạt động chế tạo bom trong phong trào yêu nước đầu thế kỷ XX diễn ra tại tỉnh nào ở Bắc Kỳ?",
+      "reference_answer": "Hoạt động chế tạo bom năm 1920 diễn ra ở Vĩnh Yên.",
+      "from_year": 1920,
+      "to_year": 1920,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_08_trang_0433",
+          "external_source": null,
+          "quote": "1. Việc chế tạo bom ở Vĩnh Yên (năm 1920)\nNgay từ năm 1917, hai ông có tên là Đo Y và Đo Co' ở làng \nKim Bang2, những người đã từng tiếp xúc với những dư đảng cách \nmạng ở Nam Trung Quốc và Xiêm, định tiến hành một cuộc khởi \nnghĩa để đánh đuổi người Pháp và lập lại uy quyền của nhà vua ờ \ntrong nước. Để thực hiện điều này, họ cùng nhiều người khác xúc \ntiến việc chế tạo bom (bom tự tạo). Họ cho rằng năm Canh Thân là \n\"nám nhà vua sẽ trở về và việc khởi nghĩa sẽ thành công\" và dự \nđịnh khởi sự vào ngày 5-8-1920, tức ngày 21 tháng Sáu âm lịch. \nNhưng ngày 17-7-1920, một phần tử \"can phạm\" đi tố cáo với \nCông sứ Vĩnh Yên."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0356",
+      "action": "edit",
+      "rationale": "Đặt to_year=null (giữ from_year=1951) để khớp với diễn đạt mở 'Từ đầu năm 1951 trở đi' trong câu hỏi và bằng chứng.",
+      "question": "Từ đầu năm 1951, quân Pháp đã triển khai hoạt động quân sự gì dọc hành lang Đức Hòa - Hóc Môn và sông Vàm Cỏ nhằm cắt đứt tiếp viện của ta?",
+      "reference_answer": "Từ đầu năm 1951 trở đi, địch ráo riết thiết lập các điểm chốt chặn trên dọc hành lang Đức Hòa - Hóc Môn, kiểm soát chặt đường biển, đường sông Vàm Cỏ, đường số 10 và số 1 để cắt đứt đường giao thông tiếp viện của ta từ miền Tây lên miền Đông.",
+      "from_year": 1951,
+      "to_year": null,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_11_trang_0057",
+          "external_source": null,
+          "quote": "Từ đầu năm 1951 trở đi, địch ráo riết thiết lập các điểm chốt \nchặn trên dọc hành lang Đức Hòa - Hóc Môn, kiểm soát chặt đường \nbiển, đường sông Vàm cỏ, đường số 10 và số 1, cắt đút đường giao \nthông tiếp viện của ta từ miền Tây lên miền Đông;"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0365",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, số liệu và mốc tháng 7-1963 khớp hoàn toàn với bằng chứng; khác biệt 'M113' vs 'MI 13' chỉ là lỗi OCR hiển nhiên trong văn bản gốc.",
+      "question": "Tháng 7 năm 1963, quân và dân Mỹ Tho đã lập chiến công quân sự gì tại khu vực Quán Long - Chợ Gạo?",
+      "reference_answer": "Tháng 7-1963, quân và dân Mỹ Tho đã đập tan cuộc càn quét của địch vào Quán Long - Chợ Gạo, tiêu diệt 450 tên địch và bắn hỏng 3 xe M113.",
+      "from_year": 1963,
+      "to_year": 1963,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_12_trang_0495",
+          "external_source": null,
+          "quote": "Tháng 7-1963, quân và dân Mỹ Tho đập \ntan cuộc càn quét của địch vào Quán Long - Chợ Gạo, tiêu diệt 450 \ntên địch, bắn hỏng 3 xe MI 13."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0371",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, hai bằng chứng và mốc 40–2025 đều chính xác (khởi nghĩa Hai Bà Trưng năm 40 và Nghị quyết 202/2025/QH15 năm 2025).",
+      "question": "Địa danh Ngọc Lâm (nơi bà Thánh Thiên đóng quân hưởng ứng khởi nghĩa Hai Bà Trưng) trước đợt sắp xếp hành chính năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 địa bàn này trực thuộc tỉnh nào?",
+      "reference_answer": "Trước năm 2025, Ngọc Lâm thuộc huyện Yên Dũng, tỉnh Bắc Giang. Sau Nghị quyết 202/2025/QH15, tỉnh Bắc Giang sáp nhập với tỉnh Bắc Ninh thành tỉnh Bắc Ninh mới, nên địa bàn này nay thuộc tỉnh Bắc Ninh.",
+      "from_year": 40,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0222",
+          "external_source": null,
+          "quote": "Phía đông có bà Lê Chân ờ An Biên (Hải \nPhòng), bà Thánh Thiên ở Ngọc Lâm (Yên Dũng, Bắc Giang), bà \nThánh Hậu ở Hạ Phán (nay thuộc huyện Quỳnh Côi, Thái Bình)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Bắc Ninh",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Bắc Giang và tỉnh Bắc Ninh thành tỉnh mới có tên gọi là Bắc Ninh."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0373",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, hai bằng chứng và mốc 905–2025 đều chính xác (Khúc Thừa Dụ năm 905, có nêu ngay đoạn trên cùng trang, và sáp nhập năm 2025).",
+      "question": "Quê hương của hào trưởng Khúc Thừa Dụ ở đất Hồng Châu (làng Cúc Bồ, tên cổ là Gọc) trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 trực thuộc đơn vị hành chính cấp tỉnh nào?",
+      "reference_answer": "Quê hương Khúc Thừa Dụ ở làng Cúc Bồ (xã Kiến Quốc, huyện Ninh Giang) trước năm 2025 thuộc tỉnh Hải Dương. Sau Nghị quyết 202/2025/QH15, tỉnh Hải Dương sáp nhập với thành phố Hải Phòng thành thành phố Hải Phòng mới, nên địa bàn này nay thuộc thành phố Hải Phòng.",
+      "from_year": 905,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0384",
+          "external_source": null,
+          "quote": "Khúc Thừa Dụ là một Hào truởng xuất thân từ một vọng tộc ở \nđất Hồng Châu' (Nay là làng Cúc Bồ (tên cổ gọi là Gọc) thuộc xã \nKiến Quốc, huyện Ninh Giang, tinh Hải Dương)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Hải Phòng",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của thành phố Hải Phòng và tỉnh Hải Dương thành thành phố mới có tên gọi là Hải Phòng."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0374",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, hai bằng chứng và mốc 1701–2025 đều chính xác và phù hợp với ngữ cảnh thế kỷ XVIII và Nghị quyết 202/2025/QH15.",
+      "question": "Xã Hạ Bì (huyện Mỹ Lương, phủ Quảng Oai, xứ Sơn Tây thời Hậu Lê thế kỷ XVIII — nơi tìm thấy bản luật lệ Mường trong gia phả họ Quách) trước năm 2025 thuộc tỉnh nào, và sau đợt sắp xếp cấp tỉnh năm 2025 trực thuộc tỉnh nào?",
+      "reference_answer": "Xã Hạ Bì trước năm 2025 thuộc huyện Kim Bôi, tỉnh Hòa Bình. Theo Nghị quyết 202/2025/QH15, tỉnh Hòa Bình hợp nhất với tỉnh Vĩnh Phúc và tỉnh Phú Thọ thành tỉnh Phú Thọ, nên địa bàn này nay thuộc tỉnh Phú Thọ.",
+      "from_year": 1701,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_01_trang_0414",
+          "external_source": null,
+          "quote": "Hoặc may mắn còn lại một bản luật lệ Mường ghi trong gia phả \nhọ Quách được tìm thấy ờ xẵ Hạ Bì, huyện M ỹ Lương, phủ Quảng \nOai, xứ Sơn Tây thời Hậu Lê thế kỷ XVIII (nay là xã Hạ Bì, huyện \nKim Bôi, tình Hòa Bình); trong đó gồm 11 điều đã dịch ra Quốc ngữ:\n\"Lệ 1 - He con trai trưởng được quàn thúc nhân dân các khuê \n(làng); còn các con khác nếu có lòng hiếu kính, thì cho làm Phụ \nĐạo (Lang đạo) không được quản dân."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Phú Thọ",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Vĩnh Phúc, tỉnh Hòa Bình và tỉnh Phú Thọ thành tỉnh mới có tên gọi là Phú Thọ."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0377",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, hai bằng chứng và mốc 981–2025 đều chính xác với bối cảnh Lê Hoàn kháng chiến chống Tống năm 981 (có nêu trên cùng trang) và sáp nhập năm 2025.",
+      "question": "Trang Xạ Sơn (nơi Lê Hoàn từng đóng đồn chuẩn bị đánh giặc Tống) trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 nay thuộc đơn vị hành chính cấp tỉnh nào?",
+      "reference_answer": "Trang Xạ Sơn trước năm 2025 là xã Quang Trung, huyện Kinh Môn, tỉnh Hải Dương. Sau Nghị quyết 202/2025/QH15, tỉnh Hải Dương sáp nhập với thành phố Hải Phòng thành thành phố Hải Phòng mới.",
+      "from_year": 981,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0106",
+          "external_source": null,
+          "quote": "Ngọc phả đền thờ 4 vị tướng trang Xạ Scm nay là xã Quang Trung, huyện \nKinh Môn, tỉnh Hải Dương, theo Lê Hoàn đánh giặc chép: \"Vua lui quân \nvề đóng đồn ở trang Xạ Sơn, lưu lại đó khoảng một tháng để chuẩn bị cho \ntrận sau\n5."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Hải Phòng",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của thành phố Hải Phòng và tỉnh Hải Dương thành thành phố mới có tên gọi là Hải Phòng."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0378",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, hai bằng chứng và mốc 875–2025 đều chính xác với kinh đô Đồng Dương cuối thế kỷ IX (năm 875 được nêu ngay trên cùng trang) và sáp nhập năm 2025.",
+      "question": "Kinh đô Indrapura (làng Đồng Dương) của vương quốc Champa cuối thế kỷ IX nằm trên địa bàn tỉnh nào trước năm 2025, và sau Nghị quyết 202/2025/QH15 trực thuộc tỉnh hay thành phố nào?",
+      "reference_answer": "Kinh đô Indrapura (làng Đồng Dương) thuộc xã Bình Định, huyện Thăng Bình, tỉnh Quảng Nam trước năm 2025. Theo Nghị quyết 202/2025/QH15, tỉnh Quảng Nam sáp nhập với thành phố Đà Nẵng thành thành phố Đà Nẵng mới.",
+      "from_year": 875,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0125",
+          "external_source": null,
+          "quote": "- Quan hệ với Champa\nCuối thế kỳ thứ IX, kinh đô - trung tâm chính trị mới của người \nChăm chuyển lên thành lập ở phía Bắc tại Indrapura (làng Đồng \nDương), trên bờ sông Ly Ly - một nhánh của sông Thu Bồn, nay thuộc \nxã Bình Định, huyện Thăng Bình, tinh Quảng Nam."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Đà Nẵng",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của thành phố Đà Nẵng và tỉnh Quảng Nam thành thành phố mới có tên gọi là Đà Nẵng."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0381",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, hai bằng chứng và mốc 1069–2025 đều chính xác (sự kiện năm Kỷ Dậu 1069 được nêu ngay trong cùng đoạn trên trang sách) và sáp nhập năm 2025.",
+      "question": "Vùng đất ba châu Bố Chính, Địa Lý và Ma Linh mà vua Chiêm Chế Củ dâng cho nhà Lý tương ứng với địa bàn nào trước năm 2025, và sau Nghị quyết 202/2025/QH15 vùng đất này thuộc tỉnh nào?",
+      "reference_answer": "Ba châu Bố Chính, Địa Lý và Ma Linh tương ứng với tỉnh Quảng Bình và phần bắc tỉnh Quảng Trị trước năm 2025. Theo Nghị quyết 202/2025/QH15, tỉnh Quảng Bình và tỉnh Quảng Trị sáp nhập thành tỉnh Quảng Trị mới, nên toàn bộ vùng đất này nay thuộc tỉnh Quảng Trị.",
+      "from_year": 1069,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0218",
+          "external_source": null,
+          "quote": "Nhưng để \nđược toàn mạng trở về đất nước, vua Chiêm Chế Củ đã phải \nnhượng bộ đem đất 3 châu: Bố Chính, Địa Lý và Ma Linh của \nChiêm Thành (nay thuộc vùng đất Quảng Bình và bắc Quảng Trị) \ndâng cho nhà Lý."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Quảng Trị",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Quảng Bình và tỉnh Quảng Trị thành tỉnh mới có tên gọi là Quảng Trị."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0382",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, hai bằng chứng và mốc 1009–2025 đều chính xác; Thành phố Thái Bình hiển nhiên thuộc tỉnh Thái Bình và mốc 1009 phù hợp bối cảnh triều Lý.",
+      "question": "Địa điểm Bố Hải Khẩu (nơi các vua nhà Lý từng đặt tịch điền) trước sắp xếp hành chính năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Bố Hải Khẩu trước năm 2025 là khu vực thành phố Thái Bình thuộc tỉnh Thái Bình. Theo Nghị quyết 202/2025/QH15, tỉnh Thái Bình sáp nhập với tỉnh Hưng Yên thành tỉnh Hưng Yên mới.",
+      "from_year": 1009,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0227",
+          "external_source": null,
+          "quote": "Tuy nhiên, việc các vua Lý đặt \ntịch điền ờ các địa điểm nông nghiệp quan trọng lại có ý nghĩa rất \nlớn, như địa điểm Bố Hải Khẩu (Thành phố Thái Bình ngày nay), \nvùng Tín Hương, Đỗ Động Giang (Bình Đà, Thanh Oai - Hà Tây, \nnay thuộc Hà Nội), vùng Lý Nhân (Phủ Lý), ứng Phong (Nam \nĐịnh), v.v..."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Hưng Yên",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Thái Bình và tỉnh Hưng Yên thành tỉnh mới có tên gọi là Hưng Yên."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0383",
+      "action": "keep",
+      "rationale": "Giữ nguyên vì đáp án, hai bằng chứng và mốc 1214–2025 đều chính xác với bối cảnh Trần Tự Khánh cấp đất cho Nguyễn Nộn cuối thời Lý và sáp nhập năm 2025.",
+      "question": "Hai ấp Thần Khê và Cả Lũ (vùng đất Trần Tự Khánh cấp cho tướng Nộn cuối thời Lý) trước năm 2025 thuộc tỉnh nào, và sau đợt sáp nhập cấp tỉnh năm 2025 nằm trong tỉnh nào?",
+      "reference_answer": "Hai ấp Thần Khê và Cả Lũ thuộc huyện Hưng Hà, tỉnh Thái Bình trước năm 2025. Sau Nghị quyết 202/2025/QH15, tỉnh Thái Bình hợp nhất với tỉnh Hưng Yên thành tỉnh Hưng Yên mới.",
+      "from_year": 1214,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0349",
+          "external_source": null,
+          "quote": "Trần Tự Khánh cho Nộn làm \ntướng, gà em gái con dì và cấp cho Nộn thêm hai ấp ở Thần Khê và \nCả Lũ (miền Tiên Hưng - nay là Hưng Hà, Thái Bình), rồi dùng \nNộn trấn giữ vùng Bắc Giang để cùng dẹp các thế lực cát cứ khác."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Hưng Yên",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Thái Bình và tỉnh Hưng Yên thành tỉnh mới có tên gọi là Hưng Yên."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0386",
+      "action": "keep",
+      "rationale": "Đáp án và hai bằng chứng đều chính xác, đầy đủ; mốc from_year 1225 phù hợp ngữ cảnh thời Trần (điền trang A Sào của Trần Liễu) đến năm 2025 nên giữ nguyên.",
+      "question": "Điền trang A Sào của Trần Liễu bên bờ sông Hóa trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 địa bàn này trực thuộc tỉnh nào?",
+      "reference_answer": "Điền trang A Sào của Trần Liễu trước năm 2025 thuộc xã An Thái, huyện Quỳnh Phụ, tỉnh Thái Bình. Theo Nghị quyết 202/2025/QH15, tỉnh Thái Bình sáp nhập với tỉnh Hưng Yên thành tỉnh Hưng Yên mới.",
+      "from_year": 1225,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0447",
+          "external_source": null,
+          "quote": "Trần Liễu còn có một điền trang nữa ở A Sào (nay thuộc xã An \nThái, huyện Quỳnh Phụ, tình Thái Bình), nằm cạnh bờ sông Hoá."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Hưng Yên",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Thái Bình và tỉnh Hưng Yên thành tỉnh mới có tên gọi là Hưng Yên."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0388",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về thái ấp Dưỡng Hòa (Duy Tiên, Hà Nam) và việc sáp nhập thành tỉnh Ninh Bình mới hoàn toàn chính xác; mốc 1225–2025 phù hợp thời Trần đến năm 2025.",
+      "question": "Thái ấp Dưỡng Hòa của Nhân Huệ vương Trần Khánh Dư trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Thái ấp Dưỡng Hòa của Trần Khánh Dư thuộc huyện Duy Tiên, tỉnh Hà Nam trước năm 2025. Sau Nghị quyết 202/2025/QH15, tỉnh Hà Nam sáp nhập cùng tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": 1225,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0469",
+          "external_source": null,
+          "quote": "Dưỡng Hoà (nay thuộc huyện Duy Tiên, tinh Hà Nam), thái \nấp của Nhân Huệ vương Trần Khánh Dư."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0389",
+      "action": "keep",
+      "rationale": "Bằng chứng đã nêu rõ xã Lộc Ngoại, ngoại thành Nam Định (thuộc tỉnh Nam Định) và Nghị quyết 202/2025/QH15; mốc 1225–2025 phù hợp ngữ cảnh thời Trần đến năm 2025 nên giữ nguyên.",
+      "question": "Vùng đất Tức Mặc thời Trần (nơi khảo cổ học tìm thấy giếng cổ xây bằng bao nung đồ sứ và lon sành) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc đơn vị hành chính cấp tỉnh nào?",
+      "reference_answer": "Tức Mặc trước năm 2025 thuộc xã Lộc Ngoại, ngoại thành Nam Định, tỉnh Nam Định. Sau Nghị quyết 202/2025/QH15, tỉnh Nam Định sáp nhập với tỉnh Hà Nam và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": 1225,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0477",
+          "external_source": null,
+          "quote": "Ở Tức Mặc (nay thuộc xã Lộc Ngoại, ngoại thành \nNam Định), các nhà khảo cổ học tìm thấy một giếng cổ thời Trần \nmà nguyên liệu xây toàn bằng bao nung đồ sứ và lon sành."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0390",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng khớp hoàn toàn về làng Dưỡng Mông (Duy Tiên, Hà Nam) và tỉnh Ninh Bình mới; mốc 1225–2025 phù hợp thời Trần đến năm 2025.",
+      "question": "Làng Dưỡng Mông (tên nôm là làng Mỏng) — làng trồng dâu chăn tằm điển hình ở châu Lỵ Nhân thời Trần — trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Làng Dưỡng Mông (làng Mỏng) trước năm 2025 thuộc xã Tiên Phong, huyện Duy Tiên, tỉnh Hà Nam. Sau Nghị quyết 202/2025/QH15, tỉnh Hà Nam hợp nhất với tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": 1225,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0482",
+          "external_source": null,
+          "quote": "Ở châu Lỵ Nhân, làng trồng dâu chăn \ntằm điển hình là Dưỡng Mông (tên nòm là làng Mỏng, nay thuộc xã \nTiên Phong, huyện Duy Tiên, tinh Hà Nam), ờ Vũ Lâm, hành cung \nthời Trần, nghề thêu đan được ra đời từ thời Trần và càng ngày \ncàng thịnh hành."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0393",
+      "action": "keep",
+      "rationale": "Đáp án và hai bằng chứng về hương Mạn Đe (Vũ Thư, Thái Bình) và việc hợp nhất vào tỉnh Hưng Yên mới đầy đủ, chính xác; mốc 1225–2025 phù hợp ngữ cảnh thời Trần đến năm 2025.",
+      "question": "Hương Mạn Đe thuộc châu Hoàng (nơi có bia chùa Phúc Minh - Ông Lâu) trước năm 2025 thuộc tỉnh nào, và sau đợt sắp xếp đơn vị hành chính năm 2025 trực thuộc tỉnh nào?",
+      "reference_answer": "Hương Mạn Đe thuộc châu Hoàng trước năm 2025 là xã Hiệp Hòa, huyện Vũ Thư, tỉnh Thái Bình. Sau Nghị quyết 202/2025/QH15, tỉnh Thái Bình sáp nhập với tỉnh Hưng Yên thành tỉnh Hưng Yên mới.",
+      "from_year": 1225,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0550",
+          "external_source": null,
+          "quote": "Bia chùa Phúc Minh - Ông Lâu cho biết nhân dân ở hương \nMạn Đe thuộc châu Hoàng (nay là xã Hiệp Hòa, huyện Vũ Thư, \ntỉnh Thái Bình), đã quyên góp tiền của trùng tu lại chùa ông Lâu, \nbiển ghi là chùa Phúc Minh, do Thái hậu Linh Nhân thời Lý xây \ndựng."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Hưng Yên",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Thái Bình và tỉnh Hưng Yên thành tỉnh mới có tên gọi là Hưng Yên."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0394",
+      "action": "keep",
+      "rationale": "Bằng chứng đã nêu rõ thành phố Nam Định (trực thuộc tỉnh Nam Định) và mốc năm 1281 cùng Nghị quyết 202/2025/QH15; đáp án hoàn toàn chính xác nên giữ nguyên.",
+      "question": "Phủ Thiên Trường — kinh đô thứ hai của nhà Trần nơi triều đình lập nhà học năm 1281 — trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 nằm trong địa bàn tỉnh nào?",
+      "reference_answer": "Phủ Thiên Trường trước năm 2025 thuộc thành phố Nam Định, tỉnh Nam Định. Theo Nghị quyết 202/2025/QH15, tỉnh Nam Định sáp nhập cùng tỉnh Hà Nam và tỉnh Ninh Bình thành tỉnh Ninh Bình mới.",
+      "from_year": 1281,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0560",
+          "external_source": null,
+          "quote": "Năm 1281 triều đình cho lập thêm nhà học ờ phủ Thiên Trường - \nkinh đô thứ hai của nhà Trần (nay thuộc thành phổ Nam Định)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Ninh Bình",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Nam, tỉnh Nam Định và tỉnh Ninh Bình thành tỉnh mới có tên gọi là Ninh Bình."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0397",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về xã Song Khê (Yên Dũng, Bắc Giang) và sáp nhập vào tỉnh Bắc Ninh mới đầy đủ, chính xác; mốc 1225–2025 phù hợp ngữ cảnh thời Trần được nêu trong câu hỏi.",
+      "question": "Xã Song Khê thuộc huyện Yên Dũng (quê hương danh sĩ Quách Nhẫn thời Trần) trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Xã Song Khê, huyện Yên Dũng trước năm 2025 thuộc tỉnh Bắc Giang. Theo Nghị quyết 202/2025/QH15, tỉnh Bắc Giang sáp nhập với tỉnh Bắc Ninh thành tỉnh Bắc Ninh mới.",
+      "from_year": 1225,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0568",
+          "external_source": null,
+          "quote": "- Quách Nhẫn, nguời xă Song Khê, huyện Yên Dũng (nay là thôn Song \nKhê, xã Song Khê, huyện Yên Dũng, tỉnh Bắc Giang)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Bắc Ninh",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Bắc Giang và tỉnh Bắc Ninh thành tỉnh mới có tên gọi là Bắc Ninh."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0399",
+      "action": "edit",
+      "rationale": "Mở rộng trích dẫn bằng chứng 1 thêm câu liền kề trên trang tap_02_trang_0571 để trực tiếp chứng minh mốc from_year 1384 (khoa thi Thái học sinh năm Giáp Tý 1384 của Đoàn Xuân Lôi).",
+      "question": "Xã Ba Lỗ thuộc huyện Tân Phúc xưa (quê hương Đoàn Xuân Lôi) trước năm 2025 thuộc tỉnh nào, và sau đợt sắp xếp cấp tỉnh năm 2025 thuộc tỉnh nào?",
+      "reference_answer": "Xã Ba Lỗ, huyện Tân Phúc xưa trước năm 2025 là làng Trâu Lỗ, xã Mai Đình, huyện Hiệp Hòa, tỉnh Bắc Giang. Theo Nghị quyết 202/2025/QH15, tỉnh Bắc Giang hợp nhất với tỉnh Bắc Ninh thành tỉnh Bắc Ninh mới.",
+      "from_year": 1384,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0571",
+          "external_source": null,
+          "quote": "Đoàn Xuân Lôi, người xã Ba Lỗ, \nhuyện Tân Phúc (nay là làng Trâu Lỗ, xã Mai Đình, huyện Hiệp Hòa, tình \nBắc Giang). Đỗ khoa thi Thải học sinh năm Giáp Tý (1384), đời Trần Phế \nđế."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Bắc Ninh",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Bắc Giang và tỉnh Bắc Ninh thành tỉnh mới có tên gọi là Bắc Ninh."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0400",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về huyện Nha Nghi (Lệ Thủy, Quảng Bình) và sáp nhập vào tỉnh Quảng Trị mới hoàn toàn chính xác; mốc 1391 xuất hiện trực tiếp trong trích dẫn và phù hợp bối cảnh cuối thời Trần.",
+      "question": "Huyện Nha Nghi thời Trần trước năm 2025 tương ứng với huyện nào, tỉnh nào, và sau Nghị quyết 202/2025/QH15 địa bàn này thuộc tỉnh nào?",
+      "reference_answer": "Huyện Nha Nghi xưa tương ứng với huyện Lệ Thủy, tỉnh Quảng Bình trước năm 2025. Sau Nghị quyết 202/2025/QH15, tỉnh Quảng Bình sáp nhập với tỉnh Quảng Trị thành tỉnh Quảng Trị mới.",
+      "from_year": 1391,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_02_trang_0571",
+          "external_source": null,
+          "quote": "Từng làm quan trải các chức Tri huyện huyện Nha Nghi (nay là huyện Lệ \nThủy, tỉnh Quảng Bình), Chính hình viện đại phu (năm 1391), An phủ sứ"
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Quảng Trị",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Quảng Bình và tỉnh Quảng Trị thành tỉnh mới có tên gọi là Quảng Trị."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0406",
+      "action": "keep",
+      "rationale": "Đáp án và hai bằng chứng đầy đủ, chính xác; mốc năm 1427 khớp trực tiếp với mục đầu danh sách tiến công các thành trên cùng trang tap_03_trang_0130 nên giữ nguyên.",
+      "question": "Thành Xương Giang (nơi các tướng Lam Sơn như Lê Sát, Lê Thụ, Lê Lý và Lê Lĩnh chỉ huy tiến công) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Thành Xương Giang trước năm 2025 thuộc tỉnh Bắc Giang. Sau Nghị quyết 202/2025/QH15, tỉnh Bắc Giang sáp nhập với tỉnh Bắc Ninh thành tỉnh Bắc Ninh mới.",
+      "from_year": 1427,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0130",
+          "external_source": null,
+          "quote": "- Lê Sát, Lê Thụ, Lê Lý và Lê Lĩnh chỉhuy đánh thành Xương\nGiang (nay thuộc Bắc Giang)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Bắc Ninh",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Bắc Giang và tỉnh Bắc Ninh thành tỉnh mới có tên gọi là Bắc Ninh."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0408",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về vùng Amaravati (Quảng Nam, Quảng Ngãi) và việc sáp nhập Quảng Nam vào thành phố Đà Nẵng mới hoàn toàn chính xác; mốc 1402–2025 phù hợp thời nhà Hồ đặt 4 châu Thăng, Hoa, Tư, Nghĩa.",
+      "question": "Thời nhà Hồ, vùng lãnh thổ Amaravati (4 châu Thăng, Hoa, Tư, Nghĩa) tương ứng với tỉnh Quảng Nam và Quảng Ngãi trước năm 2025; sau Nghị quyết 202/2025/QH15, phần địa bàn tỉnh Quảng Nam cũ nay thuộc đơn vị hành chính cấp tỉnh nào?",
+      "reference_answer": "Phần lãnh thổ vùng Amaravati thuộc tỉnh Quảng Nam cũ sau Nghị quyết 202/2025/QH15 nay thuộc thành phố Đà Nẵng, do tỉnh Quảng Nam và thành phố Đà Nẵng được sáp nhập thành thành phố Đà Nẵng mới.",
+      "from_year": 1402,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0286",
+          "external_source": null,
+          "quote": "Thời kỳtriêu Hô, phân lãnh thổphía bắc của người Chiêm (vùng\nAmaràvatô) tương ứng với vùng tỉnh Quảng Nam, Quảng Ngãi\nngày nay, được đặt thành 4 châu Thăng, Hoa, Tư, Nghĩa."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Đà Nẵng",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của thành phố Đà Nẵng và tỉnh Quảng Nam thành thành phố mới có tên gọi là Đà Nẵng."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0409",
+      "action": "keep",
+      "rationale": "Trích dẫn đã nêu trực tiếp vua Lê Thánh Tông, xã Ba Phong (Điện Bàn, Quảng Nam) và Nghị quyết 202/2025/QH15; mốc 1471–2025 phù hợp thời điểm lập đạo Quảng Nam nên giữ nguyên.",
+      "question": "Xã Ba Phong thuộc đạo Quảng Nam (nơi cư dân người Việt đầu tiên là người Thanh Nghệ được vua Lê Thánh Tông điều vào) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh hay thành phố nào?",
+      "reference_answer": "Xã Ba Phong thuộc đạo Quảng Nam xưa trước năm 2025 nằm trên địa bàn Điện Bàn, tỉnh Quảng Nam. Theo Nghị quyết 202/2025/QH15, tỉnh Quảng Nam sáp nhập với thành phố Đà Nẵng thành thành phố Đà Nẵng mới.",
+      "from_year": 1471,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0301",
+          "external_source": null,
+          "quote": "Cư dân người Việt đâu\ntiền của xã Ba Phong, đạo Quảng Nam (nay thuộc xã Điện Bàn,\nhuyện Điện Bàn, Quảng Nam) là người Thanh Nghệđược vua Lê\nThánh Tông điêu vào."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Đà Nẵng",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của thành phố Đà Nẵng và tỉnh Quảng Nam thành thành phố mới có tên gọi là Đà Nẵng."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0415",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về địa danh Hoa Dương (Thái Bình) và tỉnh Hưng Yên mới đầy đủ, chính xác; mốc năm 1546 khớp trực tiếp với sự kiện biến loạn Phạm Tử Nghi trong cùng đoạn văn trên trang tap_03_trang_0502.",
+      "question": "Địa danh Hoa Dương (nơi Phạm Tử Nghi đưa Mạc Chính Trung chạy về xưng tôn hiệu, lập triều đình thời Mạc) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 trực thuộc tỉnh nào?",
+      "reference_answer": "Địa danh Hoa Dương trước năm 2025 thuộc tỉnh Thái Bình. Theo Nghị quyết 202/2025/QH15, tỉnh Thái Bình hợp nhất với tỉnh Hưng Yên thành tỉnh Hưng Yên mới.",
+      "from_year": 1546,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0502",
+          "external_source": null,
+          "quote": "Phạm TửNghi bỏKinh thành đưa Mạc Chính Trung\nchạy vềHoa Dương (nay thuộc tỉnh Thái Bình), xưng tôn hiệu, lập\ntriêu đình, thảo hịch kê tội Nguyễn Kính."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Hưng Yên",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Thái Bình và tỉnh Hưng Yên thành tỉnh mới có tên gọi là Hưng Yên."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0424",
+      "action": "keep",
+      "rationale": "Đáp án và hai bằng chứng đầy đủ, chính xác; mốc 1429 lấy trực tiếp từ niên đại tiểu sử Trần Nguyên Hãn (?-1429) trong trích dẫn để neo mốc lịch sử đến năm 2025 nên giữ nguyên.",
+      "question": "Vùng Lập Thạch thuộc Sơn Tây xưa (quê hương khai quốc công thần Trần Nguyên Hãn) trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 nằm trong tỉnh nào?",
+      "reference_answer": "Lập Thạch (Sơn Tây xưa) trước năm 2025 thuộc tỉnh Vĩnh Phúc. Theo Nghị quyết 202/2025/QH15, tỉnh Vĩnh Phúc hợp nhất với tỉnh Hòa Bình và tỉnh Phú Thọ thành tỉnh Phú Thọ mới.",
+      "from_year": 1429,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0620",
+          "external_source": null,
+          "quote": "TRẤN NGUYÊN HÃN\n(?-1429)\nTrân Nguyên Hãn là người Lập Thạch (Sơn Tây, nay là Vĩnh Phúc),\ndòng dõi Tư đồTrân Nguyên Đán, có học thức, giỏi binh pháp."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Phú Thọ",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Vĩnh Phúc, tỉnh Hòa Bình và tỉnh Phú Thọ thành tỉnh mới có tên gọi là Phú Thọ."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0426",
+      "action": "edit",
+      "rationale": "Sửa from_year từ 1613 thành 1630 và mở rộng trích dẫn bằng chứng 1 thêm câu liền trước trên trang tap_04_trang_0048 vì sự kiện chúa Sãi cho quân chiếm giữ châu Nam Bố Chính diễn ra năm 1630.",
+      "question": "Châu Nam Bố Chính (vùng đất được chúa Sãi cho quân chiếm giữ thế kỷ XVII) trước sắp xếp năm 2025 tương ứng với huyện nào, tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Châu Nam Bố Chính tương ứng với huyện Bố Trạch, tỉnh Quảng Bình trước năm 2025. Sau Nghị quyết 202/2025/QH15, tỉnh Quảng Bình sáp nhập với tỉnh Quảng Trị thành tỉnh Quảng Trị mới.",
+      "from_year": 1630,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0048",
+          "external_source": null,
+          "quote": "Năm 1630, chúa Sãi nghe theo kế của Đào Duy Từ đã cho quân \nlính và dân sở tại đẳp một lũy dài, trên từ chân núi Trường Dục, \ndưới đến bãi cát Hạc Hải gọi là lũy Trường Dục' để phòng giữ, khi \nquân Trịnh kéo đến không làm gì được. Sau đó chúa Sãi mới sai \nVăn Khuông đem lễ vật và sắc phong ra Bắc tìm kế trả lại vua Lê, \nrồi cho quân chiếm giữ châu Nam Bố Chính (tức huyện Bố Trạch, \ntỉnh Quảng Bình)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Quảng Trị",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Quảng Bình và tỉnh Quảng Trị thành tỉnh mới có tên gọi là Quảng Trị."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0432",
+      "action": "edit",
+      "rationale": "Sửa from_year từ 1750 thành 1785 và mở rộng trích dẫn bằng chứng 1 từ đầu đoạn trên trang tap_04_trang_0315 vì cuộc khởi nghĩa Thiêm Liên được ghi rõ nổ ra năm 1785.",
+      "question": "Huyện Thần Khê ở trấn Sơn Nam (quê của thủ lĩnh nông dân tên Sơn từng gia nhập nghĩa quân Thiêm Liên) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 trực thuộc tỉnh nào?",
+      "reference_answer": "Huyện Thần Khê xưa trước năm 2025 thuộc huyện Hưng Hà, tỉnh Thái Bình. Theo Nghị quyết 202/2025/QH15, tỉnh Thái Bình hợp nhất với tỉnh Hưng Yên thành tỉnh Hưng Yên mới.",
+      "from_year": 1785,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0315",
+          "external_source": null,
+          "quote": "Cuộc khởi nghĩa của Thục Toại bị đàn áp thì năm 1785 ở Yên \nQuảng lại nổ ra một cuộc khởi nghĩa lớn do Thiêm Liên cầm đầu. \nThiêm Liêm là người Yên Quảng hô hào tụ tập dân chúng ở ngoài \nbiển, có vài ưăm chiếc thuyền hoạt động rất mạnh ở vùng ven biển \nđông bắc. Một thủ lĩnh nông dân ở Sơn Nam tên là Sơn người \nhuyện Thần Khê (nay thuộc huyện Hưng Hà, tinh Thái Bình) đem \nnghĩa binh gia nhập vào với nghĩa quân của Thiêm Liên, làm cho \nthanh thế nghĩa binh bùng dần mãi lên."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Hưng Yên",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Thái Bình và tỉnh Hưng Yên thành tỉnh mới có tên gọi là Hưng Yên."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0433",
+      "action": "edit",
+      "rationale": "Cắt bỏ phần dính chú thích chân trang ở cuối trích dẫn bằng chứng 1 trên trang tap_04_trang_0328 để câu trích dẫn sạch và trọn nghĩa.",
+      "question": "Căn cứ Truông Mây của nghĩa quân nông dân Đàng Trong thế kỷ XVIII trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 nằm trên địa bàn tỉnh nào?",
+      "reference_answer": "Vùng Truông Mây trước năm 2025 thuộc xã Ân Đức, huyện Hoài Ân, tỉnh Bình Định. Sau Nghị quyết 202/2025/QH15, tỉnh Bình Định sáp nhập với tỉnh Gia Lai thành tỉnh Gia Lai mới.",
+      "from_year": 1770,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0328",
+          "external_source": null,
+          "quote": "Nghĩa quân chiếm vùng Truông Mây (nay thuộc xã Ân Đức, huyện \nHoài Ân, tỉnh Bình Định) xây dựng làm căn cứ"
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Gia Lai",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Bình Định và tỉnh Gia Lai thành tỉnh mới có tên gọi là Gia Lai."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0441",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về Suối Mây (Sơn Hòa, Phú Yên) và sáp nhập vào tỉnh Đắk Lắk mới đầy đủ, chính xác; mốc 1885–2025 phù hợp phong trào Cần Vương được nêu trong câu hỏi.",
+      "question": "Địa danh Suối Mây phía trên đèo Phú Cốc trong phong trào Cần Vương Nam Trung Bộ trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 trực thuộc tỉnh nào?",
+      "reference_answer": "Suối Mây trước năm 2025 là xã Sơn Hội, huyện Sơn Hòa, tỉnh Phú Yên. Theo Nghị quyết 202/2025/QH15, tỉnh Phú Yên hợp nhất với tỉnh Đắk Lắk thành tỉnh Đắk Lắk mới.",
+      "from_year": 1885,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_06_trang_0314",
+          "external_source": null,
+          "quote": "vượt đèo Phú Cốc lên Suối Mây (nay là xã Sơn Hội, huyện Sơn Hòa, \ntinh Phú Yên)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Đắk Lắk",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Phú Yên và tỉnh Đắk Lắk thành tỉnh mới có tên gọi là Đắk Lắk."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0445",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về làng Yên Nhiên (Vĩnh Phúc) và tỉnh Phú Thọ mới hoàn toàn chính xác; mốc 1917–2025 phù hợp bối cảnh khởi nghĩa Thái Nguyên của Đội Cấn đến năm 2025.",
+      "question": "Làng Yên Nhiên, phủ Vĩnh Tường, tỉnh Vĩnh Yên xưa (quê hương Trịnh Văn Cấn tức Đội Cấn) trước sắp xếp năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 thuộc tỉnh nào?",
+      "reference_answer": "Làng Yên Nhiên, phủ Vĩnh Tường, tỉnh Vĩnh Yên xưa trước năm 2025 thuộc tỉnh Vĩnh Phúc. Sau Nghị quyết 202/2025/QH15, tỉnh Vĩnh Phúc sáp nhập cùng tỉnh Hòa Bình và tỉnh Phú Thọ thành tỉnh Phú Thọ mới.",
+      "from_year": 1917,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_07_trang_0572",
+          "external_source": null,
+          "quote": "Trịnh Văn Cân quê làng Yên Nhiên, tông Thượng Chung, phủ\nVĩnh Tường, tỉnh Vĩnh Yên (nay là Vĩnh Phúc), đi lính khô xanh,\nlàm chức Đội trưởng (nên gọi là Đội Cân)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Phú Thọ",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Vĩnh Phúc, tỉnh Hòa Bình và tỉnh Phú Thọ thành tỉnh mới có tên gọi là Phú Thọ."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0447",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về tỉnh Sông Bé (Bình Phước, Bình Dương) và sáp nhập Bình Phước vào Đồng Nai hoàn toàn chính xác; mốc năm 1994 khớp với thời điểm vận hành đường dây 500kV trên cùng trang tap_15_trang_0164.",
+      "question": "Trên tuyến đường dây 500kV Bắc – Nam đi qua tỉnh Sông Bé cũ (sau tách thành Bình Phước và Bình Dương), riêng tỉnh Bình Phước sau Nghị quyết 202/2025/QH15 được sáp nhập vào tỉnh nào?",
+      "reference_answer": "Tỉnh Sông Bé cũ trên tuyến đường dây 500kV Bắc – Nam sau được tách thành hai tỉnh Bình Phước và Bình Dương. Theo Nghị quyết 202/2025/QH15, tỉnh Bình Phước sáp nhập với tỉnh Đồng Nai thành tỉnh Đồng Nai mới.",
+      "from_year": 1994,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_15_trang_0164",
+          "external_source": null,
+          "quote": "Đường dây 500kV Bắc - Nam có tổng chiều dài 1.487km với \n3.437 cột điện tháp sắt, đi qua 14 tinh thành, gồm: Hòa Bình, Thanh \nHoá, Nghệ An, Hà Tĩnh, Quảng Bình, Quảng Trị, Thừa Thiên - Huế, \nQuảng Nam - Đ à Nằng, Kon Turn, G ia Lai, Đắk Lắk, Sông Bé \n(nay là các tinh Bình Phước, Bình Dương), Long An, Thành phố \nHồ Chí M inh."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Đồng Nai",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Bình Phước và tỉnh Đồng Nai thành tỉnh mới có tên gọi là Đồng Nai."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0450",
+      "action": "edit",
+      "rationale": "Cắt bỏ đoạn thừa dính số chú thích 'và 1.' ở cuối trích dẫn bằng chứng 1 và bổ sung câu mở đầu đoạn trên trang tap_03_trang_0078 để trực tiếp chứng minh mốc from_year 1407.",
+      "question": "Châu Thái Nguyên (địa bàn nổ ra các cuộc khởi nghĩa chống Minh của Chu Sư Nhan, Trần Nguyên Khoáng và Nguyễn Đa Bí) trước năm 2025 thuộc tỉnh nào, và theo Nghị quyết 202/2025/QH15 tỉnh này sáp nhập với tỉnh nào để lập tỉnh mới nào?",
+      "reference_answer": "Châu Thái Nguyên xưa trước năm 2025 thuộc tỉnh Thái Nguyên. Theo Nghị quyết 202/2025/QH15, tỉnh Thái Nguyên sáp nhập với tỉnh Bắc Kạn thành tỉnh mới có tên gọi là tỉnh Thái Nguyên.",
+      "from_year": 1407,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0078",
+          "external_source": null,
+          "quote": "Cuỗi năm 1407 đâu năm 1408, phong trào khởi nghĩa phát triển\nrộng khắp ởnhiêu địa phương trong cảnước. Tiêu biểu cho phong\ntrào này là các cuộc khởi nghĩa của Chu Sư Nhan ởhuyện An\nĐịnh, châu Thái Nguyên; của Trân Nguyên Khoáng, Nguyễn Đa Bí\ncũng ởchâu Thái Nguyên (nay thuộc Thái Nguyên)"
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Thái Nguyên",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Bắc Kạn và tỉnh Thái Nguyên thành tỉnh mới có tên gọi là Thái Nguyên."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0452",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về Mân Thít (Vĩnh Long) và việc sáp nhập Vĩnh Long, Bến Tre, Trà Vinh hoàn toàn chính xác; mốc năm 1784 khớp trực tiếp với thời điểm tiến quân trong cùng đoạn văn trên trang tap_04_trang_0359.",
+      "question": "Địa danh Mân Thít (nơi Nguyễn Ánh cùng quân Xiêm kéo quân tới sau khi để Mạc Từ Sinh giữ Trà Ôn) trước năm 2025 thuộc tỉnh nào, và sau Nghị quyết 202/2025/QH15 tỉnh này hợp nhất với những tỉnh nào thành tỉnh mới nào?",
+      "reference_answer": "Mân Thít trước năm 2025 thuộc tỉnh Vĩnh Long. Theo Nghị quyết 202/2025/QH15, tỉnh Vĩnh Long sáp nhập cùng tỉnh Bến Tre và tỉnh Trà Vinh thành tỉnh Vĩnh Long mới.",
+      "from_year": 1784,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0359",
+          "external_source": null,
+          "quote": "Nguyễn Ánh để Mạc Từ Sinh giữ Trà ôn rồi cùng quân Xiêm \nkéo quân đến Mân Thít (nay thuộc tỉnh Vĩnh Long)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Vĩnh Long",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Bến Tre, tỉnh Trà Vinh và tỉnh Vĩnh Long thành tỉnh mới có tên gọi là Vĩnh Long."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0455",
+      "action": "keep",
+      "rationale": "Đáp án và bằng chứng về vùng Sơn Dương (Tuyên Quang) và việc hợp nhất Hà Giang với Tuyên Quang đầy đủ, chính xác; mốc 1600–2025 phù hợp giai đoạn đầu thế kỷ XVII thời Lê – Trịnh.",
+      "question": "Vùng Sơn Dương (nơi Việt quốc công chiếm cứ thời Lê – Trịnh) trước năm 2025 thuộc tỉnh nào, và theo Nghị quyết 202/2025/QH15 tỉnh này sáp nhập với tỉnh nào để hình thành tỉnh mới nào?",
+      "reference_answer": "Vùng Sơn Dương trước năm 2025 thuộc tỉnh Tuyên Quang. Theo Nghị quyết 202/2025/QH15, tỉnh Tuyên Quang hợp nhất với tỉnh Hà Giang thành tỉnh mới có tên gọi là tỉnh Tuyên Quang.",
+      "from_year": 1600,
+      "to_year": 2025,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_04_trang_0070",
+          "external_source": null,
+          "quote": "Cẩm quốc công chiếm cứ vùng Thanh Trì (nay thuộc Hà Nội);\n- Trung quốc công chiếm cứ vùng Phổ Yên (Thái Nguyên);\n- Phúc quốc công chiếm cứ vùng Hữu Lũng (Lạng Scm);\n- Khánh vưomg Mạc Kính Khoan chiếm cứ vùng Đại Từ \n(Thái Nguyên);\n- Thứ vương chiếm cứ Thái Nguyên;\n- An quận công chiếm cứ Phổ Yên (Thái Nguyên);\n- Đông quốc công chiếm cứ vùng Lục Ngạn (Bắc Giang);\n- An Dũng vương chiếm cứ vùng Vũ Nhai (Thái Nguyên);\n- Việt quốc công chiếm cứ vùng Sơn Dương (Tuyên Quang)."
+        },
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Điều 1 - Tuyên Quang",
+          "quote": "Điều 1 Nghị quyết 202/2025/QH15: Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của tỉnh Hà Giang và tỉnh Tuyên Quang thành tỉnh mới có tên gọi là Tuyên Quang."
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0456",
+      "action": "keep",
+      "rationale": "Đáp án hoàn toàn chính xác; chi tiết '(Khổng Tử)' thực tế đã có sẵn trong bằng chứng 2 ('tiên thánh [Không Tử], tiên sư' do lỗi OCR thiếu dấu hỏi) nên giữ nguyên.",
+      "question": "Vị vua triều Mạc sai Đông quân Tả đô đốc Mạc Đình Khoa tu sửa trường Quốc tử giám vào năm 1536 là ai, và đến năm 1537 ông đã đích thân đến địa điểm nào để làm lễ Thích điện tế tiên thánh, tiên sư?",
+      "reference_answer": "Người sai Đông quân Tả đô đốc Mạc Đình Khoa tu sửa trường Quốc tử giám năm 1536 là vua Mạc Đăng Doanh; đến năm 1537, chính Mạc Đăng Doanh đã thân đến nhà Thái học làm lễ Thích điện tế tiên thánh (Khổng Tử) và tiên sư.",
+      "from_year": 1536,
+      "to_year": 1537,
+      "exact_date": null,
+      "evidences": [
+        {
+          "page_id": "tap_03_trang_0480",
+          "external_source": null,
+          "quote": "Năm 1536, Mạc Đăng Doanh sai Đông quân Tả\nđô đốc Mạc Đình Khoa tu sửa lại trường Quốc tửgiám."
+        },
+        {
+          "page_id": "tap_03_trang_0480",
+          "external_source": null,
+          "quote": "năm 1537, Mạc Đăng Doanh thân đến nhà Thái học làm lễThích\nđiện tếtiên thánh [Không Tử], tiên sư"
+        }
+      ]
+    },
+    {
+      "question_id": "qa_0497",
+      "action": "edit",
+      "rationale": "Cập nhật exact_date từ '2025-06-12' (ngày hiệu lực nghị quyết) sang '2025-07-01' để khớp chính xác với ngày chính thức hoạt động (01/7/2025) được hỏi và trả lời.",
+      "question": "Chính quyền địa phương ở các đơn vị hành chính cấp tỉnh hình thành sau sắp xếp theo Nghị quyết 202/2025/QH15 chính thức hoạt động từ ngày nào?",
+      "reference_answer": "Chính quyền địa phương ở các đơn vị hành chính cấp tỉnh hình thành sau sắp xếp theo Nghị quyết 202/2025/QH15 chính thức đi vào hoạt động từ ngày 01/7/2025.",
+      "from_year": 2025,
+      "to_year": 2025,
+      "exact_date": "2025-07-01",
+      "evidences": [
+        {
+          "page_id": null,
+          "external_source": "Nghị quyết số 202/2025/QH15 ngày 12/6/2025 của Quốc hội về việc sắp xếp đơn vị hành chính cấp tỉnh | https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-202-2025-qh15-45050.htm | Tổng quan",
+          "quote": "Theo Nghị quyết 202/2025/QH15 (có hiệu lực 12/6/2025), chính quyền địa phương ở các đơn vị hành chính cấp tỉnh mới chính thức hoạt động từ ngày 01/7/2025."
+        }
+      ]
+    }
+  ]
+}

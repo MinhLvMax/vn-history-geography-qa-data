@@ -1,0 +1,362 @@
+[
+  {
+    "system_name": "llm_only",
+    "scope": "test",
+    "count": 14,
+    "exact_match": 0.0,
+    "token_f1": 0.3876,
+    "temporal_validity": 0.7968,
+    "citation_precision": 0.0,
+    "citation_recall": 0.0,
+    "semantic_correctness": 0.9286,
+    "faithfulness": 0.0,
+    "unsupported_claim_rate": 1.0,
+    "avg_latency_ms": 20788.71,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 2.0,
+        "token_f1": 0.4468,
+        "temporal_validity": 0.75,
+        "citation_recall": 0.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.0
+      },
+      "event_place_reasoning": {
+        "count": 2.0,
+        "token_f1": 0.3754,
+        "temporal_validity": 1.0,
+        "citation_recall": 0.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.0
+      },
+      "historical_place_fact": {
+        "count": 2.0,
+        "token_f1": 0.2404,
+        "temporal_validity": 1.0,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.5,
+        "faithfulness": 0.0
+      },
+      "historical_to_current_mapping": {
+        "count": 2.0,
+        "token_f1": 0.1926,
+        "temporal_validity": 1.0,
+        "citation_recall": 0.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.0
+      },
+      "multi_hop_temporal_qa": {
+        "count": 2.0,
+        "token_f1": 0.4784,
+        "temporal_validity": 0.7857,
+        "citation_recall": 0.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.0
+      },
+      "name_evolution": {
+        "count": 2.0,
+        "token_f1": 0.4708,
+        "temporal_validity": 0.5,
+        "citation_recall": 0.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.0
+      },
+      "reorganization_2025": {
+        "count": 2.0,
+        "token_f1": 0.5089,
+        "temporal_validity": 0.5416,
+        "citation_recall": 0.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.0
+      }
+    }
+  },
+  {
+    "system_name": "bm25_rag",
+    "scope": "test",
+    "count": 14,
+    "exact_match": 0.0,
+    "token_f1": 0.2513,
+    "temporal_validity": 0.6376,
+    "citation_precision": 0.5833,
+    "citation_recall": 0.6786,
+    "semantic_correctness": 0.7857,
+    "faithfulness": 0.6071,
+    "unsupported_claim_rate": 0.5714,
+    "avg_latency_ms": 10773.35,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 2.0,
+        "token_f1": 0.2136,
+        "temporal_validity": 0.487,
+        "citation_recall": 0.5,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.5
+      },
+      "event_place_reasoning": {
+        "count": 2.0,
+        "token_f1": 0.2133,
+        "temporal_validity": 0.4062,
+        "citation_recall": 0.5,
+        "semantic_correctness": 0.5,
+        "faithfulness": 0.75
+      },
+      "historical_place_fact": {
+        "count": 2.0,
+        "token_f1": 0.1981,
+        "temporal_validity": 0.7,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.25
+      },
+      "historical_to_current_mapping": {
+        "count": 2.0,
+        "token_f1": 0.1489,
+        "temporal_validity": 1.0,
+        "citation_recall": 0.5,
+        "semantic_correctness": 0.5,
+        "faithfulness": 0.5
+      },
+      "multi_hop_temporal_qa": {
+        "count": 2.0,
+        "token_f1": 0.3226,
+        "temporal_validity": 0.9285,
+        "citation_recall": 0.25,
+        "semantic_correctness": 0.5,
+        "faithfulness": 1.0
+      },
+      "name_evolution": {
+        "count": 2.0,
+        "token_f1": 0.183,
+        "temporal_validity": 0.1666,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.25
+      },
+      "reorganization_2025": {
+        "count": 2.0,
+        "token_f1": 0.4797,
+        "temporal_validity": 0.775,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 1.0
+      }
+    }
+  },
+  {
+    "system_name": "hybrid_text_rag",
+    "scope": "test",
+    "count": 14,
+    "exact_match": 0.0,
+    "token_f1": 0.2586,
+    "temporal_validity": 0.6077,
+    "citation_precision": 0.5083,
+    "citation_recall": 0.7857,
+    "semantic_correctness": 0.6429,
+    "faithfulness": 0.8571,
+    "unsupported_claim_rate": 0.2857,
+    "avg_latency_ms": 10732.02,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 2.0,
+        "token_f1": 0.2859,
+        "temporal_validity": 0.5079,
+        "citation_recall": 0.5,
+        "semantic_correctness": 0.75,
+        "faithfulness": 1.0
+      },
+      "event_place_reasoning": {
+        "count": 2.0,
+        "token_f1": 0.0882,
+        "temporal_validity": 0.2708,
+        "citation_recall": 0.5,
+        "semantic_correctness": 0.0,
+        "faithfulness": 0.5
+      },
+      "historical_place_fact": {
+        "count": 2.0,
+        "token_f1": 0.1709,
+        "temporal_validity": 0.625,
+        "citation_recall": 1.0,
+        "semantic_correctness": 0.5,
+        "faithfulness": 1.0
+      },
+      "historical_to_current_mapping": {
+        "count": 2.0,
+        "token_f1": 0.1512,
+        "temporal_validity": 1.0,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 1.0
+      },
+      "multi_hop_temporal_qa": {
+        "count": 2.0,
+        "token_f1": 0.3677,
+        "temporal_validity": 0.95,
+        "citation_recall": 0.5,
+        "semantic_correctness": 0.25,
+        "faithfulness": 0.75
+      },
+      "name_evolution": {
+        "count": 2.0,
+        "token_f1": 0.2266,
+        "temporal_validity": 0.125,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.75
+      },
+      "reorganization_2025": {
+        "count": 2.0,
+        "token_f1": 0.5198,
+        "temporal_validity": 0.775,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 1.0
+      }
+    }
+  },
+  {
+    "system_name": "vigeotimekg_std",
+    "scope": "test",
+    "count": 14,
+    "exact_match": 0.0,
+    "token_f1": 0.4796,
+    "temporal_validity": 0.7083,
+    "citation_precision": 0.3929,
+    "citation_recall": 0.4643,
+    "semantic_correctness": 0.8571,
+    "faithfulness": 0.5357,
+    "unsupported_claim_rate": 0.7143,
+    "avg_latency_ms": 9899.89,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 2.0,
+        "token_f1": 0.3781,
+        "temporal_validity": 0.3333,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.75,
+        "faithfulness": 0.5
+      },
+      "event_place_reasoning": {
+        "count": 2.0,
+        "token_f1": 0.4585,
+        "temporal_validity": 0.625,
+        "citation_recall": 0.5,
+        "semantic_correctness": 0.5,
+        "faithfulness": 0.75
+      },
+      "historical_place_fact": {
+        "count": 2.0,
+        "token_f1": 0.6605,
+        "temporal_validity": 1.0,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.25
+      },
+      "historical_to_current_mapping": {
+        "count": 2.0,
+        "token_f1": 0.1964,
+        "temporal_validity": 1.0,
+        "citation_recall": 0.5,
+        "semantic_correctness": 0.75,
+        "faithfulness": 0.25
+      },
+      "multi_hop_temporal_qa": {
+        "count": 2.0,
+        "token_f1": 0.4192,
+        "temporal_validity": 0.8334,
+        "citation_recall": 0.25,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.75
+      },
+      "name_evolution": {
+        "count": 2.0,
+        "token_f1": 0.6,
+        "temporal_validity": 0.5,
+        "citation_recall": 0.5,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.25
+      },
+      "reorganization_2025": {
+        "count": 2.0,
+        "token_f1": 0.6442,
+        "temporal_validity": 0.6667,
+        "citation_recall": 0.5,
+        "semantic_correctness": 1.0,
+        "faithfulness": 1.0
+      }
+    }
+  },
+  {
+    "system_name": "vigeotimekg_full",
+    "scope": "test",
+    "count": 14,
+    "exact_match": 0.0,
+    "token_f1": 0.256,
+    "temporal_validity": 0.6375,
+    "citation_precision": 0.5857,
+    "citation_recall": 0.75,
+    "semantic_correctness": 0.75,
+    "faithfulness": 0.5,
+    "unsupported_claim_rate": 0.7857,
+    "avg_latency_ms": 11216.99,
+    "by_category": {
+      "administrative_evolution": {
+        "count": 2.0,
+        "token_f1": 0.2745,
+        "temporal_validity": 0.5834,
+        "citation_recall": 0.0,
+        "semantic_correctness": 0.75,
+        "faithfulness": 0.5
+      },
+      "event_place_reasoning": {
+        "count": 2.0,
+        "token_f1": 0.1951,
+        "temporal_validity": 0.325,
+        "citation_recall": 0.5,
+        "semantic_correctness": 0.5,
+        "faithfulness": 0.75
+      },
+      "historical_place_fact": {
+        "count": 2.0,
+        "token_f1": 0.205,
+        "temporal_validity": 0.7,
+        "citation_recall": 1.0,
+        "semantic_correctness": 0.75,
+        "faithfulness": 0.25
+      },
+      "historical_to_current_mapping": {
+        "count": 2.0,
+        "token_f1": 0.1135,
+        "temporal_validity": 1.0,
+        "citation_recall": 1.0,
+        "semantic_correctness": 0.75,
+        "faithfulness": 0.25
+      },
+      "multi_hop_temporal_qa": {
+        "count": 2.0,
+        "token_f1": 0.3546,
+        "temporal_validity": 0.9166,
+        "citation_recall": 0.75,
+        "semantic_correctness": 0.5,
+        "faithfulness": 0.5
+      },
+      "name_evolution": {
+        "count": 2.0,
+        "token_f1": 0.194,
+        "temporal_validity": 0.1,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 0.25
+      },
+      "reorganization_2025": {
+        "count": 2.0,
+        "token_f1": 0.4556,
+        "temporal_validity": 0.8375,
+        "citation_recall": 1.0,
+        "semantic_correctness": 1.0,
+        "faithfulness": 1.0
+      }
+    }
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "export_mode": "hybrid-gold",
+  "min_llm_consensus": 3,
+  "total_questions": 500,
+  "total_groups": 343,
+  "total_evidences": 595,
+  "book_evidences": 449,
+  "external_evidences": 146,
+  "split_counts": {
+    "dev": 104,
+    "test": 396,
+    "unassigned": 0
+  },
+  "group_leakage_count": 0,
+  "all_db_decision_breakdown": {
+    "human_annotator_pass": 105,
+    "llm_unanimous_pass": 395
+  },
+  "exported_decision_breakdown": {
+    "human_annotator_pass": 105,
+    "llm_unanimous_pass": 395
+  },
+  "category_counts": {
+    "historical_place_fact": 70,
+    "name_evolution": 70,
+    "administrative_evolution": 80,
+    "historical_to_current_mapping": 80,
+    "event_place_reasoning": 70,
+    "multi_hop_temporal_qa": 90,
+    "reorganization_2025": 40
+  },
+  "category_split_breakdown": {
+    "administrative_evolution": {
+      "dev": 20,
+      "test": 60
+    },
+    "event_place_reasoning": {
+      "dev": 14,
+      "test": 56
+    },
+    "historical_place_fact": {
+      "dev": 14,
+      "test": 56
+    },
+    "historical_to_current_mapping": {
+      "dev": 16,
+      "test": 64
+    },
+    "multi_hop_temporal_qa": {
+      "dev": 18,
+      "test": 72
+    },
+    "name_evolution": {
+      "dev": 14,
+      "test": 56
+    },
+    "reorganization_2025": {
+      "dev": 8,
+      "test": 32
+    }
+  },
+  "book_evidence_by_volume": {
+    "1": 38,
+    "2": 90,
+    "3": 72,
+    "4": 73,
+    "5": 39,
+    "6": 32,
+    "7": 11,
+    "8": 13,
+    "9": 19,
+    "10": 25,
+    "11": 11,
+    "12": 9,
+    "13": 6,
+    "14": 9,
+    "15": 2
+  },
+  "annotation_counts": {
+    "llm:verified": 1360,
+    "llm:needs_revision": 140,
+    "human:verified": 105
+  }
+}

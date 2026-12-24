@@ -1,0 +1,47 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases & raw data (too large for Git / kept locally)
+p00_data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Heavy generated Colab artifacts (keep notebooks & lightweight exports)
+exports/colab/*.npz
+exports/colab/*.gz
+exports/colab/*.zip
+
+# Paper manuscript drafts (kept locally)
+p40_Papers/
